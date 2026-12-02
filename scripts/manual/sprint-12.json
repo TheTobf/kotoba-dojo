@@ -366,7 +366,10 @@
 ],
 "e": "⚡",
 "ja": "夜中に発作が起きた。",
-"de": "Mitten in der Nacht hatte er einen Anfall."
+"de": "Mitten in der Nacht hatte er einen Anfall.",
+"f": {
+"夜中": "よなか"
+}
 },
 "w1068230": {
 "m": [
@@ -831,7 +834,10 @@
 ],
 "e": "🏮",
 "ja": "夏祭りに浴衣で行った。",
-"de": "Ich ging im Yukata zum Sommerfest."
+"de": "Ich ging im Yukata zum Sommerfest.",
+"f": {
+"行っ": "いっ"
+}
 },
 "w1581140": {
 "m": [
@@ -856,7 +862,11 @@
 ],
 "e": "🤝",
 "ja": "二人はやっと和解した。",
-"de": "Die beiden haben sich endlich versöhnt."
+"de": "Die beiden haben sich endlich versöhnt.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
 },
 "w1148460": {
 "skip": true

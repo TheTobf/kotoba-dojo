@@ -261,7 +261,11 @@
 ],
 "e": "📈",
 "ja": "二人の関係に進展があった。",
-"de": "Die Beziehung der beiden hat sich weiterentwickelt."
+"de": "Die Beziehung der beiden hat sich weiterentwickelt.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
 },
 "w1495220": {
 "m": [
@@ -777,7 +781,10 @@
 ],
 "e": "📜",
 "ja": "兄は証券会社で働いている。",
-"de": "Mein Bruder arbeitet bei einer Wertpapierfirma."
+"de": "Mein Bruder arbeitet bei einer Wertpapierfirma.",
+"f": {
+"会社": "がいしゃ"
+}
 },
 "w1042050": {
 "m": [
@@ -880,7 +887,10 @@
 ],
 "e": "🏥",
 "ja": "診療時間は九時からです。",
-"de": "Die Sprechstunde beginnt um neun."
+"de": "Die Sprechstunde beginnt um neun.",
+"f": {
+"九": "く"
+}
 },
 "w1598700": {
 "m": [

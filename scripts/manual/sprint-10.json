@@ -41,7 +41,10 @@
 ],
 "e": "👕",
 "ja": "ベランダに洗濯物を干した。",
-"de": "Ich habe die Wäsche auf dem Balkon aufgehängt."
+"de": "Ich habe die Wäsche auf dem Balkon aufgehängt.",
+"f": {
+"物": "もの"
+}
 },
 "w1594920": {
 "m": [
@@ -540,7 +543,10 @@
 ],
 "e": "🫧",
 "ja": "透明なビニール傘を買った。",
-"de": "Ich habe einen durchsichtigen Plastikschirm gekauft."
+"de": "Ich habe einen durchsichtigen Plastikschirm gekauft.",
+"f": {
+"傘": "がさ"
+}
 },
 "w1467560": {
 "m": [
@@ -1269,7 +1275,11 @@
 ],
 "e": "⏩",
 "ja": "一歩前進した。",
-"de": "Wir sind einen Schritt vorangekommen."
+"de": "Wir sind einen Schritt vorangekommen.",
+"f": {
+"一": "いっ",
+"歩": "ぽ"
+}
 },
 "w1956190": {
 "m": [

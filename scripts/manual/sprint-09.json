@@ -118,7 +118,11 @@
 ],
 "e": "✅",
 "ja": "仕事を一人でこなした。",
-"de": "Ich habe die Arbeit allein bewältigt."
+"de": "Ich habe die Arbeit allein bewältigt.",
+"f": {
+"一": "ひと",
+"人": "り"
+}
 },
 "w1224700": {
 "m": [
@@ -747,7 +751,11 @@
 ],
 "e": "🤝",
 "ja": "二人の友情は続いている。",
-"de": "Die Freundschaft der beiden hält an."
+"de": "Die Freundschaft der beiden hält an.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
 },
 "w1517410": {
 "m": [
@@ -887,7 +895,10 @@
 ],
 "e": "⚙️",
 "ja": "工場は二十四時間稼働している。",
-"de": "Die Fabrik läuft rund um die Uhr."
+"de": "Die Fabrik läuft rund um die Uhr.",
+"f": {
+"四": "よ"
+}
 },
 "w1561920": {
 "m": [

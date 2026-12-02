@@ -119,7 +119,11 @@
 ],
 "e": "⏸️",
 "ja": "二人が同時に話し始めた。",
-"de": "Die beiden fingen gleichzeitig an zu reden."
+"de": "Die beiden fingen gleichzeitig an zu reden.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
 },
 "w1293770": {
 "m": [
@@ -503,7 +507,11 @@
 ],
 "e": "🍚",
 "ja": "牛丼の並をください。",
-"de": "Einmal Gyūdon, normale Größe, bitte."
+"de": "Einmal Gyūdon, normale Größe, bitte.",
+"f": {
+"牛": "ぎゅう",
+"丼": "どん"
+}
 },
 "w1378040": {
 "m": [
@@ -1293,7 +1301,11 @@
 ],
 "e": "🚚",
 "ja": "荷物の輸送に三日かかる。",
-"de": "Der Transport der Ware dauert drei Tage."
+"de": "Der Transport der Ware dauert drei Tage.",
+"f": {
+"三": "みっ",
+"日": "か"
+}
 },
 "w1048550": {
 "m": [

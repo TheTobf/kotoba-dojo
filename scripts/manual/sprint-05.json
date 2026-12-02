@@ -177,7 +177,10 @@
 ],
 "e": "🔄",
 "ja": "回転寿司に行こう。",
-"de": "Lass uns ins Sushi-Laufband-Restaurant gehen."
+"de": "Lass uns ins Sushi-Laufband-Restaurant gehen.",
+"f": {
+"寿司": "ずし"
+}
 },
 "w1412400": {
 "m": [
@@ -313,7 +316,11 @@
 ],
 "e": "👭",
 "ja": "あの二人は姉妹です。",
-"de": "Die beiden sind Schwestern."
+"de": "Die beiden sind Schwestern.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
 },
 "w1410930": {
 "m": [
@@ -321,7 +328,10 @@
 ],
 "e": "🧳",
 "ja": "日本に一か月滞在する予定です。",
-"de": "Ich plane, einen Monat in Japan zu bleiben."
+"de": "Ich plane, einen Monat in Japan zu bleiben.",
+"f": {
+"一": "いっ"
+}
 },
 "w1014680": {
 "m": [
@@ -679,7 +689,10 @@
 ],
 "e": "🥫",
 "ja": "一週間分の食料を買った。",
-"de": "Ich habe Lebensmittel für eine Woche gekauft."
+"de": "Ich habe Lebensmittel für eine Woche gekauft.",
+"f": {
+"一": "いっ"
+}
 },
 "w1548010": {
 "m": [
@@ -1032,8 +1045,8 @@
 "Verbreiten (Infos)"
 ],
 "e": "📡",
-"ja": "SNSで情報を発信する。",
-"de": "Ich verbreite Infos über soziale Medien."
+"ja": "ネットで情報を発信する。",
+"de": "Ich verbreite Infos im Netz."
 },
 "w1333680": {
 "m": [
@@ -1042,7 +1055,10 @@
 ],
 "e": "📍",
 "ja": "九時に駅に集合です。",
-"de": "Treffpunkt ist um neun am Bahnhof."
+"de": "Treffpunkt ist um neun am Bahnhof.",
+"f": {
+"九": "く"
+}
 },
 "w1076240": {
 "m": [
@@ -1415,7 +1431,8 @@
 ],
 "e": "👌",
 "ja": "オッケー、分かった。",
-"de": "Okay, verstanden."
+"de": "Okay, verstanden.",
+"s": "オッケー"
 },
 "w1639050": {
 "m": [

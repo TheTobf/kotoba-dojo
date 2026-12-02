@@ -758,7 +758,11 @@
 ],
 "e": "💄",
 "ja": "朝は化粧に三十分かかる。",
-"de": "Morgens brauche ich 30 Minuten zum Schminken."
+"de": "Morgens brauche ich 30 Minuten zum Schminken.",
+"f": {
+"十": "じゅっ",
+"分": "ぷん"
+}
 },
 "w1210870": {
 "m": [
@@ -1387,7 +1391,10 @@
 ],
 "e": "🤒",
 "ja": "風邪気味です。",
-"de": "Ich bin etwas erkältet."
+"de": "Ich bin etwas erkältet.",
+"f": {
+"気味": "ぎみ"
+}
 },
 "w1390320": {
 "m": [

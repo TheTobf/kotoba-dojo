@@ -358,7 +358,11 @@
 ],
 "e": "🤝",
 "ja": "二人は大学で知り合った。",
-"de": "Die beiden haben sich an der Uni kennengelernt."
+"de": "Die beiden haben sich an der Uni kennengelernt.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
 },
 "w1088580": {
 "m": [
@@ -1264,7 +1268,11 @@
 ],
 "e": "🤗",
 "ja": "二人は仲がいい。",
-"de": "Die beiden verstehen sich gut."
+"de": "Die beiden verstehen sich gut.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
 },
 "w1090860": {
 "m": [
