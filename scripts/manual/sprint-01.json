@@ -1,0 +1,1217 @@
+{
+"w2857380": {
+"m": [
+"nein",
+"ach was"
+],
+"e": "🙅",
+"ja": "いや、それは違うよ。",
+"de": "Nein, das stimmt nicht."
+},
+"w2394370": {
+"m": [
+"ah!",
+"oh!"
+],
+"e": "😮",
+"ja": "あっ、財布を忘れた！",
+"de": "Oh, ich habe mein Portemonnaie vergessen!"
+},
+"w1554820": {
+"m": [
+"Kraft",
+"Stärke",
+"Fähigkeit"
+],
+"e": "💪",
+"ja": "もう力が出ない。",
+"de": "Ich habe keine Kraft mehr."
+},
+"w1225940": {
+"skip": true
+},
+"w1009500": {
+"m": [
+"irgendwie",
+"so etwas wie"
+],
+"e": "🤷",
+"ja": "なんか眠くなってきた。",
+"de": "Irgendwie werde ich müde."
+},
+"w1008460": {
+"m": [
+"aber",
+"trotzdem"
+],
+"e": "↩️",
+"ja": "でも、今日は時間がない。",
+"de": "Aber heute habe ich keine Zeit."
+},
+"w1546200": {
+"m": [
+"Angelegenheit",
+"etwas zu erledigen"
+],
+"e": "📋",
+"ja": "ちょっと用があるので、先に帰ります。",
+"de": "Ich habe noch etwas zu erledigen, deshalb gehe ich schon."
+},
+"w1001200": {
+"m": [
+"hey!",
+"he, du!"
+],
+"e": "📣",
+"ja": "おい、待てよ！",
+"de": "Hey, warte mal!"
+},
+"w1504900": {
+"m": [
+"Mist!",
+"verdammt"
+],
+"e": "💢",
+"ja": "くそ、また負けた。",
+"de": "Mist, schon wieder verloren."
+},
+"w1340420": {
+"skip": true
+},
+"w1001140": {
+"m": [
+"ja",
+"genau"
+],
+"e": "🙂",
+"ja": "ええ、そうです。",
+"de": "Ja, genau."
+},
+"w2037700": {
+"skip": true
+},
+"w1001090": {
+"m": [
+"ja (locker)",
+"mhm"
+],
+"e": "👍",
+"ja": "うん、いいよ。",
+"de": "Ja, klar."
+},
+"w1549860": {
+"skip": true
+},
+"w1457730": {
+"skip": true
+},
+"w1175300": {
+"m": [
+"überqueren",
+"überstehen",
+"umziehen (in Komposita)"
+],
+"e": "⛰️",
+"ja": "この山を越すと海が見える。",
+"de": "Wenn man diesen Berg überquert, sieht man das Meer."
+},
+"w1590820": {
+"skip": true
+},
+"w1956960": {
+"skip": true
+},
+"w1270670": {
+"m": [
+"Entschuldigung (locker)",
+"sorry"
+],
+"e": "🙏",
+"ja": "遅れてごめん。",
+"de": "Sorry, dass ich zu spät bin."
+},
+"w1587140": {
+"skip": true
+},
+"w1355790": {
+"m": [
+"Ort",
+"Stelle",
+"Gelegenheit"
+],
+"e": "📍",
+"ja": "その場で決めよう。",
+"de": "Lass es uns an Ort und Stelle entscheiden."
+},
+"w2607690": {
+"m": [
+"okay!",
+"gut!",
+"na dann"
+],
+"e": "👌",
+"ja": "よし、始めよう！",
+"de": "Okay, fangen wir an!"
+},
+"w1579070": {
+"m": [
+"der/die hier (abwertend)",
+"dieser Kerl"
+],
+"e": "👉",
+"ja": "こいつ、また寝てる。",
+"de": "Der Kerl schläft schon wieder."
+},
+"w1429740": {
+"skip": true
+},
+"w1333500": {
+"m": [
+"Woche (Zeitraum)"
+],
+"e": "🗓️",
+"ja": "一週間ずっと雨だった。",
+"de": "Es hat eine ganze Woche lang geregnet.",
+"f": {
+"一": "いっ"
+}
+},
+"w1642760": {
+"skip": true
+},
+"w1089090": {
+"m": [
+"Dollar"
+],
+"e": "💵",
+"ja": "これは十ドルです。",
+"de": "Das kostet zehn Dollar."
+},
+"w1172400": {
+"m": [
+"Lüge"
+],
+"e": "🤥",
+"ja": "嘘をつかないで。",
+"de": "Lüg mich nicht an."
+},
+"w1295070": {
+"m": [
+"erledigt sein",
+"auskommen (mit)"
+],
+"e": "✅",
+"ja": "すぐ済むから、ちょっと待って。",
+"de": "Das ist gleich erledigt, warte kurz."
+},
+"w1299100": {
+"m": [
+"Mord"
+],
+"e": "🔪",
+"ja": "殺人事件のニュースを見た。",
+"de": "Ich habe die Nachricht über einen Mordfall gesehen."
+},
+"w1468380": {
+"m": [
+"… Jahre lang",
+"jährlich"
+],
+"e": "📆",
+"ja": "三年間日本に住んでいた。",
+"de": "Ich habe drei Jahre lang in Japan gewohnt."
+},
+"w1538100": {
+"m": [
+"ungefähr",
+"etwa"
+],
+"e": "≈",
+"ja": "駅まで約十分です。",
+"de": "Bis zum Bahnhof sind es etwa zehn Minuten."
+},
+"w1320230": {
+"m": [
+"Unhöflichkeit",
+"Entschuldigung (höflich)"
+],
+"e": "🙇",
+"ja": "お先に失礼します。",
+"de": "Ich verabschiede mich schon mal (gehe vor)."
+},
+"w1350110": {
+"m": [
+"ausschalten",
+"löschen",
+"ausradieren"
+],
+"e": "💡",
+"ja": "電気を消してください。",
+"de": "Mach bitte das Licht aus."
+},
+"w1583470": {
+"skip": true
+},
+"w1600650": {
+"m": [
+"messen",
+"abwiegen"
+],
+"e": "⏱️",
+"ja": "時間を計ってみよう。",
+"de": "Lass uns mal die Zeit messen."
+},
+"w1490430": {
+"m": [
+"Sekunde"
+],
+"e": "⏲️",
+"ja": "あと十秒です。",
+"de": "Noch zehn Sekunden."
+},
+"w1314780": {
+"m": [
+"Samurai"
+],
+"e": "⚔️",
+"ja": "侍の映画が好きです。",
+"de": "Ich mag Samurai-Filme."
+},
+"w1217110": {
+"skip": true
+},
+"w1498460": {
+"m": [
+"Waffe",
+"Stärke (übertragen)"
+],
+"e": "🛡️",
+"ja": "笑顔が彼女の武器だ。",
+"de": "Ihr Lächeln ist ihre Waffe."
+},
+"w1483160": {
+"m": [
+"der/die da (locker)",
+"dieser Typ"
+],
+"e": "🫵",
+"ja": "あいつはいいやつだよ。",
+"de": "Der ist ein guter Kerl."
+},
+"w1102140": {
+"m": [
+"Papa"
+],
+"e": "👨",
+"ja": "パパ、遊ぼう！",
+"de": "Papa, lass uns spielen!"
+},
+"w1590440": {
+"skip": true
+},
+"w1005110": {
+"m": [
+"los!",
+"na ja …",
+"tja"
+],
+"e": "🤔",
+"ja": "さあ、行こう。",
+"de": "Los, gehen wir."
+},
+"w1979920": {
+"m": [
+"du (locker, eher rau)"
+],
+"e": "🫵",
+"ja": "あんた、誰？",
+"de": "Wer bist du denn?"
+},
+"w1955900": {
+"skip": true
+},
+"w1957070": {
+"skip": true
+},
+"w1522370": {
+"m": [
+"Ernst",
+"ernst gemeint"
+],
+"e": "😤",
+"ja": "本気で言ってるの？",
+"de": "Meinst du das ernst?"
+},
+"w1249660": {
+"m": [
+"Kriminalpolizist",
+"Detektiv"
+],
+"e": "🕵️",
+"ja": "刑事が家に来た。",
+"de": "Ein Kriminalbeamter kam zu uns nach Hause."
+},
+"w1580555": {
+"skip": true
+},
+"w1229060": {
+"m": [
+"retten"
+],
+"e": "🛟",
+"ja": "彼が子供を救った。",
+"de": "Er hat das Kind gerettet."
+},
+"w1100760": {
+"m": [
+"Party",
+"Gruppe (Spiel)"
+],
+"e": "🎉",
+"ja": "週末にパーティーがある。",
+"de": "Am Wochenende gibt es eine Party."
+},
+"w1524230": {
+"m": [
+"Magie",
+"Zauber"
+],
+"e": "🪄",
+"ja": "魔法が使えたらいいのに。",
+"de": "Wenn ich doch nur zaubern könnte."
+},
+"w1094900": {
+"skip": true
+},
+"w1448440": {
+"m": [
+"stehlen"
+],
+"e": "🦹",
+"ja": "自転車を盗まれた。",
+"de": "Mir wurde das Fahrrad gestohlen."
+},
+"w1006780": {
+"m": [
+"dort (bei Ihnen)",
+"Sie (höflich)"
+],
+"e": "👉",
+"ja": "そちらはどうですか。",
+"de": "Wie ist es bei Ihnen?"
+},
+"w1524590": {
+"m": [
+"jüngere Schwester"
+],
+"e": "👧",
+"ja": "妹は高校生です。",
+"de": "Meine jüngere Schwester geht auf die Oberschule."
+},
+"w1481550": {
+"m": [
+"begehen (Verbrechen, Fehler)"
+],
+"e": "⚠️",
+"ja": "同じミスを犯した。",
+"de": "Ich habe denselben Fehler gemacht."
+},
+"w1289520": {
+"m": [
+"heute Abend",
+"heute Nacht"
+],
+"e": "🌙",
+"ja": "今夜は早く寝る。",
+"de": "Heute Abend gehe ich früh schlafen."
+},
+"w1320850": {
+"m": [
+"Früchte tragen",
+"sich auszahlen"
+],
+"e": "🍎",
+"ja": "努力が実った。",
+"de": "Die Mühe hat sich ausgezahlt."
+},
+"w1000520": {
+"m": [
+"oh!",
+"ach!"
+],
+"e": "😯",
+"ja": "あら、雨だわ。",
+"de": "Oh, es regnet ja."
+},
+"w1477950": {
+"m": [
+"Haar (auf dem Kopf)"
+],
+"e": "💇",
+"ja": "髪を切った。",
+"de": "Ich habe mir die Haare geschnitten."
+},
+"w1534930": {
+"m": [
+"schweigen"
+],
+"e": "🤐",
+"ja": "彼は黙って聞いていた。",
+"de": "Er hörte schweigend zu."
+},
+"w1249960": {
+"m": [
+"Geschwister",
+"Brüder"
+],
+"e": "👫",
+"ja": "兄弟はいますか。",
+"de": "Hast du Geschwister?"
+},
+"w1297800": {
+"m": [
+"Plan",
+"Taktik"
+],
+"e": "🗺️",
+"ja": "作戦を考えよう。",
+"de": "Lass uns einen Plan überlegen."
+},
+"w1218880": {
+"m": [
+"Gefäß",
+"Schale",
+"Format (Person)"
+],
+"e": "🥣",
+"ja": "きれいな器ですね。",
+"de": "Was für eine schöne Schale."
+},
+"w1363050": {
+"skip": true
+},
+"w1579170": {
+"m": [
+"Seele"
+],
+"e": "👻",
+"ja": "この歌には魂がある。",
+"de": "Dieses Lied hat Seele."
+},
+"w1559700": {
+"m": [
+"Leute",
+"die Bande"
+],
+"e": "👥",
+"ja": "あの連中は信用できない。",
+"de": "Den Leuten da kann man nicht trauen."
+},
+"w1473230": {
+"m": [
+"doppelt",
+"…-fach"
+],
+"e": "✖️",
+"ja": "値段が倍になった。",
+"de": "Der Preis hat sich verdoppelt."
+},
+"w1481630": {
+"m": [
+"Täter"
+],
+"e": "🦹",
+"ja": "犯人はまだ見つかっていない。",
+"de": "Der Täter ist noch nicht gefunden."
+},
+"w1123840": {
+"m": [
+"Boss",
+"Chef"
+],
+"e": "😎",
+"ja": "ボスに聞いてみる。",
+"de": "Ich frage mal den Boss."
+},
+"w1529390": {
+"m": [
+"schlafen"
+],
+"e": "😴",
+"ja": "赤ちゃんがよく眠っている。",
+"de": "Das Baby schläft tief."
+},
+"w1956480": {
+"skip": true
+},
+"w1416340": {
+"m": [
+"rauben",
+"wegnehmen"
+],
+"e": "🫳",
+"ja": "彼に心を奪われた。",
+"de": "Er hat mir das Herz geraubt."
+},
+"w1537700": {
+"m": [
+"Kerl",
+"Mistkerl"
+],
+"e": "😠",
+"ja": "この野郎！",
+"de": "Du Mistkerl!"
+},
+"w1427510": {
+"m": [
+"quatschen",
+"reden"
+],
+"e": "🗣️",
+"ja": "友達と一時間しゃべった。",
+"de": "Ich habe eine Stunde mit einem Freund gequatscht."
+},
+"w1363540": {
+"m": [
+"doch nicht etwa …",
+"unmöglich!"
+],
+"e": "😱",
+"ja": "まさか、本当に？",
+"de": "Nein, wirklich?"
+},
+"w1011710": {
+"m": [
+"schau!",
+"siehst du!"
+],
+"e": "👀",
+"ja": "ほら、言ったでしょ。",
+"de": "Siehst du, hab ich doch gesagt."
+},
+"w1581930": {
+"m": [
+"jüngerer Bruder"
+],
+"e": "👦",
+"ja": "弟はゲームが好きだ。",
+"de": "Mein jüngerer Bruder mag Videospiele."
+},
+"w1475910": {
+"m": [
+"Explosion"
+],
+"e": "💥",
+"ja": "大きな爆発の音がした。",
+"de": "Es gab einen lauten Explosionsknall."
+},
+"w1000590": {
+"m": [
+"so ein (dort)",
+"solch"
+],
+"e": "🫳",
+"ja": "あんな人は初めて見た。",
+"de": "So einen Menschen habe ich noch nie gesehen."
+},
+"w1451290": {
+"m": [
+"Video"
+],
+"e": "📹",
+"ja": "この動画、面白いよ。",
+"de": "Dieses Video ist lustig."
+},
+"w1956260": {
+"skip": true
+},
+"w1005180": {
+"m": [
+"vorhin",
+"gerade eben"
+],
+"e": "⏪",
+"ja": "さっき駅で会った。",
+"de": "Wir haben uns vorhin am Bahnhof getroffen."
+},
+"w1074570": {
+"skip": true
+},
+"w1194450": {
+"m": [
+"verdienen (Geld)"
+],
+"e": "💴",
+"ja": "バイトでお金を稼ぐ。",
+"de": "Ich verdiene Geld mit einem Nebenjob."
+},
+"w1523180": {
+"m": [
+"echt",
+"das Original"
+],
+"e": "💎",
+"ja": "これは本物ですか。",
+"de": "Ist das echt?"
+},
+"w1527090": {
+"skip": true
+},
+"w1119650": {
+"m": [
+"Bett"
+],
+"e": "🛏️",
+"ja": "ベッドで本を読む。",
+"de": "Ich lese im Bett."
+},
+"w1249900": {
+"m": [
+"älterer Bruder (eigener)"
+],
+"e": "👨",
+"ja": "兄は東京で働いている。",
+"de": "Mein älterer Bruder arbeitet in Tokio."
+},
+"w1581630": {
+"skip": true
+},
+"w1113780": {
+"m": [
+"schwarz",
+"Ausbeuter- (Firma)"
+],
+"e": "⚫",
+"ja": "コーヒーはブラックで。",
+"de": "Den Kaffee schwarz, bitte."
+},
+"w1254480": {
+"m": [
+"Loch"
+],
+"e": "🕳️",
+"ja": "靴下に穴があいた。",
+"de": "Meine Socke hat ein Loch."
+},
+"w1323500": {
+"m": [
+"Störung",
+"im Weg sein"
+],
+"e": "🚧",
+"ja": "邪魔しないで。",
+"de": "Stör mich nicht."
+},
+"w1350600": {
+"m": [
+"braten",
+"grillen",
+"verbrennen"
+],
+"e": "🔥",
+"ja": "魚を焼いた。",
+"de": "Ich habe Fisch gegrillt."
+},
+"w1353320": {
+"m": [
+"geschickt",
+"gut (in etwas)"
+],
+"e": "👏",
+"ja": "日本語が上手ですね。",
+"de": "Ihr Japanisch ist aber gut."
+},
+"w1295250": {
+"skip": true
+},
+"w1600270": {
+"m": [
+"(darauf) legen",
+"mitnehmen (im Fahrzeug)"
+],
+"e": "🚗",
+"ja": "駅まで乗せてくれる？",
+"de": "Nimmst du mich bis zum Bahnhof mit?"
+},
+"w1421090": {
+"m": [
+"Hölle"
+],
+"e": "🔥",
+"ja": "毎朝の電車は地獄だ。",
+"de": "Der Zug jeden Morgen ist die Hölle."
+},
+"w1357980": {
+"m": [
+"berühren",
+"anfassen"
+],
+"e": "✋",
+"ja": "これに触らないで。",
+"de": "Fass das nicht an."
+},
+"w1478750": {
+"m": [
+"halb",
+"halb (Uhrzeit)"
+],
+"e": "🕧",
+"ja": "三時半に会おう。",
+"de": "Treffen wir uns um halb vier."
+},
+"w1293720": {
+"m": [
+"das Schlimmste",
+"furchtbar"
+],
+"e": "😩",
+"ja": "今日は最悪の日だった。",
+"de": "Heute war der schlimmste Tag."
+},
+"w1533550": {
+"m": [
+"lästig",
+"Mühe"
+],
+"e": "😮‍💨",
+"ja": "料理するのが面倒だ。",
+"de": "Kochen ist mir zu lästig."
+},
+"w1151230": {
+"skip": true
+},
+"w1241750": {
+"m": [
+"Muskel",
+"Sehne",
+"Handlung (Story)"
+],
+"e": "💪",
+"ja": "話の筋がよく分からない。",
+"de": "Ich verstehe die Handlung nicht so ganz."
+},
+"w1375820": {
+"m": [
+"verstehe!",
+"aha"
+],
+"e": "💡",
+"ja": "なるほど、そういうことか。",
+"de": "Ach so, so ist das also."
+},
+"w1256750": {
+"m": [
+"Schwert"
+],
+"e": "🗡️",
+"ja": "彼は剣の達人だ。",
+"de": "Er ist ein Meister des Schwertes."
+},
+"w1606620": {
+"m": [
+"mein",
+"unser"
+],
+"e": "🏠",
+"ja": "我が家へようこそ。",
+"de": "Willkommen bei uns zu Hause."
+},
+"w1145540": {
+"skip": true
+},
+"w1008530": {
+"m": [
+"… oder so",
+"zum Beispiel …"
+],
+"e": "🔀",
+"ja": "週末は映画とか見る。",
+"de": "Am Wochenende schaue ich zum Beispiel Filme."
+},
+"w1420840": {
+"m": [
+"Untergrund",
+"unterirdisch"
+],
+"e": "⬇️",
+"ja": "地下に駐車場があります。",
+"de": "Im Untergeschoss gibt es einen Parkplatz."
+},
+"w1041030": {
+"m": [
+"Kuss"
+],
+"e": "💋",
+"ja": "ほっぺにキスした。",
+"de": "Ich habe einen Kuss auf die Wange gegeben."
+},
+"w1227560": {
+"m": [
+"sich ausruhen",
+"fehlen (frei nehmen)",
+"Pause machen"
+],
+"e": "🛋️",
+"ja": "今日は学校を休んだ。",
+"de": "Heute habe ich in der Schule gefehlt."
+},
+"w1597780": {
+"m": [
+"fangen",
+"festnehmen"
+],
+"e": "🫴",
+"ja": "猫を捕まえた。",
+"de": "Ich habe die Katze eingefangen."
+},
+"w1317770": {
+"skip": true
+},
+"w1381380": {
+"m": [
+"Blau",
+"Grün (Ampel)"
+],
+"e": "🔵",
+"ja": "信号が青になった。",
+"de": "Die Ampel ist grün geworden."
+},
+"w1062240": {
+"m": [
+"Show"
+],
+"e": "🎪",
+"ja": "夜のショーを見に行こう。",
+"de": "Lass uns die Abendshow anschauen."
+},
+"w1533570": {
+"skip": true
+},
+"w1307630": {
+"m": [
+"ältere Schwester (eigene)"
+],
+"e": "👩",
+"ja": "姉は料理が上手だ。",
+"de": "Meine ältere Schwester kocht gut."
+},
+"w1445770": {
+"m": [
+"umwerfen",
+"besiegen"
+],
+"e": "🥊",
+"ja": "ボスを倒した！",
+"de": "Ich habe den Boss besiegt!"
+},
+"w1152510": {
+"m": [
+"Teufel",
+"Dämon"
+],
+"e": "😈",
+"ja": "彼は悪魔みたいだ。",
+"de": "Er ist wie ein Teufel."
+},
+"w2002400": {
+"m": [
+"nein (locker)",
+"ähm"
+],
+"e": "🙅",
+"ja": "ううん、大丈夫。",
+"de": "Nein, alles gut."
+},
+"w1553310": {
+"m": [
+"verstanden",
+"alles klar"
+],
+"e": "🫡",
+"ja": "了解です！",
+"de": "Verstanden!"
+},
+"w1599780": {
+"m": [
+"riechen",
+"duften"
+],
+"e": "👃",
+"ja": "この部屋、何か匂うね。",
+"de": "In diesem Zimmer riecht es irgendwie, oder?"
+},
+"w1081430": {
+"m": [
+"Date",
+"Verabredung"
+],
+"e": "💑",
+"ja": "明日はデートなんだ。",
+"de": "Morgen habe ich ein Date."
+},
+"w1211630": {
+"m": [
+"Abschluss",
+"fertig"
+],
+"e": "✔️",
+"ja": "準備が完了しました。",
+"de": "Die Vorbereitung ist abgeschlossen."
+},
+"w1196970": {
+"m": [
+"Geduld",
+"sich zusammenreißen"
+],
+"e": "😣",
+"ja": "もう我慢できない。",
+"de": "Ich halte es nicht mehr aus."
+},
+"w1000320": {
+"m": [
+"dort drüben"
+],
+"e": "👉",
+"ja": "あそこに座ろう。",
+"de": "Lass uns uns dort drüben hinsetzen."
+},
+"w1237510": {
+"m": [
+"verrückt werden",
+"durcheinander geraten"
+],
+"e": "🌀",
+"ja": "時計が狂っている。",
+"de": "Die Uhr geht falsch."
+},
+"w1591100": {
+"m": [
+"wirken (Medizin)",
+"funktionieren"
+],
+"e": "💊",
+"ja": "この薬はよく効く。",
+"de": "Diese Medizin wirkt gut."
+},
+"w1597790": {
+"m": [
+"zusammen sein (Beziehung)",
+"begleiten"
+],
+"e": "💞",
+"ja": "二人は付き合っている。",
+"de": "Die beiden sind zusammen.",
+"f": {
+"二": "ふた",
+"人": "り"
+}
+},
+"w1127600": {
+"skip": true
+},
+"w2862141": {
+"skip": true
+},
+"w1478010": {
+"skip": true
+},
+"w1181390": {
+"m": [
+"schlagen (mit der Faust)"
+],
+"e": "👊",
+"ja": "人を殴ってはいけない。",
+"de": "Man darf niemanden schlagen."
+},
+"w1154910": {
+"m": [
+"Dunkelheit"
+],
+"e": "🌑",
+"ja": "闇の中で何かが動いた。",
+"de": "In der Dunkelheit bewegte sich etwas."
+},
+"w1337000": {
+"m": [
+"Gewehr",
+"Schusswaffe"
+],
+"e": "🔫",
+"ja": "日本では銃は禁止だ。",
+"de": "In Japan sind Schusswaffen verboten."
+},
+"w1501110": {
+"m": [
+"Bauch"
+],
+"e": "🫃",
+"ja": "腹が減った。",
+"de": "Ich hab Kohldampf.",
+"g": "腹が減った klingt rau/männlich; neutral sagt man お腹（おなか）がすいた."
+},
+"w1436730": {
+"m": [
+"aufgeben"
+],
+"e": "🏳️",
+"ja": "まだ諦めないで。",
+"de": "Gib noch nicht auf."
+},
+"w1225510": {
+"m": [
+"(be)zweifeln",
+"verdächtigen"
+],
+"e": "🤨",
+"ja": "自分の目を疑った。",
+"de": "Ich traute meinen Augen nicht."
+},
+"w1489340": {
+"m": [
+"Vorderseite",
+"draußen"
+],
+"e": "🔲",
+"ja": "表で待っています。",
+"de": "Ich warte draußen (vorne)."
+},
+"w1279680": {
+"m": [
+"sich kümmern",
+"etwas ausmachen"
+],
+"e": "🤷",
+"ja": "私は構いません。",
+"de": "Mir macht das nichts aus."
+},
+"w1590970": {
+"m": [
+"perfekt"
+],
+"e": "💯",
+"ja": "完璧な答えだね。",
+"de": "Das ist eine perfekte Antwort."
+},
+"w1333330": {
+"m": [
+"angreifen",
+"überfallen"
+],
+"e": "🐺",
+"ja": "熊に襲われた。",
+"de": "Er wurde von einem Bären angegriffen."
+},
+"w1228260": {
+"m": [
+"einatmen",
+"rauchen",
+"saugen"
+],
+"e": "🌬️",
+"ja": "深く息を吸って。",
+"de": "Atme tief ein."
+},
+"w1007230": {
+"m": [
+"nur",
+"bloß"
+],
+"e": "☝️",
+"ja": "たった五分で終わった。",
+"de": "Es war in nur fünf Minuten vorbei."
+},
+"w1514300": {
+"skip": true
+},
+"w1159980": {
+"m": [
+"Arzt",
+"Ärztin"
+],
+"e": "🩺",
+"ja": "医者に行ったほうがいい。",
+"de": "Du solltest lieber zum Arzt gehen."
+},
+"w1558920": {
+"m": [
+"Freund/Freundin (Partner)"
+],
+"e": "💕",
+"ja": "恋人はいますか。",
+"de": "Hast du einen Partner?"
+},
+"w2826190": {
+"skip": true
+},
+"w1390420": {
+"m": [
+"Kampf",
+"Gefecht"
+],
+"e": "⚔️",
+"ja": "戦闘シーンがかっこいい。",
+"de": "Die Kampfszenen sind cool."
+},
+"w1199900": {
+"m": [
+"kaputtgehen"
+],
+"e": "🔧",
+"ja": "パソコンが壊れた。",
+"de": "Mein Computer ist kaputtgegangen."
+},
+"w1440810": {
+"skip": true
+},
+"w1499430": {
+"m": [
+"Truppe",
+"Einheit"
+],
+"e": "🪖",
+"ja": "部隊が町に着いた。",
+"de": "Die Truppe erreichte die Stadt."
+},
+"w1172610": {
+"m": [
+"Glück",
+"Schicksal"
+],
+"e": "🍀",
+"ja": "今日は運がいい。",
+"de": "Heute habe ich Glück."
+},
+"w1077250": {
+"m": [
+"Tanz"
+],
+"e": "💃",
+"ja": "ダンスを習っている。",
+"de": "Ich lerne Tanzen."
+},
+"w1006600": {
+"m": [
+"der/die da (abwertend)"
+],
+"e": "👉",
+"ja": "そいつは誰だ？",
+"de": "Wer ist der Typ?"
+},
+"w1588410": {
+"m": [
+"gebären",
+"hervorbringen"
+],
+"e": "🐣",
+"ja": "猫が子猫を生んだ。",
+"de": "Die Katze hat Kätzchen bekommen."
+},
+"w1311125": {
+"m": [
+"ich (weiblich, locker)"
+],
+"e": "🙋‍♀️",
+"ja": "あたしも行きたい！",
+"de": "Ich will auch mit!"
+}
+}

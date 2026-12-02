@@ -25,6 +25,8 @@ export interface Word {
   image?: string
   audio?: string
   audioCredit?: string
+  /** im Japanisch-Sprint ergänzt (scripts/sprint.ts) */
+  sprint?: boolean
 }
 
 /** Furigana-Abschnitt: `r` nur bei Kanji, z. B. 食べる → [{s:'食',r:'た'},{s:'べる'}] */
@@ -142,7 +144,11 @@ export interface Settings {
   muted: boolean
   vibration: boolean
   typewriter: boolean   // Bedeutung wird Buchstabe für Buchstabe geschrieben
-  satzVorne: boolean    // Beispielsatz schon auf der Vorderseite (Hörverstehen im Kontext)
+  satzVorne: boolean    // veraltet (vor dem Sprint): Beispielsatz auf der Vorderseite – wird nicht mehr verwendet
+  /** Vorderseite: 'wort' = nur das Wort (Kanji, sonst Kana) ohne Furigana; 'satz' = Wort + Beispielsatz. */
+  vorderseite: 'wort' | 'satz'
+  emoji: boolean        // Emoji auf Karte und in der Wortliste zeigen
+  grosseKnoepfe: boolean // Karteikarte für eine Hand: große Bewerten-Knöpfe unten + Wischen
   accent: string        // Farbthema (muss freigeschaltet sein)
   companion: string     // Begleiter-Tierchen (Belohnungs-ID)
   cardPattern: string   // Kartenmuster ('' = keins)
@@ -153,7 +159,7 @@ export interface Settings {
 
 export const DEFAULT_SETTINGS: Settings = {
   id: 'me',
-  newPerDay: 6, // = 1 Lektion pro Tag → alle Wörter bis zur Japan-Reise (Ende Sept. 2027)
+  newPerDay: 30, // Japanisch-Sprint: 30–40 neue Wörter an 5 Tagen pro Woche
   dailyGoal: 20,
   dailyGoalType: 'karten',
   theme: 'system',
@@ -163,7 +169,10 @@ export const DEFAULT_SETTINGS: Settings = {
   muted: false,
   vibration: true,
   typewriter: true,
-  satzVorne: true,
+  satzVorne: false,
+  vorderseite: 'wort',
+  emoji: false,
+  grosseKnoepfe: true,
   accent: 'sakura',
   companion: 'tier-neko',
   cardPattern: '',

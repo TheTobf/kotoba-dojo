@@ -21,7 +21,7 @@ describe('Backup', () => {
     await expect(importBackup({ app: 'anki' } as never, new KotobaDB('test-c'))).rejects.toThrow()
   })
 
-  it('liefert Standard-Einstellungen (6 neue Karten/Tag = 1 Lektion)', async () => {
-    expect((await getSettings(new KotobaDB('test-d'))).newPerDay).toBe(6)
+  it('liefert Standard-Einstellungen (30 neue Karten/Tag = Sprint)', async () => {
+    expect((await getSettings(new KotobaDB('test-d'))).newPerDay).toBe(30)
   })
 })

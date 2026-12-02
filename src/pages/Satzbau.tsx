@@ -167,7 +167,7 @@ function Aufloesung({ s, ok, settings }: { s: Sentence; ok: boolean; settings: S
         <SentenceText sentence={s} furigana={settings.furigana} roles className="flex-1 text-xl" />
         <PlayButtons text={s.ja} file={s.audio} credit={s.audioCredit} size="sm" />
       </div>
-      <div className="text-sm opacity-80">💡 {s.grammar}</div>
+      {s.grammar && <div className="text-sm opacity-80">💡 {s.grammar}</div>}
       <Legende />
     </div>
   )

@@ -1,13 +1,14 @@
 # Kotoba Dojo 言葉道場
 
 Japanisch-Lern-App als PWA: Sätze statt Einzelwörter, Spaced Repetition (FSRS), Spiele und Motivation.
-2034 Wörter in 339 Lektionen à 6 Wörtern, zuerst ein Reise-Block für die Japan-Reise (Sept. 2027).
+3940 Wörter in 657 Lektionen à 6 Wörtern: zuerst der Reise-Block, danach nach gesprochener Alltagssprache sortiert
+(Japanisch-Sprint, Dez. 2026: 30–40 neue Wörter an 5 Tagen pro Woche).
 
 ## Bereiche
 
 | Bereich | Inhalt |
 |---|---|
-| 🃏 Vokabeln | Karteikarten wie Anki mit 3D-Drehung, Schreibmaschinen-Text, Sounds, FSRS, „Kenn ich schon“ (→ 7 Tage), Wortliste, YouGlish-Link |
+| 🃏 Vokabeln | Karteikarten wie Anki mit 3D-Drehung: vorne nur das Wort (Kanji, sonst Kana, ohne Furigana) mit Aussprache, hinten Lesung, Bedeutung, Beispielsatz mit Übersetzung und Furigana-Schalter; Schreibmaschinen-Text, Sounds, FSRS, „Kenn ich schon“ (→ 7 Tage), Wortliste, YouGlish-Link |
 | ❓ Quiz | Lückentext: Auswahl, Eintippen (Romaji → Kana), Hören, Gemischt – eigene FSRS-Karten |
 | 🧩 Satzbau | Sätze aus Kacheln bauen, Partikel-Lücken, 15 Grammatik-Lektionen mit Rollenfarben |
 | ✍️ Schrift | Hiragana → Katakana → Kanji (Freischaltung ab 80 %), Blitz-Erkennen, Hören, Memory, Nachzeichnen mit Strichprüfung |
@@ -86,6 +87,17 @@ npm run audio:gen
 Erzeugt Audio. Vorher die VOICEVOX-Engine starten
 (`C:\Users\tobia\Tools\voicevox_engine\windows-cpu\run.exe --host 127.0.0.1 --port 50021`),
 danach `npm run data:build` erneut ausführen, damit das Audio verknüpft wird.
+
+```bash
+npm run data:sprint
+```
+
+Japanisch-Sprint: ergänzt nach `data:build` die zusätzlichen Wörter aus `scripts/manual/sprint-*.json` (Bedeutung, Emoji,
+eigener Satz + Übersetzung; Kanji-Bedeutungen in `kanji-sprint.json`) und sortiert alle Wörter nach
+`scripts/manual/sprint-rank.json` (gesprochene Sprache). Wiederholbar; danach `npm run audio:gen`.
+Die Rangliste selbst entsteht einmalig mit `scripts/rank_spoken.py` (Python + `wordfreq`, Anleitung im Kopf der Datei).
+`audio:gen` kennt dafür zwei Schalter: `AUDIO_PARALLEL=2` (zwei Anfragen gleichzeitig) und `AUDIO_CHUNKS=0`
+(keine Satzteil-Aufnahmen für „Sätze bauen“, dann spricht dort die Gerätestimme).
 
 ```bash
 npm run kana:build -- --audio

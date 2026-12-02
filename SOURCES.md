@@ -14,6 +14,14 @@ werden von den Skripten in `scripts/` aus den folgenden Quellen erzeugt.
 | Lizenz | CC BY (laut Leeds Centre for Translation Studies; Weitergabe mit Namensnennung) |
 | Verwendung | Reihenfolge der Wörter (Rang). Das Korpus stammt aus dem Internet – daher sind Wörter wie コメント, サイト, 投稿 weit vorne. |
 
+**Japanisch-Sprint (Dez. 2026):** Die Lernreihenfolge und die zusätzlichen Wörter richten sich nach gesprochener Sprache:
+
+| | |
+|---|---|
+| OpenSubtitles | Wortliste aus Film- und Serien-Untertiteln (OpenSubtitles 2016) via [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords), Lizenz CC BY-SA 4.0 |
+| wordfreq | [wordfreq](https://github.com/rspeer/wordfreq) von Robyn Speer (Code Apache 2.0, Daten CC BY-SA 4.0): Untertitel, Wikipedia, Web, Twitter, Reddit |
+| Verwendung | `scripts/rank_spoken.py` → `scripts/manual/sprint-rank.json` (nur Ränge, keine Texte) |
+
 Partikel, Hilfsverben und Wortbruchstücke (の, は, ます, て, …) werden nicht als Vokabeln aufgenommen,
 sondern im Bereich *Satzbau* geübt. Feinsteuerung: `scripts/manual/lemmas.json`.
 
@@ -33,7 +41,7 @@ knapp formuliert (`scripts/manual/words.json`, `scripts/manual/kanji.json`, Kenn
 | | |
 |---|---|
 | **Tatoeba** | [tatoeba.org](https://tatoeba.org), Sätze und Übersetzungen unter [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Jeder Satz behält seine `tatoebaId` (Link: `https://tatoeba.org/de/sentences/show/<id>`). Furigana stammen aus den von Tatoeba-Mitgliedern gepflegten Umschriften (`furiganaSource: "tatoeba"`). |
-| **Eigene Sätze** | Wo Tatoeba keinen passenden oder nur einen unpassenden Satz hatte, wurde der Satz von Claude (KI) geschrieben (`source: "claude"`). Ebenso fehlende oder fehlerhafte deutsche Übersetzungen und alle Grammatik-Notizen. |
+| **Eigene Sätze** | Wo Tatoeba keinen passenden oder nur einen unpassenden Satz hatte, wurde der Satz von Claude (KI) geschrieben (`source: "claude"`). Ebenso fehlende oder fehlerhafte deutsche Übersetzungen und alle Grammatik-Notizen. Die rund 1900 Sprint-Wörter (Dez. 2026) haben durchweg von Claude geschriebene Sätze, Übersetzungen und Bedeutungen (`scripts/manual/sprint-*.json`); geprüft wurde automatisch, dass das Zielwort im Satz steht und die Lesung zu JMdict und VOICEVOX passt. |
 | Tokenisierung | [kuromoji.js](https://github.com/takuyaa/kuromoji.js) (Apache 2.0) mit IPADIC; nur im Build-Skript, nicht in der App. |
 | Romaji | [WanaKana](https://github.com/WaniKani/WanaKana) (MIT) |
 

@@ -58,7 +58,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
           return (
             <li key={w.id} className="card space-y-2 p-4">
               <div className="flex items-start gap-3">
-                <span className="text-3xl">{w.emoji}</span>
+                {settings.emoji && <span className="text-3xl">{w.emoji}</span>}
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-baseline gap-x-2">
                     <span lang="ja" className="text-2xl font-bold">
@@ -83,7 +83,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
                   </div>
                   <div className="text-sm opacity-60">{s.romaji}</div>
                   <div className="mt-1">{s.de}</div>
-                  <div className="mt-2 text-sm opacity-80">💡 {s.grammar}</div>
+                  {s.grammar && <div className="mt-2 text-sm opacity-80">💡 {s.grammar}</div>}
                   <div className="mt-2 text-xs opacity-50">
                     {s.source === 'tatoeba'
                       ? <a className="underline" href={`https://tatoeba.org/de/sentences/show/${s.tatoebaId}`} target="_blank" rel="noreferrer">Tatoeba #{s.tatoebaId}</a>
