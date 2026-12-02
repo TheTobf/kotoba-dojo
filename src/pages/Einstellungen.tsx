@@ -44,7 +44,7 @@ export default function Einstellungen() {
           </div>
         </div>
         <Row label={`Neue Karten pro Tag: ${s.newPerDay}`}>
-          <input type="range" min={0} max={50} value={s.newPerDay}
+          <input type="range" min={0} max={60} value={s.newPerDay}
             onChange={(e) => set({ newPerDay: +e.target.value })} className="accent-sakura" />
         </Row>
         <Row label={`Tagesziel: ${s.dailyGoal} Karten`}>
@@ -54,7 +54,8 @@ export default function Einstellungen() {
         <Toggle label="Furigana anzeigen" value={s.furigana} onChange={(v) => set({ furigana: v })} />
         <Toggle label="Schreibmaschinen-Effekt beim Umdrehen" value={s.typewriter} onChange={(v) => set({ typewriter: v })} />
         <Toggle label="Audio automatisch abspielen" value={s.autoplayAudio} onChange={(v) => set({ autoplayAudio: v })} />
-        <Toggle label="Beispielsatz schon auf der Vorderseite" value={s.satzVorne} onChange={(v) => set({ satzVorne: v })} />
+        <Toggle label="Beispielsatz schon auf der Vorderseite (sonst nur das Wort)" value={s.vorderseite === 'satz'}
+          onChange={(v) => set({ vorderseite: v ? 'satz' : 'wort' })} />
         <Toggle label="Ton aus" value={s.muted} onChange={(v) => set({ muted: v })} />
         <Row label={`Lautstärke: ${Math.round(s.volume * 100)} %`}>
           <input type="range" min={0} max={1} step={0.05} value={s.volume}

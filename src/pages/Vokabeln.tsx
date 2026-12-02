@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import type { Grade } from 'ts-fsrs'
 import { loadData, type LearnData } from '../data'
 import { db } from '../db'
-import { speak } from '../audio'
+import { speak, stopSpeaking } from '../audio'
 import { DEFAULT_SETTINGS, type CardState, type Settings } from '../types'
 import { buildQueue, countNewToday, markKnown, previewIntervals, rate, Rating, type QueueItem } from '../srs'
 import { flipSound, rateSound, tickSound, unlockSound, vibrate } from '../sfx'
@@ -195,12 +195,18 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
 
   useEffect(() => { setFlipped(false); setSkipType(!settings.typewriter); shownAt.current = Date.now() }, [session.idx, settings.typewriter])
 
-  // Satz vorne: gleich beim Zeigen der Karte abspielen (Hörverstehen, bevor man umdreht)
+  const satzVorne = settings.vorderseite === 'satz'
+
+  // Beim Zeigen der Karte: das Wort aussprechen, damit Klang und Schriftbild zusammen hängen bleiben.
+  // (Mit Satz auf der Vorderseite: erst das Wort, dann der Satz.)
   useEffect(() => {
-    const s = item && data.sentences.get(item.word.sentenceIds[0])
-    if (!s || !settings.satzVorne || !settings.autoplayAudio || settings.muted) return
-    const t = setTimeout(() => speak(s.ja, s.audio, { volume: settings.volume }), 400)
-    return () => clearTimeout(t)
+    if (!item || !settings.autoplayAudio || settings.muted) return
+    const s = satzVorne ? data.sentences.get(item.word.sentenceIds[0]) : undefined
+    const t = setTimeout(() => speak(item.word.reading, item.word.audio, {
+      volume: settings.volume,
+      onEnd: s ? () => setTimeout(() => speak(s.ja, s.audio, { volume: settings.volume }), 350) : undefined,
+    }), 350)
+    return () => { clearTimeout(t); stopSpeaking() }
   }, [session.idx]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const flip = useCallback(() => {
@@ -208,10 +214,18 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
     setFlipped(true)
     flipSound(sfx)
     vibrate(settings.vibration)
+    // Rückseite: den Beispielsatz vorlesen (das Wort lief schon vorne)
+    const s = data.sentences.get(item.word.sentenceIds[0])
     if (settings.autoplayAudio && !settings.muted) {
-      setTimeout(() => speak(item.word.reading, item.word.audio, { volume: settings.volume }), 450)
+      setTimeout(() => (s ? speak(s.ja, s.audio, { volume: settings.volume })
+        : speak(item.word.reading, item.word.audio, { volume: settings.volume })), 450)
     }
   }, [flipped, item, settings]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  const furiganaUmschalten = (e: { stopPropagation: () => void }) => {
+    e.stopPropagation()
+    void db.settings.put({ ...settings, furigana: !settings.furigana })
+  }
 
   const advance = useCallback((next: Session) => {
     next = { ...next, max: Math.max(next.max, next.idx) }
@@ -332,11 +346,14 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
             <span className={`rounded-full px-3 py-0.5 text-xs font-bold ${isNew ? 'bg-sakura/15 text-sakura' : 'bg-neon/15 text-sky-700 dark:text-neon'}`}>
               {isNew ? `NEU · Lektion ${word.lesson}` : 'Wiederholung'}
             </span>
-            {settings.furigana && hasKanji && <div lang="ja" className="text-lg opacity-50">{word.reading}</div>}
-            <div lang="ja" className={`font-bold ${settings.satzVorne && sentence ? 'text-5xl md:text-6xl' : 'text-6xl md:text-7xl'}`}>{word.surface}</div>
-            {settings.satzVorne && sentence && (
+            {/* Vorderseite: nur das Wort – Kanji, sonst Kana –, ohne Furigana. Die Aussprache läuft dazu. */}
+            <div lang="ja" className={`font-bold leading-tight ${satzVorne && sentence ? 'text-5xl md:text-6xl' : 'text-7xl md:text-8xl'}`}>{word.surface}</div>
+            <span onClick={(e) => e.stopPropagation()}>
+              <PlayButtons text={word.reading} file={word.audio} credit={word.audioCredit} size="sm" />
+            </span>
+            {satzVorne && sentence && (
               <div className="mt-2 flex w-full items-start gap-2 rounded-xl bg-black/[0.03] p-3 dark:bg-white/[0.04]">
-                <SentenceText sentence={sentence} furigana={settings.furigana} className="flex-1 text-xl" />
+                <SentenceText sentence={sentence} furigana={false} className="flex-1 text-xl" />
                 <span onClick={(e) => e.stopPropagation()}>
                   <PlayButtons text={sentence.ja} file={sentence.audio} credit={sentence.audioCredit} size="sm" />
                 </span>
@@ -378,6 +395,11 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
                 </div>
                 <div className="text-sm opacity-60">{sentence.romaji}</div>
                 <div className="mt-1">{sentence.de}</div>
+                <button type="button" onClick={furiganaUmschalten} aria-pressed={settings.furigana}
+                  className={`mt-2 rounded-full px-3 py-1 text-xs font-bold transition active:scale-95 ${
+                    settings.furigana ? 'bg-sakura/15 text-sakura' : 'bg-black/5 opacity-70 dark:bg-white/10'}`}>
+                  <span lang="ja">ふりがな</span> {settings.furigana ? 'an' : 'aus'}
+                </button>
               </div>
             )}
             {kanjiVon(word.surface, data).length > 0 && (
