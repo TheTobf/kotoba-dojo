@@ -25,6 +25,8 @@ export interface Word {
   image?: string
   audio?: string
   audioCredit?: string
+  /** im Japanisch-Sprint ergänzt (scripts/sprint.ts) */
+  sprint?: boolean
 }
 
 /** Furigana-Abschnitt: `r` nur bei Kanji, z. B. 食べる → [{s:'食',r:'た'},{s:'べる'}] */

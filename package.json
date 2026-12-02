@@ -11,6 +11,7 @@
     "test": "vitest run",
     "data:download": "tsx scripts/download.ts",
     "data:build": "tsx scripts/build-data.ts",
+    "data:sprint": "tsx scripts/sprint.ts",
     "audio:gen": "tsx scripts/gen-audio.ts",
     "kana:build": "tsx scripts/build-kana.ts",
     "typecheck": "tsc -b && tsc -p tsconfig.scripts.json"

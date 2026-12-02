@@ -83,7 +83,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
                   </div>
                   <div className="text-sm opacity-60">{s.romaji}</div>
                   <div className="mt-1">{s.de}</div>
-                  <div className="mt-2 text-sm opacity-80">💡 {s.grammar}</div>
+                  {s.grammar && <div className="mt-2 text-sm opacity-80">💡 {s.grammar}</div>}
                   <div className="mt-2 text-xs opacity-50">
                     {s.source === 'tatoeba'
                       ? <a className="underline" href={`https://tatoeba.org/de/sentences/show/${s.tatoebaId}`} target="_blank" rel="noreferrer">Tatoeba #{s.tatoebaId}</a>

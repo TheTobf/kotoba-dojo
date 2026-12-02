@@ -9,6 +9,8 @@
  * Aufruf: npm run data:build && npm run audio:gen   (verknüpft am Ende selbst; ohne neue Daten reicht audio:gen)
  */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { execFile } from 'node:child_process'
+import { promisify } from 'node:util'
 import { join } from 'node:path'
 import * as wk from 'wanakana'
 import { Mp3Encoder } from '@breezystack/lamejs'
@@ -77,7 +79,19 @@ async function synth(q: object, speaker: number): Promise<Buffer> {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q),
   })
   if (!r.ok) throw new Error(`synthesis ${r.status}`)
-  return wavToMp3(Buffer.from(await r.arrayBuffer()))
+  const wav = Buffer.from(await r.arrayBuffer())
+  return process.env.AUDIO_FFMPEG ? ffmpegMp3(wav) : wavToMp3(wav)
+}
+
+/** Schneller: MP3 mit ffmpeg (AUDIO_FFMPEG=1, ffmpeg muss installiert sein), gleiche Bitrate wie unten. */
+async function ffmpegMp3(wav: Buffer): Promise<Buffer> {
+  const run = promisify(execFile)
+  const tmp = join(AUDIO_DIR, `.tmp-${process.pid}-${Math.random().toString(36).slice(2)}`)
+  writeFileSync(`${tmp}.wav`, wav)
+  await run('ffmpeg', ['-loglevel', 'error', '-y', '-i', `${tmp}.wav`, '-ac', '1', '-b:a', '48k', `${tmp}.mp3`])
+  const out = readFileSync(`${tmp}.mp3`)
+  await Promise.all([`${tmp}.wav`, `${tmp}.mp3`].map((f) => import('node:fs/promises').then((fs) => fs.rm(f, { force: true }))))
+  return out
 }
 
 function wavToMp3(wav: Buffer): Buffer {
@@ -112,27 +126,43 @@ let n = 0
 // Satzteile nur für Sätze, die „Sätze bauen“ überhaupt stellt (unabhängig davon, was schon gelernt ist)
 const teile = new Map(ordnenSaetze(sentences, new Set(sentences.map((s) => s.wordId)))
   .flatMap(chunkTeile).filter((c) => !isFresh(`c:${c.key}`, c.key)).map((c) => [c.key, c]))
+// In Lernreihenfolge: Wort und sein Satz zusammen, damit die nächsten Lektionen zuerst Ton haben.
+// Satzteile („Sätze bauen“) zum Schluss; AUDIO_CHUNKS=0 lässt sie weg (dann spricht die Gerätestimme).
+const sentByWord = new Map(sentences.map((s) => [s.wordId, s]))
+const needsSentence = (s?: Sentence): s is Sentence => !!s && !tatoebaBySentence.has(s.id) && !isFresh(s.id, sentenceText(s))
 const todo = [
-  ...words.filter((w) => !isFresh(w.id, wordText(w))).map((w) => ({ kind: 'w' as const, w })),
-  ...sentences.filter((s) => !tatoebaBySentence.has(s.id) && !isFresh(s.id, sentenceText(s))).map((s) => ({ kind: 's' as const, s })),
-  ...[...teile.values()].map((c) => ({ kind: 'c' as const, c })),
+  ...[...words].sort((a, b) => a.rank - b.rank).flatMap((w) => {
+    const s = sentByWord.get(w.id)
+    return [
+      ...(!isFresh(w.id, wordText(w)) ? [{ kind: 'w' as const, w }] : []),
+      ...(needsSentence(s) ? [{ kind: 's' as const, s }] : []),
+    ]
+  }),
+  ...sentences.filter((s) => !sentByWord.has(s.wordId) || sentByWord.get(s.wordId) !== s).filter(needsSentence)
+    .map((s) => ({ kind: 's' as const, s })),
+  ...(process.env.AUDIO_CHUNKS === '0' ? [] : [...teile.values()].map((c) => ({ kind: 'c' as const, c }))),
 ]
 console.log(`VOICEVOX: ${todo.length} Aufnahmen (davon ${teile.size} Satzteile) …`)
-for (const t of todo) {
-  n++
-  const v = voiceIds[n % voiceIds.length]
-  if (t.kind === 'w') {
-    await speak(t.w.id, `w/${t.w.id}.mp3`, wordText(t.w), t.w.surface, t.w.reading, t.w.reading, v)
-  } else if (t.kind === 's') {
-    const s = t.s
-    const kanaText = s.tokens.map((tk) => (tk.f ? tk.f.map((f) => f.r ?? f.s).join('') : tk.s)).join('')
-    await speak(s.id, `s/${s.id}.mp3`, sentenceText(s), s.ja, s.kana, kanaText, v)
-  } else {
-    const c = t.c
-    await speak(`c:${c.key}`, c.file, c.key, c.text, c.kana, c.kana, voiceIds.find((x) => x.name === c.stimme) ?? v)
+// Mehrere Anfragen gleichzeitig (AUDIO_PARALLEL, Standard 1) – lohnt sich bei mehreren CPU-Kernen.
+async function worker(queue: typeof todo) {
+  for (let t = queue.shift(); t; t = queue.shift()) {
+    n++
+    const v = voiceIds[n % voiceIds.length]
+    if (t.kind === 'w') {
+      await speak(t.w.id, `w/${t.w.id}.mp3`, wordText(t.w), t.w.surface, t.w.reading, t.w.reading, v)
+    } else if (t.kind === 's') {
+      const s = t.s
+      const kanaText = s.tokens.map((tk) => (tk.f ? tk.f.map((f) => f.r ?? f.s).join('') : tk.s)).join('')
+      await speak(s.id, `s/${s.id}.mp3`, sentenceText(s), s.ja, s.kana, kanaText, v)
+    } else {
+      const c = t.c
+      await speak(`c:${c.key}`, c.file, c.key, c.text, c.kana, c.kana, voiceIds.find((x) => x.name === c.stimme) ?? v)
+    }
+    if (n % 25 === 0) { save(); console.log(`  ${n}/${todo.length}`) }
   }
-  if (n % 25 === 0) { save(); console.log(`  ${n}/${todo.length}`) }
 }
+const queue = [...todo]
+await Promise.all(Array.from({ length: Number(process.env.AUDIO_PARALLEL ?? 1) }, () => worker(queue)))
 save()
 writeFileSync(join(ROOT, 'scripts/work/audio-mismatches.json'), JSON.stringify(mismatches, null, 1))
 console.log(`Fertig. Abweichende Aussprache trotz Fallback: ${mismatches.length} (siehe scripts/work/audio-mismatches.json)`)

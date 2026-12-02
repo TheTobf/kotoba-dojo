@@ -32,7 +32,8 @@ describe('Lerndaten', () => {
       expect(s.tokens.map((t) => t.s).join(''), s.ja).toBe(s.ja)
       expect(s.chunks.join(''), s.ja).toBe(s.ja)
       expect(s.de, s.ja).not.toBe('')
-      expect(s.grammar, s.ja).not.toBe('')
+      // Sprint-Sätze (id endet auf k) dürfen ohne Grammatik-Notiz sein – die Oberfläche blendet sie dann aus
+      if (!s.id.endsWith('k')) expect(s.grammar, s.ja).not.toBe('')
       expect(s.romaji, s.ja).toMatch(/^"?[A-Z]/)
       for (const t of s.tokens) if (t.f) expect(t.f.map((f) => f.s).join(''), s.ja).toBe(t.s)
     }
