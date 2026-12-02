@@ -58,7 +58,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
           return (
             <li key={w.id} className="card space-y-2 p-4">
               <div className="flex items-start gap-3">
-                <span className="text-3xl">{w.emoji}</span>
+                {settings.emoji && <span className="text-3xl">{w.emoji}</span>}
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-baseline gap-x-2">
                     <span lang="ja" className="text-2xl font-bold">

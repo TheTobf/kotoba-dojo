@@ -1,10 +1,11 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type TouchEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import type { Grade } from 'ts-fsrs'
 import { loadData, type LearnData } from '../data'
 import { db } from '../db'
 import { speak, stopSpeaking } from '../audio'
+import { audioDateien, vorladen } from '../offline'
 import { DEFAULT_SETTINGS, type CardState, type Settings } from '../types'
 import { buildQueue, countNewToday, markKnown, previewIntervals, rate, Rating, type QueueItem } from '../srs'
 import { flipSound, rateSound, tickSound, unlockSound, vibrate } from '../sfx'
@@ -16,6 +17,7 @@ import SentenceText from '../components/SentenceText'
 import PlayButtons from '../components/PlayButtons'
 import Typewriter from '../components/Typewriter'
 import WortListe from '../components/WortListe'
+import Hoermodus from '../components/Hoermodus'
 import KanjiUeben, { kanjiVon } from '../components/KanjiUeben'
 import { KanjiTippbar } from '../components/SentenceText'
 import { ShadowFenster } from '../components/Shadowing'
@@ -49,6 +51,7 @@ export default function Vokabeln() {
   const [session, setSession] = useState<Session>()
   const [result, setResult] = useState<Result>()
   const [newToday, setNewToday] = useState(0)
+  const [hoeren, setHoeren] = useState(false)
   const cardsArr = useLiveQuery(() => db.cards.where('kind').equals('vokabel').toArray())
   const stored = useLiveQuery(() => db.settings.get('me'))
   const settings: Settings = { ...DEFAULT_SETTINGS, ...stored }
@@ -61,6 +64,11 @@ export default function Vokabeln() {
     () => (data && cardsArr ? buildQueue(data.words, cardsArr, settings.newPerDay, newToday) : []),
     [data, cardsArr, settings.newPerDay, newToday],
   )
+
+  // Heutige Karten (Wiederholungen + neue Wörter) gleich vorladen, damit der Ton auch im Zug ohne Netz kommt.
+  useEffect(() => {
+    if (data && plan.length) void vorladen(audioDateien(data, plan.map((q) => q.word.id)))
+  }, [data, plan.length]) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!data || !cardsArr) return <p className="opacity-60">Lade Wörter …</p>
 
@@ -77,6 +85,8 @@ export default function Vokabeln() {
     setResult({ session: s, ...reached })
     setTimeout(sammeln, 250)
   }
+
+  if (hoeren) return <Hoermodus data={data} cards={cardsArr} settings={settings} onClose={() => setHoeren(false)} />
 
   if (session) {
     return <Lernen data={data} session={session} settings={settings}
@@ -127,6 +137,14 @@ export default function Vokabeln() {
               </>
             )}
           </div>
+
+          <button onClick={() => setHoeren(true)} className="card flex w-full items-center gap-4 p-4 text-left">
+            <span className="text-4xl">🚗</span>
+            <span className="min-w-0 flex-1">
+              <span className="block font-bold">Hörmodus – freihändig</span>
+              <span className="block text-sm opacity-70">Fürs Auto: Wort, Bedeutung und Satz laufen von allein, du sprichst nach.</span>
+            </span>
+          </button>
 
           <div className="card flex items-center gap-4 p-4">
             <div className="mascot text-4xl" title={begleiter.name}>{begleiter.icon}</div>
@@ -191,6 +209,13 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
   const [ueben, setUeben] = useState<{ wort: string; start: string }>()
   const [shadow, setShadow] = useState(false)
   const shownAt = useRef(Date.now())
+  // Wischen auf der Karte (eine Hand): vorne → umdrehen; hinten → rechts = Gut, links = Nochmal
+  const touch = useRef<{ x: number; y: number } | null>(null)
+  const wischte = useRef(false)
+  const onTouchStart = (e: TouchEvent) => {
+    touch.current = { x: e.touches[0].clientX, y: e.touches[0].clientY }
+    wischte.current = false
+  }
   const sfx = { volume: settings.volume, muted: settings.muted }
 
   useEffect(() => { setFlipped(false); setSkipType(!settings.typewriter); shownAt.current = Date.now() }, [session.idx, settings.typewriter])
@@ -296,6 +321,19 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
     }
   }, [busy, item, session, advance]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  const onTouchEnd = (e: TouchEvent) => {
+    const t = touch.current
+    touch.current = null
+    if (!t || !settings.grosseKnoepfe) return
+    const dx = e.changedTouches[0].clientX - t.x
+    const dy = e.changedTouches[0].clientY - t.y
+    if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.5) return
+    wischte.current = true
+    setTimeout(() => { wischte.current = false }, 400)
+    if (!flipped) flip()
+    else void answer(dx > 0 ? Rating.Good : Rating.Again)
+  }
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || document.body.dataset.modal) return
@@ -338,7 +376,8 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
           className="btn min-h-10 px-3 text-sm disabled:opacity-30">Weiter →</button>
       </div>
 
-      <div className="flip-scene" onClick={flip}>
+      <div className="flip-scene" onClick={() => { if (!wischte.current) flip() }}
+        onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
         <div className={`flip-card cursor-pointer select-none ${flipped ? 'is-flipped' : ''}`}>
           {/* Vorderseite */}
           <div className="flip-face card flex min-h-80 flex-col items-center justify-center gap-3 p-6"
@@ -365,7 +404,7 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
           {/* Rückseite */}
           <div className="flip-face flip-back card flex min-h-80 flex-col gap-3 p-6">
             <div className="flex items-start gap-3">
-              <span className="text-4xl">{word.emoji}</span>
+              {settings.emoji && <span className="text-4xl">{word.emoji}</span>}
               <div className="min-w-0 flex-1">
                 <div lang="ja" className="text-4xl font-bold">
                   <KanjiTippbar text={word.surface} onKanji={(c) => setUeben({ wort: word.surface, start: c })} />
@@ -421,15 +460,39 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
 
       {flipped ? (
         <div className="space-y-2">
-          <div className="grid grid-cols-4 gap-2">
-            {BUTTONS.map((b) => (
-              <button key={b.grade} disabled={busy} onClick={() => answer(b.grade)}
-                className={`btn flex-col gap-0 py-2 ${b.cls}`}>
-                <span className="font-bold">{b.label}</span>
-                <span className="text-xs opacity-70">{intervals[b.grade - 1]}</span>
-              </button>
-            ))}
-          </div>
+          {settings.grosseKnoepfe ? (
+            <>
+              {/* Eine Hand: Schwer/Einfach klein, Nochmal/Gut groß im Daumenbereich (oder auf der Karte wischen) */}
+              <div className="grid grid-cols-2 gap-2">
+                {BUTTONS.filter((b) => b.grade === Rating.Hard || b.grade === Rating.Easy).map((b) => (
+                  <button key={b.grade} disabled={busy} onClick={() => answer(b.grade)}
+                    className={`btn min-h-11 gap-2 py-1 text-sm ${b.cls}`}>
+                    <span className="font-bold">{b.label}</span>
+                    <span className="text-xs opacity-70">{intervals[b.grade - 1]}</span>
+                  </button>
+                ))}
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                {BUTTONS.filter((b) => b.grade === Rating.Again || b.grade === Rating.Good).map((b) => (
+                  <button key={b.grade} disabled={busy} onClick={() => answer(b.grade)}
+                    className={`btn min-h-24 flex-col gap-0 text-2xl ${b.cls}`}>
+                    <span className="font-bold">{b.grade === Rating.Again ? '← ' : ''}{b.label}{b.grade === Rating.Good ? ' →' : ''}</span>
+                    <span className="text-sm opacity-70">{intervals[b.grade - 1]}</span>
+                  </button>
+                ))}
+              </div>
+            </>
+          ) : (
+            <div className="grid grid-cols-4 gap-2">
+              {BUTTONS.map((b) => (
+                <button key={b.grade} disabled={busy} onClick={() => answer(b.grade)}
+                  className={`btn flex-col gap-0 py-2 ${b.cls}`}>
+                  <span className="font-bold">{b.label}</span>
+                  <span className="text-xs opacity-70">{intervals[b.grade - 1]}</span>
+                </button>
+              ))}
+            </div>
+          )}
           {/* Auch nach dem Umdrehen: erst den Satz hören, dann das Wort als bekannt überspringen */}
           <button onClick={known} disabled={busy} className="btn w-full bg-matcha/20 text-emerald-700 dark:text-matcha">
             Kenn ich schon <span className="text-xs opacity-70">· {isNew ? 'Kontrolle in 7 T' : 'erst in ~6 Mon. wieder'}</span>
@@ -437,7 +500,7 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
         </div>
       ) : (
         <div className="flex gap-2">
-          <button onClick={flip} className="btn-primary flex-1">Umdrehen</button>
+          <button onClick={flip} className={`btn-primary flex-1 ${settings.grosseKnoepfe ? 'min-h-24 text-2xl' : ''}`}>Umdrehen</button>
           <button onClick={known} disabled={busy} className="btn bg-matcha/20 text-emerald-700 dark:text-matcha"
             title={isNew ? 'Überspringt das Lernen – Kontrolle in 7 Tagen' : 'Sitzt sicher – kommt erst in ~6 Monaten wieder'}>
             Kenn ich schon
@@ -447,6 +510,9 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
       <p className="hidden text-center text-xs opacity-40 md:block">
         Leertaste = umdrehen · 1–4 = bewerten · K = kenn ich schon
       </p>
+      {settings.grosseKnoepfe && (
+        <p className="text-center text-xs opacity-40 md:hidden">Karte wischen: vorne umdrehen · hinten → Gut, ← Nochmal</p>
+      )}
     </section>
   )
 }

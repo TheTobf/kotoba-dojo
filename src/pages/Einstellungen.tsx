@@ -1,6 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { db, exportBackup, importBackup } from '../db'
+import { loadData } from '../data'
+import { audioDateien, speicherBehalten, unterwegsWoerter, vorladen } from '../offline'
 import { DEFAULT_PROFILE, DEFAULT_SETTINGS, type Settings } from '../types'
 import { THEMEN } from '../motivation'
 import { letzterSync, synchronisieren, syncToken } from '../sync'
@@ -56,6 +58,8 @@ export default function Einstellungen() {
         <Toggle label="Audio automatisch abspielen" value={s.autoplayAudio} onChange={(v) => set({ autoplayAudio: v })} />
         <Toggle label="Beispielsatz schon auf der Vorderseite (sonst nur das Wort)" value={s.vorderseite === 'satz'}
           onChange={(v) => set({ vorderseite: v ? 'satz' : 'wort' })} />
+        <Toggle label="Emojis auf den Karten zeigen" value={s.emoji} onChange={(v) => set({ emoji: v })} />
+        <Toggle label="Große Bewerten-Knöpfe und Wischen (eine Hand)" value={s.grosseKnoepfe} onChange={(v) => set({ grosseKnoepfe: v })} />
         <Toggle label="Ton aus" value={s.muted} onChange={(v) => set({ muted: v })} />
         <Row label={`Lautstärke: ${Math.round(s.volume * 100)} %`}>
           <input type="range" min={0} max={1} step={0.05} value={s.volume}
@@ -64,6 +68,7 @@ export default function Einstellungen() {
         <Toggle label="Vibration" value={s.vibration} onChange={(v) => set({ vibration: v })} />
       </div>
 
+      <Offline />
       <Sync />
       <Daten />
 
@@ -78,6 +83,43 @@ export default function Einstellungen() {
 }
 
 /** Sicherung als JSON-Datei exportieren und auf einem anderen Gerät wieder einlesen. */
+function Offline() {
+  const [stand, setStand] = useState<{ fertig: number; gesamt: number }>()
+  const [busy, setBusy] = useState(false)
+  const laden = async () => {
+    setBusy(true)
+    try {
+      const [data, cards] = await Promise.all([loadData(), db.cards.toArray()])
+      const dateien = audioDateien(data, unterwegsWoerter(data, cards, 250))
+      await speicherBehalten()
+      await vorladen(dateien, (fertig, gesamt) => setStand({ fertig, gesamt }))
+    } finally {
+      setBusy(false)
+    }
+  }
+  return (
+    <div className="card space-y-3 p-4">
+      <div className="font-bold">🚆 Offline für unterwegs</div>
+      <p className="text-sm opacity-70">
+        Lädt die Aussprache für alle Wiederholungen und die nächsten 250 neuen Wörter aufs Handy –
+        dann klappt es auch im Zug ohne Netz. Am besten zu Hause im WLAN.
+        Die Karten für heute lädt die App beim Öffnen der Vokabeln automatisch.
+      </p>
+      <button onClick={laden} disabled={busy} className="btn-primary w-full">
+        {busy ? 'Lade …' : 'Jetzt für unterwegs laden'}
+      </button>
+      {stand && (
+        <div className="space-y-1">
+          <div className="h-2 overflow-hidden rounded-full bg-black/10 dark:bg-white/10">
+            <div className="h-full rounded-full bg-sakura transition-all" style={{ width: `${(100 * stand.fertig) / Math.max(1, stand.gesamt)}%` }} />
+          </div>
+          <div className="text-sm opacity-70">{stand.fertig} von {stand.gesamt} Aufnahmen{!busy && ' – fertig ✓'}</div>
+        </div>
+      )}
+    </div>
+  )
+}
+
 function Daten() {
   const [msg, setMsg] = useState<string>()
   const exportieren = async () => {

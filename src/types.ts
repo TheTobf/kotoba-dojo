@@ -147,6 +147,8 @@ export interface Settings {
   satzVorne: boolean    // veraltet (vor dem Sprint): Beispielsatz auf der Vorderseite – wird nicht mehr verwendet
   /** Vorderseite: 'wort' = nur das Wort (Kanji, sonst Kana) ohne Furigana; 'satz' = Wort + Beispielsatz. */
   vorderseite: 'wort' | 'satz'
+  emoji: boolean        // Emoji auf Karte und in der Wortliste zeigen
+  grosseKnoepfe: boolean // Karteikarte für eine Hand: große Bewerten-Knöpfe unten + Wischen
   accent: string        // Farbthema (muss freigeschaltet sein)
   companion: string     // Begleiter-Tierchen (Belohnungs-ID)
   cardPattern: string   // Kartenmuster ('' = keins)
@@ -169,6 +171,8 @@ export const DEFAULT_SETTINGS: Settings = {
   typewriter: true,
   satzVorne: false,
   vorderseite: 'wort',
+  emoji: false,
+  grosseKnoepfe: true,
   accent: 'sakura',
   companion: 'tier-neko',
   cardPattern: '',
