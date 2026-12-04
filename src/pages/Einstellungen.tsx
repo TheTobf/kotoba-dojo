@@ -72,6 +72,10 @@ export default function Einstellungen() {
       <Sync />
       <Daten />
 
+      <p className="text-center text-xs opacity-50">
+        App-Stand: {new Date(__APP_STAND__).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })}
+      </p>
+
       <div className="card space-y-1 p-4 text-xs opacity-70">
         <div className="font-bold">Quellen & Lizenzen</div>
         <p>Wörterbuch: JMdict/KANJIDIC2 (EDRDG, CC BY-SA 4.0) · Strichreihenfolge: KanjiVG (CC BY-SA 3.0) · Häufigkeit: Leeds-Korpus</p>

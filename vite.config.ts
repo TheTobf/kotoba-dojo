@@ -9,6 +9,8 @@ const base = process.env.GITHUB_PAGES ? '/kotoba-dojo/' : '/'
 
 export default defineConfig({
   base,
+  // App-Stand, in den Einstellungen sichtbar – so sieht man, ob das Handy schon die neue Version hat.
+  define: { __APP_STAND__: JSON.stringify(new Date().toISOString()) },
   // Rohdaten (hunderte MB) und Arbeitsdateien nicht beobachten/scannen.
   server: { watch: { ignored: ['**/scripts/raw/**', '**/scripts/work/**'] } },
   optimizeDeps: { entries: ['index.html'] },
