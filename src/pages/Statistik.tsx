@@ -8,6 +8,7 @@ import { heatmap, prognose, trefferquote } from '../statistik'
 import { DEFAULT_PROFILE, type CardKind } from '../types'
 import { ALLE_BELOHNUNGEN } from '../content/pass'
 import { omamoriVerfuegbar } from '../pass'
+import Heute from '../components/Heute'
 
 const ART: Record<CardKind, string> = { vokabel: 'Vokabeln', quiz: 'Quiz', zeichen: 'Zeichen' }
 
@@ -55,6 +56,8 @@ export default function Statistik() {
           </div>
         </div>
       </div>
+
+      <Heute />
 
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         <Zahl n={`${woerter}`} sub={`von ${total} Wörtern`} />

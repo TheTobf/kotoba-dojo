@@ -130,6 +130,7 @@ export interface Profile {
   activeDays: Record<string, number> // Tag → Anzahl Karten (Heatmap)
   seasonXp?: Record<string, number>  // Reise-Pass: XP je Saison
   omamoriUsed?: number               // verbrauchte Streak-Glücksbringer
+  lernzeit?: Record<string, number>  // Lerntag (YYYY-MM-DD, ab 4 Uhr) → Sekunden aktiv gelernt
 }
 
 export interface Settings {
