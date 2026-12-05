@@ -18,6 +18,7 @@ import PlayButtons from '../components/PlayButtons'
 import Typewriter from '../components/Typewriter'
 import WortListe from '../components/WortListe'
 import Hoermodus from '../components/Hoermodus'
+import Heute from '../components/Heute'
 import KanjiUeben, { kanjiVon } from '../components/KanjiUeben'
 import { KanjiTippbar } from '../components/SentenceText'
 import { ShadowFenster } from '../components/Shadowing'
@@ -137,6 +138,8 @@ export default function Vokabeln() {
               </>
             )}
           </div>
+
+          <Heute />
 
           <button onClick={() => setHoeren(true)} className="card flex w-full items-center gap-4 p-4 text-left">
             <span className="text-4xl">🚗</span>

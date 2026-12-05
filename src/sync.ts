@@ -67,6 +67,7 @@ export function mergeProfile(a?: Profile, b?: Profile): Profile | undefined {
     unlockedThemes: [...new Set([...a.unlockedThemes, ...b.unlockedThemes])],
     activeDays: maxJe(a.activeDays, b.activeDays),
     seasonXp: maxJe(a.seasonXp, b.seasonXp),
+    lernzeit: maxJe(a.lernzeit, b.lernzeit),
     omamoriUsed: Math.max(a.omamoriUsed ?? 0, b.omamoriUsed ?? 0),
   }
 }

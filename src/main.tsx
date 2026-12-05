@@ -4,9 +4,11 @@ import { HashRouter } from 'react-router-dom'
 import './index.css'
 import App from './App'
 import { autoSync } from './sync'
+import { startLernzeit } from './lernzeit'
 import { registerSW } from 'virtual:pwa-register'
 
 autoSync()
+startLernzeit()
 
 // Neue Version sofort übernehmen: Sonst bleibt die App auf dem Handy-Startbildschirm tagelang auf dem alten Stand.
 // Beim Öffnen/Zurückholen und stündlich nachsehen; gibt es eine neue Version, lädt die Seite einmal neu.
