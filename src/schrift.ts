@@ -1,5 +1,5 @@
 import type { LearnData } from './data'
-import { State } from './srs'
+import { istFaellig, State } from './srs'
 import type { CardState, Kana, SchriftStufe } from './types'
 
 /** Ein übbares Zeichen – Kana oder Kanji. `answer` = Romaji bzw. deutsche Bedeutung. */
@@ -58,7 +58,7 @@ export function unlockedStages(progress: Record<SchriftStufe, number>): Set<Schr
  * aufgefüllt mit schon bekannten.
  */
 export function pickRound(glyphs: Glyph[], cards: Map<string, CardState>, n = 12, newMax = 5, now = Date.now(), rand = Math.random) {
-  const due = glyphs.filter((g) => { const c = cards.get(g.char); return c && c.due <= now }).sort((a, b) => cards.get(a.char)!.due - cards.get(b.char)!.due)
+  const due = glyphs.filter((g) => { const c = cards.get(g.char); return c && istFaellig(c, now) }).sort((a, b) => cards.get(a.char)!.due - cards.get(b.char)!.due)
   const fresh = glyphs.filter((g) => !cards.get(g.char)).slice(0, newMax)
   const known = glyphs.filter((g) => { const c = cards.get(g.char); return c && c.due > now }).sort(() => rand() - 0.5)
   const out: Glyph[] = []

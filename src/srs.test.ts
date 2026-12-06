@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { KotobaDB } from './db'
-import { buildQueue, countNewToday, markKnown, previewIntervals, rate, Rating, State } from './srs'
+import { buildQueue, countNewToday, markKnown, previewIntervals, rate, Rating, State, istFaellig } from './srs'
 import { learnedIds, newlyReached, situationStatus } from './progress'
 import type { Word } from './types'
 
@@ -66,5 +66,20 @@ describe('Ziele', () => {
     const after = learnedIds(await d.cards.toArray())
     expect(situationStatus(all, after).find((x) => x.s.id === 'gruessen')?.ready).toBe(true)
     expect(newlyReached(all, new Set(), after).situationen.map((s) => s.id)).toContain('gruessen')
+  })
+})
+
+describe('istFaellig (Lerntag ab 4 Uhr)', () => {
+  const abend = new Date(2026, 11, 5, 21, 0).getTime()
+  const morgen = new Date(2026, 11, 6, 7, 0).getTime()
+  it('1-Tages-Wiederholung von gestern Abend ist morgens schon dran', () => {
+    expect(istFaellig({ due: abend + 86_400_000, scheduled_days: 1 }, morgen)).toBe(true)
+  })
+  it('aber nicht noch am selben Abend', () => {
+    expect(istFaellig({ due: abend + 86_400_000, scheduled_days: 1 }, abend + 60_000)).toBe(false)
+  })
+  it('kurze Lernschritte bleiben minutengenau', () => {
+    expect(istFaellig({ due: morgen + 10 * 60_000, scheduled_days: 0 }, morgen)).toBe(false)
+    expect(istFaellig({ due: morgen - 1, scheduled_days: 0 }, morgen)).toBe(true)
   })
 })

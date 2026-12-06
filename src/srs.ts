@@ -39,13 +39,23 @@ export function startOfDay(now = Date.now()) {
   return d.getTime()
 }
 
+/**
+ * Fällig? Karten mit einem Abstand von mindestens einem Tag kommen wie bei Anki schon ab Beginn ihres Lerntags
+ * (4 Uhr) – nicht erst exakt 24 h nach der letzten Bewertung. Wer abends lernt, hat die Wiederholungen also
+ * morgens im Zug. Kurze Lernschritte (Minuten) bleiben minutengenau.
+ */
+export function istFaellig(c: Pick<CardState, 'due' | 'scheduled_days'>, now = Date.now()) {
+  if (c.due <= now) return true
+  return c.scheduled_days >= 1 && c.due < startOfDay(now) + DAY
+}
+
 export interface QueueItem { word: Word; card?: CardState }
 
 /** Fällige Wiederholungen zuerst, dann neue Wörter bis zum Tageslimit (in Lernreihenfolge). */
 export function buildQueue(words: Word[], cards: CardState[], newPerDay: number, newToday: number, now = Date.now()): QueueItem[] {
   const byId = new Map(words.map((w) => [w.id, w]))
   const due = cards
-    .filter((c) => c.kind === 'vokabel' && c.due <= now && byId.has(c.refId))
+    .filter((c) => c.kind === 'vokabel' && istFaellig(c, now) && byId.has(c.refId))
     .sort((a, b) => a.due - b.due)
     .map((c) => ({ word: byId.get(c.refId)!, card: c }))
   const seen = new Set(cards.filter((c) => c.kind === 'vokabel').map((c) => c.refId))
@@ -135,7 +145,7 @@ export function quizQueue(words: Word[], cards: CardState[], size = 10, now = Da
   const byId = new Map(words.map((w) => [w.id, w]))
   const learned = new Set(cards.filter((c) => c.kind === 'vokabel' && isLearned(c)).map((c) => c.refId))
   const quiz = cards.filter((c) => c.kind === 'quiz' && byId.has(c.refId))
-  const due = quiz.filter((c) => c.due <= now).sort((a, b) => a.due - b.due)
+  const due = quiz.filter((c) => istFaellig(c, now)).sort((a, b) => a.due - b.due)
     .map((c) => ({ word: byId.get(c.refId)!, card: c }))
   const inQuiz = new Set(quiz.map((c) => c.refId))
   const fresh = words.filter((w) => learned.has(w.id) && !inQuiz.has(w.id))
