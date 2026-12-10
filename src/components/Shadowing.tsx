@@ -61,7 +61,7 @@ export function ShadowSatz({ s, settings, onUrteil }: { s: Sentence; settings: S
     <div className="space-y-4">
       <div className="rounded-xl bg-black/[0.03] p-3 dark:bg-white/[0.04]">
         <SentenceText sentence={s} furigana={settings.furigana} className="text-2xl" />
-        <div className="text-sm opacity-60">{s.romaji}</div>
+        {settings.romaji && <div className="text-sm opacity-60">{s.romaji}</div>}
         <div className="mt-1">{s.de}</div>
       </div>
 

@@ -255,6 +255,11 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
     void db.settings.put({ ...settings, furigana: !settings.furigana })
   }
 
+  const romajiUmschalten = (e: { stopPropagation: () => void }) => {
+    e.stopPropagation()
+    void db.settings.put({ ...settings, romaji: !settings.romaji })
+  }
+
   const advance = useCallback((next: Session) => {
     next = { ...next, max: Math.max(next.max, next.idx) }
     if (next.idx >= next.queue.length) onFinish(next)
@@ -413,7 +418,7 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
                   <KanjiTippbar text={word.surface} onKanji={(c) => setUeben({ wort: word.surface, start: c })} />
                 </div>
                 <div className="opacity-70">
-                  {hasKanji && <span lang="ja">{word.reading} · </span>}{word.romaji} · <span className="text-sm">{word.pos}</span>
+                  {hasKanji && <span lang="ja">{word.reading} · </span>}{settings.romaji && <>{word.romaji} · </>}<span className="text-sm">{word.pos}</span>
                 </div>
               </div>
               <span onClick={(e) => e.stopPropagation()}>
@@ -435,13 +440,20 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
                       className="ml-1 h-9 w-9 rounded-full bg-yuzu/20 text-base transition hover:bg-yuzu/30 active:scale-90">🎙️</button>
                   </span>
                 </div>
-                <div className="text-sm opacity-60">{sentence.romaji}</div>
+                {settings.romaji && <div className="text-sm opacity-60">{sentence.romaji}</div>}
                 <div className="mt-1">{sentence.de}</div>
-                <button type="button" onClick={furiganaUmschalten} aria-pressed={settings.furigana}
-                  className={`mt-2 rounded-full px-3 py-1 text-xs font-bold transition active:scale-95 ${
-                    settings.furigana ? 'bg-sakura/15 text-sakura' : 'bg-black/5 opacity-70 dark:bg-white/10'}`}>
-                  <span lang="ja">ふりがな</span> {settings.furigana ? 'an' : 'aus'}
-                </button>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  <button type="button" onClick={furiganaUmschalten} aria-pressed={settings.furigana}
+                    className={`rounded-full px-3 py-1 text-xs font-bold transition active:scale-95 ${
+                      settings.furigana ? 'bg-sakura/15 text-sakura' : 'bg-black/5 opacity-70 dark:bg-white/10'}`}>
+                    <span lang="ja">ふりがな</span> {settings.furigana ? 'an' : 'aus'}
+                  </button>
+                  <button type="button" onClick={romajiUmschalten} aria-pressed={settings.romaji}
+                    className={`rounded-full px-3 py-1 text-xs font-bold transition active:scale-95 ${
+                      settings.romaji ? 'bg-sakura/15 text-sakura' : 'bg-black/5 opacity-70 dark:bg-white/10'}`}>
+                    Romaji {settings.romaji ? 'an' : 'aus'}
+                  </button>
+                </div>
               </div>
             )}
             {kanjiVon(word.surface, data).length > 0 && (

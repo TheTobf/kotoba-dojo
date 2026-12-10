@@ -65,7 +65,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
                       <KanjiTippbar text={w.surface} onKanji={(k) => setUeben({ wort: w.surface, start: k })} />
                     </span>
                     <span lang="ja" className="opacity-70">{w.reading}</span>
-                    <span className="text-sm opacity-50">{w.romaji} · {w.pos}</span>
+                    <span className="text-sm opacity-50">{settings.romaji && <>{w.romaji} · </>}{w.pos}</span>
                   </div>
                   <div>{w.meaningsDe.join(', ')}</div>
                   <div className="mt-1 text-xs opacity-60">
@@ -81,7 +81,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
                       onKanji={(k) => setUeben(w.surface.includes(k) ? { wort: w.surface, start: k } : { wort: k, start: k })} />
                     <PlayButtons text={s.ja} file={s.audio} credit={s.audioCredit} size="sm" />
                   </div>
-                  <div className="text-sm opacity-60">{s.romaji}</div>
+                  {settings.romaji && <div className="text-sm opacity-60">{s.romaji}</div>}
                   <div className="mt-1">{s.de}</div>
                   {s.grammar && <div className="mt-2 text-sm opacity-80">💡 {s.grammar}</div>}
                   <div className="mt-2 text-xs opacity-50">
