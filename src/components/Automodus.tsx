@@ -209,7 +209,7 @@ export default function Automodus({ vorrat, settings, onDone }: {
       {s && (
         <div className="card p-5">
           <SentenceText sentence={s} furigana={settings.furigana} className="text-2xl" />
-          <div className="text-sm opacity-60">{s.romaji}</div>
+          {settings.romaji && <div className="text-sm opacity-60">{s.romaji}</div>}
           <div className="mt-1">{s.de}</div>
           {stand.versuche > 1 && <div className="mt-2 text-xs opacity-60">Versuch {stand.versuche} von {MAX_VERSUCHE}</div>}
         </div>

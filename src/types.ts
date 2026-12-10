@@ -140,6 +140,7 @@ export interface Settings {
   dailyGoalType: 'karten' | 'minuten'
   theme: 'hell' | 'dunkel' | 'system'
   furigana: boolean
+  romaji: boolean       // Romaji-Umschrift unter Wörtern und Sätzen zeigen
   autoplayAudio: boolean
   volume: number        // 0..1
   muted: boolean
@@ -165,6 +166,7 @@ export const DEFAULT_SETTINGS: Settings = {
   dailyGoalType: 'karten',
   theme: 'system',
   furigana: true,
+  romaji: true,
   autoplayAudio: true,
   volume: 0.7,
   muted: false,
