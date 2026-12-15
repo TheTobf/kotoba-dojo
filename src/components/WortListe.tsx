@@ -63,6 +63,11 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
                   <div className="flex flex-wrap items-baseline gap-x-2">
                     <span lang="ja" className="text-2xl font-bold">
                       <KanjiTippbar text={w.surface} onKanji={(k) => setUeben({ wort: w.surface, start: k })} />
+                      {w.kanjiForm && (
+                        <span className="inline-block whitespace-nowrap text-lg font-normal opacity-60">
+                          （<KanjiTippbar text={w.kanjiForm} onKanji={(k) => setUeben({ wort: w.kanjiForm!, start: k })} />）
+                        </span>
+                      )}
                     </span>
                     <span lang="ja" className="opacity-70">{w.reading}</span>
                     <span className="text-sm opacity-50">{settings.romaji && <>{w.romaji} · </>}{w.pos}</span>
@@ -78,7 +83,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
                 <div className="rounded-xl bg-black/[0.03] p-3 dark:bg-white/[0.04]">
                   <div className="flex items-start gap-2">
                     <SentenceText sentence={s} furigana={furigana} className="flex-1 text-xl"
-                      onKanji={(k) => setUeben(w.surface.includes(k) ? { wort: w.surface, start: k } : { wort: k, start: k })} />
+                      onKanji={(k) => { const sw = w.kanjiForm ?? w.surface; setUeben(sw.includes(k) ? { wort: sw, start: k } : { wort: k, start: k }) }} />
                     <PlayButtons text={s.ja} file={s.audio} credit={s.audioCredit} size="sm" />
                   </div>
                   {settings.romaji && <div className="text-sm opacity-60">{s.romaji}</div>}

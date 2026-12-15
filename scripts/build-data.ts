@@ -12,6 +12,7 @@ import { join } from 'node:path'
 import * as wk from 'wanakana'
 import { analyse, buildTokenizer, hasKanji, type KToken } from './lib/nlp'
 import { attachAudio } from './lib/audio-manifest'
+import { withKanjiForm } from './lib/kanji-form'
 import type { Kanji, Sentence, Word, Wortart } from '../src/types'
 
 const N = Number(process.argv[2] ?? 200)
@@ -362,6 +363,7 @@ for (const [idx, p] of picked.entries()) {
     meaningsDe,
     meaningSource: m.meaningsDe ? 'claude' : 'jmdict',
     kanji: [...new Set([...surface].filter(hasKanji))],
+    ...withKanjiForm(e, surface, reading, sentence?.ja),
     sentenceIds: sentence ? [sentence.id] : [],
     ...(m.emoji && { emoji: m.emoji }),
   })

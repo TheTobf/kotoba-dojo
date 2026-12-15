@@ -8,7 +8,7 @@ Japanisch-Lern-App als PWA: Sätze statt Einzelwörter, Spaced Repetition (FSRS)
 
 | Bereich | Inhalt |
 |---|---|
-| 🃏 Vokabeln | Karteikarten wie Anki mit 3D-Drehung: vorne nur das Wort (Kanji, sonst Kana, ohne Furigana) mit Aussprache, hinten Lesung, Bedeutung, Beispielsatz mit Übersetzung und Furigana-Schalter; Schreibmaschinen-Text, Sounds, FSRS, „Kenn ich schon“ (→ 7 Tage), Wortliste, YouGlish-Link |
+| 🃏 Vokabeln | Karteikarten wie Anki mit 3D-Drehung: vorne nur das Wort (Kanji, sonst Kana, ohne Furigana – bei Kana-Wörtern klein die gängige Kanji-Form, z. B. ころ（頃）) mit Aussprache, hinten Lesung, Bedeutung, Beispielsatz mit Übersetzung und Furigana-Schalter; Schreibmaschinen-Text, Sounds, FSRS, „Kenn ich schon“ (→ 7 Tage), Wortliste, YouGlish-Link |
 | ❓ Quiz | Lückentext: Auswahl, Eintippen (Romaji → Kana), Hören, Gemischt – eigene FSRS-Karten |
 | 🧩 Satzbau | Sätze aus Kacheln bauen, Partikel-Lücken, 15 Grammatik-Lektionen mit Rollenfarben |
 | ✍️ Schrift | Hiragana → Katakana → Kanji (Freischaltung ab 80 %), Blitz-Erkennen, Hören, Memory, Nachzeichnen mit Strichprüfung |
