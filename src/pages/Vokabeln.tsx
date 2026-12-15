@@ -361,6 +361,8 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
   const sentence = data.sentences.get(word.sentenceIds[0])
   const isNew = !item.card
   const hasKanji = word.surface !== word.reading
+  /** Schreibweise zum Nachzeichnen: bei Kana-Wörtern die Kanji-Form (ころ → 頃) */
+  const schreibweise = word.kanjiForm ?? word.surface
   const remaining = session.queue.length - session.idx
 
   return (
@@ -395,6 +397,7 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
             </span>
             {/* Vorderseite: nur das Wort – Kanji, sonst Kana –, ohne Furigana. Die Aussprache läuft dazu. */}
             <div lang="ja" className={`font-bold leading-tight ${satzVorne && sentence ? 'text-5xl md:text-6xl' : 'text-7xl md:text-8xl'}`}>{word.surface}</div>
+            {word.kanjiForm && <div lang="ja" className="-mt-2 text-2xl opacity-50">{word.kanjiForm}</div>}
             <span onClick={(e) => e.stopPropagation()}>
               <PlayButtons text={word.reading} file={word.audio} credit={word.audioCredit} size="sm" />
             </span>
@@ -416,6 +419,11 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
               <div className="min-w-0 flex-1">
                 <div lang="ja" className="text-4xl font-bold">
                   <KanjiTippbar text={word.surface} onKanji={(c) => setUeben({ wort: word.surface, start: c })} />
+                  {word.kanjiForm && (
+                    <span className="inline-block whitespace-nowrap text-2xl font-normal opacity-60">
+                      （<KanjiTippbar text={word.kanjiForm} onKanji={(c) => setUeben({ wort: schreibweise, start: c })} />）
+                    </span>
+                  )}
                 </div>
                 <div className="opacity-70">
                   {hasKanji && <span lang="ja">{word.reading} · </span>}{settings.romaji && <>{word.romaji} · </>}<span className="text-sm">{word.pos}</span>
@@ -433,7 +441,7 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
               <div className="rounded-xl bg-black/[0.03] p-3 dark:bg-white/[0.04]">
                 <div className="flex items-start gap-2">
                   <SentenceText sentence={sentence} furigana={settings.furigana} className="flex-1 text-xl"
-                    onKanji={(c) => setUeben(word.surface.includes(c) ? { wort: word.surface, start: c } : { wort: c, start: c })} />
+                    onKanji={(c) => setUeben(schreibweise.includes(c) ? { wort: schreibweise, start: c } : { wort: c, start: c })} />
                   <span onClick={(e) => e.stopPropagation()}>
                     <PlayButtons text={sentence.ja} file={sentence.audio} credit={sentence.audioCredit} size="sm" />
                     <button type="button" aria-label="Shadowing" onClick={() => setShadow(true)}
@@ -456,10 +464,10 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
                 </div>
               </div>
             )}
-            {kanjiVon(word.surface, data).length > 0 && (
-              <button onClick={(e) => { e.stopPropagation(); setUeben({ wort: word.surface, start: kanjiVon(word.surface, data)[0] }) }}
+            {kanjiVon(schreibweise, data).length > 0 && (
+              <button onClick={(e) => { e.stopPropagation(); setUeben({ wort: schreibweise, start: kanjiVon(schreibweise, data)[0] }) }}
                 className="self-start text-sm text-sakura underline-offset-4 hover:underline">
-                ✍️ Kanji nachzeichnen ({kanjiVon(word.surface, data).join('')})
+                ✍️ Kanji nachzeichnen ({kanjiVon(schreibweise, data).join('')})
               </button>
             )}
             <a href={`https://youglish.com/pronounce/${encodeURIComponent(word.surface)}/japanese`} target="_blank" rel="noreferrer"

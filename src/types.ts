@@ -13,6 +13,8 @@ export interface Word {
   lesson: number        // Lektion à 6 Wörter
   freqRank?: number     // Häufigkeitsrang in der Leeds-Liste
   surface: string       // Schreibweise (Kanji/Kana)
+  /** gängige Kanji-Form, wenn das Wort üblicherweise in Kana geschrieben wird (ころ → 頃) */
+  kanjiForm?: string
   reading: string       // Lesung in Hiragana
   romaji: string
   pos: Wortart

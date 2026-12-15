@@ -18,6 +18,7 @@ import { join } from 'node:path'
 import * as wk from 'wanakana'
 import { analyse, buildTokenizer, hasKanji, type KToken } from './lib/nlp'
 import { attachAudio } from './lib/audio-manifest'
+import { withKanjiForm } from './lib/kanji-form'
 import type { Kanji, Sentence, Word, Wortart } from '../src/types'
 
 const ROOT = join(import.meta.dirname, '..')
@@ -166,6 +167,7 @@ for (const [id, m] of Object.entries(sprint)) {
     surface, reading, romaji: wk.toRomaji(reading), pos: wortart(pos),
     meaningsDe: m.m, meaningSource: 'claude',
     kanji: [...new Set([...surface].filter(hasKanji))],
+    ...withKanjiForm(e, surface, reading, m.ja),
     sentenceIds: [sid],
     ...(m.e && { emoji: m.e }),
     sprint: true,
