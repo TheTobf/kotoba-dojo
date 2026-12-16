@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { KotobaDB } from './db'
-import { buildQueue, countNewToday, markKnown, previewIntervals, rate, Rating, State, istFaellig } from './srs'
+import { buildQueue, countNewToday, markKnown, previewIntervals, rate, Rating, State, istFaellig, tagesplan } from './srs'
 import { learnedIds, newlyReached, situationStatus } from './progress'
 import type { Word } from './types'
 
@@ -66,6 +66,55 @@ describe('Ziele', () => {
     const after = learnedIds(await d.cards.toArray())
     expect(situationStatus(all, after).find((x) => x.s.id === 'gruessen')?.ready).toBe(true)
     expect(newlyReached(all, new Set(), after).situationen.map((s) => s.id)).toContain('gruessen')
+  })
+})
+
+describe('Neue Wörter erst nach Wiederholungen', () => {
+  const now = new Date(2026, 11, 16, 20, 0).getTime()
+  const MIN = 60_000
+
+  it('ohne Schalter: Wiederholungen und neue Wörter zusammen', async () => {
+    const d = new KotobaDB('nach-wdh-0')
+    const c = await rate(words[4], undefined, Rating.Good, undefined, d, now - 10 * DAY)
+    const tp = tagesplan(words, [{ ...c, due: now - 1000 }], 6, 0, now, false)
+    expect(tp.queue.length).toBe(7)
+    expect(tp.wartend).toEqual([])
+  })
+
+  it('sperrt neue Wörter, solange eine Wiederholung fällig ist', async () => {
+    const d = new KotobaDB('nach-wdh-1')
+    const c = await rate(words[4], undefined, Rating.Good, undefined, d, now - 10 * DAY)
+    const tp = tagesplan(words, [{ ...c, due: now - 1000 }], 6, 0, now, true)
+    expect(tp.queue.map((q) => q.word.id)).toEqual(['w5'])
+    expect(tp.faellig).toBe(1)
+    expect(tp.neu).toBe(0)
+    expect(tp.wartend.map((q) => q.word.rank)).toEqual([1, 2, 3, 4, 6, 7])
+  })
+
+  it('sperrt auch, wenn eine Karte erst in 10 Minuten wiederkommt („Nochmal“)', async () => {
+    const d = new KotobaDB('nach-wdh-2')
+    const c = await rate(words[4], undefined, Rating.Again, undefined, d, now)
+    expect(c.due - now).toBeLessThan(60 * MIN)
+    const tp = tagesplan(words, [c], 6, 0, now + 30_000, true)
+    expect(tp.queue).toEqual([])
+    expect(tp.spaeter.map((q) => q.word.id)).toEqual(['w5'])
+    expect(tp.wartend.map((q) => q.word.rank)).toEqual([1, 2, 3, 4, 6, 7])
+  })
+
+  it('gibt neue Wörter frei, sobald jede Karte auf morgen oder später steht', async () => {
+    const d = new KotobaDB('nach-wdh-3')
+    let c = await rate(words[4], undefined, Rating.Good, undefined, d, now - 30 * MIN)
+    c = await rate(words[4], c, Rating.Good, undefined, d, now - 15 * MIN)
+    expect(c.scheduled_days).toBeGreaterThanOrEqual(1)
+    const tp = tagesplan(words, [c], 6, 1, now, true)
+    expect(tp.wartend).toEqual([])
+    expect(tp.neu).toBe(5)
+    expect(tp.queue.every((q) => !q.card)).toBe(true)
+  })
+
+  it('Tageslimit gilt weiter: schon geschaffte neue Wörter zählen mit', () => {
+    expect(tagesplan(words, [], 15, 15, now, true).neu).toBe(0)
+    expect(buildQueue(words, [], 15, 10, now, true).length).toBe(5)
   })
 })
 

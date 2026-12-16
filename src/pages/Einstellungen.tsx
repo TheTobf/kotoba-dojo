@@ -49,6 +49,8 @@ export default function Einstellungen() {
           <input type="range" min={0} max={60} value={s.newPerDay}
             onChange={(e) => set({ newPerDay: +e.target.value })} className="accent-sakura" />
         </Row>
+        <Toggle label="Neue Wörter erst nach allen Wiederholungen des Tages" value={s.neueNachWiederholungen}
+          onChange={(v) => set({ neueNachWiederholungen: v })} />
         <Row label={`Tagesziel: ${s.dailyGoal} Karten`}>
           <input type="range" min={5} max={100} step={5} value={s.dailyGoal}
             onChange={(e) => set({ dailyGoal: +e.target.value })} className="accent-sakura" />

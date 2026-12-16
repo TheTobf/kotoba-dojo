@@ -138,6 +138,8 @@ export interface Profile {
 export interface Settings {
   id: 'me'
   newPerDay: number
+  /** Neue Wörter erst, wenn heute keine Wiederholung mehr offen ist (auch keine, die erst in ein paar Minuten kommt) */
+  neueNachWiederholungen: boolean
   dailyGoal: number
   dailyGoalType: 'karten' | 'minuten'
   theme: 'hell' | 'dunkel' | 'system'
@@ -164,6 +166,7 @@ export interface Settings {
 export const DEFAULT_SETTINGS: Settings = {
   id: 'me',
   newPerDay: 30, // Japanisch-Sprint: 30–40 neue Wörter an 5 Tagen pro Woche
+  neueNachWiederholungen: true, // Sprint-Ablauf: erst alle Wiederholungen, dann die neuen Wörter
   dailyGoal: 20,
   dailyGoalType: 'karten',
   theme: 'system',

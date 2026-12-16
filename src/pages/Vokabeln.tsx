@@ -7,7 +7,7 @@ import { db } from '../db'
 import { speak, stopSpeaking } from '../audio'
 import { audioDateien, vorladen } from '../offline'
 import { DEFAULT_SETTINGS, type CardState, type Settings } from '../types'
-import { buildQueue, countNewToday, markKnown, previewIntervals, rate, Rating, type QueueItem } from '../srs'
+import { countNewToday, markKnown, previewIntervals, rate, Rating, tagesplan, type QueueItem } from '../srs'
 import { flipSound, rateSound, tickSound, unlockSound, vibrate } from '../sfx'
 import { learnedIds, newlyReached, situationStatus } from '../progress'
 import { belohnen, sammeln, XP } from '../motivation'
@@ -57,26 +57,56 @@ export default function Vokabeln() {
   const stored = useLiveQuery(() => db.settings.get('me'))
   const settings: Settings = { ...DEFAULT_SETTINGS, ...stored }
 
+  // Neu berechnen, sobald eine Karte von heute fällig wird (z. B. „Nochmal“ nach 10 Min) oder die App wieder sichtbar ist
+  const [tick, setTick] = useState(0)
+
   useEffect(() => { loadData().then(setData) }, [])
   useEffect(() => { countNewToday().then(setNewToday) }, [cardsArr])
+  useEffect(() => {
+    const sichtbar = () => { if (document.visibilityState === 'visible') setTick((t) => t + 1) }
+    document.addEventListener('visibilitychange', sichtbar)
+    return () => document.removeEventListener('visibilitychange', sichtbar)
+  }, [])
 
   const cards = useMemo(() => new Map((cardsArr ?? []).map((c) => [c.refId, c])), [cardsArr])
-  const plan = useMemo(
-    () => (data && cardsArr ? buildQueue(data.words, cardsArr, settings.newPerDay, newToday) : []),
-    [data, cardsArr, settings.newPerDay, newToday],
+  const tp = useMemo(
+    () => (data && cardsArr
+      ? tagesplan(data.words, cardsArr, settings.newPerDay, newToday, Date.now(), settings.neueNachWiederholungen)
+      : undefined),
+    // tick: neu rechnen, wenn sich die Uhrzeit weiterbewegt hat (Date.now() oben)
+    [data, cardsArr, settings.newPerDay, newToday, settings.neueNachWiederholungen, tick], // eslint-disable-line react-hooks/exhaustive-deps
   )
+  const plan = tp?.queue ?? []
+  const naechste = tp?.spaeter[0]?.card?.due
 
-  // Heutige Karten (Wiederholungen + neue Wörter) gleich vorladen, damit der Ton auch im Zug ohne Netz kommt.
   useEffect(() => {
-    if (data && plan.length) void vorladen(audioDateien(data, plan.map((q) => q.word.id)))
-  }, [data, plan.length]) // eslint-disable-line react-hooks/exhaustive-deps
+    if (!naechste) return
+    const t = setTimeout(() => setTick((x) => x + 1), Math.min(Math.max(0, naechste - Date.now()) + 500, 3_600_000))
+    return () => clearTimeout(t)
+  }, [naechste])
 
-  if (!data || !cardsArr) return <p className="opacity-60">Lade Wörter …</p>
+  // Heutige Karten (Wiederholungen + neue Wörter, auch die noch wartenden) gleich vorladen,
+  // damit der Ton auch im Zug ohne Netz kommt.
+  const vorladenIds = [...plan, ...(tp?.wartend ?? [])].map((q) => q.word.id)
+  useEffect(() => {
+    if (data && vorladenIds.length) void vorladen(audioDateien(data, vorladenIds))
+  }, [data, vorladenIds.length]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const start = () => {
+  if (!data || !cardsArr || !tp) return <p className="opacity-60">Lade Wörter …</p>
+
+  const start = (queue: QueueItem[] = plan) => {
     setResult(undefined)
-    setSession({ queue: plan, idx: 0, before: learnedIds(cardsArr), started: Date.now(), reviewed: 0, good: 0, known: 0, vorher: {}, max: 0 })
+    setSession({ queue, idx: 0, before: learnedIds(cardsArr), started: Date.now(), reviewed: 0, good: 0, known: 0, vorher: {}, max: 0 })
   }
+
+  /** Tageslimit für neue Wörter in 5er-Schritten (0–60, wie der Regler in den Einstellungen) */
+  const limitAendern = (richtung: 1 | -1) => {
+    const n = settings.newPerDay
+    const neu = richtung > 0 ? Math.floor(n / 5) * 5 + 5 : Math.ceil(n / 5) * 5 - 5
+    void db.settings.put({ ...settings, newPerDay: Math.min(60, Math.max(0, neu)) })
+  }
+  const nachWdhUmschalten = () =>
+    void db.settings.put({ ...settings, neueNachWiederholungen: !settings.neueNachWiederholungen })
 
   const finish = async (s: Session) => {
     const after = learnedIds(await db.cards.toArray())
@@ -94,9 +124,8 @@ export default function Vokabeln() {
       onUpdate={setSession} onFinish={finish} onCancel={() => finish(session)} />
   }
 
-  const dueCount = plan.filter((q) => q.card).length
-  const newCount = plan.length - dueCount
-  const nextLesson = plan.find((q) => !q.card)?.word.lesson
+  const gesperrt = tp.wartend.length > 0
+  const nextLesson = (plan.find((q) => !q.card) ?? tp.wartend[0])?.word.lesson
   const learned = learnedIds(cardsArr)
   const nextGoal = situationStatus(data.words, learned).filter((x) => !x.ready).sort((a, b) => b.pct - a.pct)[0]
   const begleiter = ALLE_BELOHNUNGEN.find((b) => b.id === settings.companion) ?? NEKO
@@ -121,22 +150,46 @@ export default function Vokabeln() {
           {result && <Ergebnis result={result} />}
 
           <div className="card space-y-4 p-6 text-center">
-            {plan.length ? (
-              <>
-                <div className="flex justify-center gap-8">
-                  <Stat n={dueCount} label="Wiederholungen" cls="text-neon" />
-                  <Stat n={newCount} label="neue Wörter" cls="text-sakura" />
-                </div>
-                {nextLesson && newCount > 0 && <p className="opacity-70">Heute neu: Lektion {nextLesson}</p>}
-                <button onClick={start} className="btn-primary w-full text-lg">Los geht’s</button>
-              </>
-            ) : (
+            {!plan.length && !gesperrt && (
               <>
                 <div className="text-5xl">🎉</div>
                 <p className="text-lg font-bold">Für heute alles erledigt!</p>
-                <p className="opacity-70">Morgen warten die nächsten Wörter. Mehr neue Karten pro Tag kannst du in den Einstellungen freigeben.</p>
+                <p className="opacity-70">Morgen warten die nächsten Wörter. Mit + gibst du heute noch mehr neue Wörter frei.</p>
               </>
             )}
+            <div className="flex items-start justify-center gap-6">
+              <Stat n={tp.faellig} label="Wiederholungen" cls="text-neon" />
+              <NeueWoerter n={gesperrt ? tp.wartend.length : tp.neu} limit={settings.newPerDay} gesperrt={gesperrt}
+                onMinus={() => limitAendern(-1)} onPlus={() => limitAendern(1)} />
+            </div>
+            {gesperrt && (
+              <p className="rounded-xl bg-sakura/10 p-3 text-sm">
+                🔒 Die {tp.wartend.length} neuen Wörter kommen, sobald jede Wiederholung auf morgen oder später steht.
+                {tp.spaeter.length > 0 && naechste && <>
+                  {' '}Noch {tp.spaeter.length} {tp.spaeter.length === 1 ? 'Karte kommt' : 'Karten kommen'} heute wieder,
+                  die nächste um {new Date(naechste).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' })} Uhr.
+                </>}
+              </p>
+            )}
+            {nextLesson && (tp.neu > 0 || gesperrt) && <p className="opacity-70">{gesperrt ? 'Danach' : 'Heute'} neu: Lektion {nextLesson}</p>}
+            {plan.length > 0 && (
+              <button onClick={() => start()} className="btn-primary w-full text-lg">
+                {gesperrt ? 'Wiederholungen starten' : 'Los geht’s'}
+              </button>
+            )}
+            {!plan.length && gesperrt && tp.spaeter.length > 0 && (
+              <button onClick={() => start(tp.spaeter)} className="btn-primary w-full text-lg">
+                Jetzt schon wiederholen ({tp.spaeter.length})
+              </button>
+            )}
+            <label className="flex cursor-pointer items-center justify-between gap-3 border-t border-black/5 pt-4 text-left dark:border-white/10">
+              <span>
+                <span className="block font-medium">Neue Wörter erst nach Wiederholungen</span>
+                <span className="block text-xs opacity-60">Bleibt an, bis du es ausschaltest – du musst nichts täglich umstellen.</span>
+              </span>
+              <input type="checkbox" checked={settings.neueNachWiederholungen} onChange={nachWdhUmschalten}
+                className="h-6 w-6 shrink-0 accent-sakura" />
+            </label>
           </div>
 
           <Heute />
@@ -168,6 +221,24 @@ function Stat({ n, label, cls }: { n: number; label: string; cls: string }) {
     <div>
       <div className={`text-4xl font-bold ${cls}`}>{n}</div>
       <div className="text-sm opacity-60">{label}</div>
+    </div>
+  )
+}
+
+/** Neue Wörter mit − und + daneben: ändert das Tageslimit pro Tag direkt hier statt in den Einstellungen. */
+function NeueWoerter({ n, limit, gesperrt, onMinus, onPlus }: {
+  n: number; limit: number; gesperrt: boolean; onMinus: () => void; onPlus: () => void
+}) {
+  const knopf = 'btn h-11 min-h-11 w-11 bg-sakura/10 p-0 text-2xl leading-none text-sakura disabled:opacity-30'
+  return (
+    <div>
+      <div className="flex items-center gap-2">
+        <button onClick={onMinus} disabled={limit <= 0} className={knopf} aria-label="Weniger neue Wörter pro Tag">−</button>
+        <div className={`min-w-[2ch] text-4xl font-bold tabular-nums text-sakura ${gesperrt ? 'opacity-50' : ''}`}>{n}</div>
+        <button onClick={onPlus} disabled={limit >= 60} className={knopf} aria-label="Mehr neue Wörter pro Tag">+</button>
+      </div>
+      <div className="text-sm opacity-60">{gesperrt && '🔒 '}neue Wörter</div>
+      <div className="text-xs opacity-50">Limit {limit} pro Tag</div>
     </div>
   )
 }

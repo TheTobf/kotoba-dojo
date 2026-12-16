@@ -51,19 +51,52 @@ export function istFaellig(c: Pick<CardState, 'due' | 'scheduled_days'>, now = D
 
 export interface QueueItem { word: Word; card?: CardState }
 
-/** Fällige Wiederholungen zuerst, dann neue Wörter bis zum Tageslimit (in Lernreihenfolge). */
-export function buildQueue(words: Word[], cards: CardState[], newPerDay: number, newToday: number, now = Date.now()): QueueItem[] {
+export interface Tagesplan {
+  /** Was jetzt drankommt: fällige Wiederholungen, dann (falls frei) neue Wörter */
+  queue: QueueItem[]
+  /** Fällige Wiederholungen in der Schlange */
+  faellig: number
+  /** Neue Wörter in der Schlange */
+  neu: number
+  /** Neue Wörter, die warten, bis alle Wiederholungen von heute erledigt sind (nur mit „erst nach Wiederholungen“) */
+  wartend: QueueItem[]
+  /** Karten, die heute noch einmal kommen, aber noch nicht fällig sind (Lernschritte, z. B. „Nochmal“ → 10 Min) */
+  spaeter: QueueItem[]
+}
+
+/**
+ * Plan für heute: fällige Wiederholungen zuerst, dann neue Wörter bis zum Tageslimit (in Lernreihenfolge).
+ * Mit `neueNachWiederholungen` bleiben die neuen Wörter gesperrt, solange heute noch irgendeine Vokabelkarte
+ * offen ist – auch eine, die erst in ein paar Minuten wiederkommt. Erst wenn jede Karte auf morgen oder später
+ * steht, kommen die neuen Wörter.
+ */
+export function tagesplan(words: Word[], cards: CardState[], newPerDay: number, newToday: number,
+  now = Date.now(), neueNachWiederholungen = false): Tagesplan {
   const byId = new Map(words.map((w) => [w.id, w]))
-  const due = cards
-    .filter((c) => c.kind === 'vokabel' && istFaellig(c, now) && byId.has(c.refId))
-    .sort((a, b) => a.due - b.due)
-    .map((c) => ({ word: byId.get(c.refId)!, card: c }))
+  const vok = cards.filter((c) => c.kind === 'vokabel' && byId.has(c.refId)).sort((a, b) => a.due - b.due)
+  const item = (c: CardState): QueueItem => ({ word: byId.get(c.refId)!, card: c })
+  const due = vok.filter((c) => istFaellig(c, now)).map(item)
+  const morgen = startOfDay(now) + DAY
+  const spaeter = vok.filter((c) => !istFaellig(c, now) && c.due < morgen).map(item)
   const seen = new Set(cards.filter((c) => c.kind === 'vokabel').map((c) => c.refId))
   const fresh = [...words].sort((a, b) => a.rank - b.rank)
     .filter((w) => !seen.has(w.id))
     .slice(0, Math.max(0, newPerDay - newToday))
     .map((word) => ({ word }))
-  return [...due, ...fresh]
+  const gesperrt = neueNachWiederholungen && due.length + spaeter.length > 0
+  return {
+    queue: gesperrt ? due : [...due, ...fresh],
+    faellig: due.length,
+    neu: gesperrt ? 0 : fresh.length,
+    wartend: gesperrt ? fresh : [],
+    spaeter,
+  }
+}
+
+/** Fällige Wiederholungen zuerst, dann neue Wörter bis zum Tageslimit (in Lernreihenfolge). */
+export function buildQueue(words: Word[], cards: CardState[], newPerDay: number, newToday: number,
+  now = Date.now(), neueNachWiederholungen = false): QueueItem[] {
+  return tagesplan(words, cards, newPerDay, newToday, now, neueNachWiederholungen).queue
 }
 
 /** Wie viele neue Wörter heute schon eingeführt wurden (erste Bewertung heute). */
