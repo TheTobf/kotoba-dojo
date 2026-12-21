@@ -6,7 +6,7 @@
 ],
 "e": "🎒",
 "ja": "重い荷物を背負って山に登った。",
-"de": "Ich stieg mit schwerem Gepäck auf dem Rücken auf den Berg."
+"de": "Ich habe schweres Gepäck auf dem Rücken getragen und einen Berg bestiegen."
 },
 "w1557170": {
 "m": [
@@ -15,7 +15,7 @@
 ],
 "e": "🧊",
 "ja": "冷凍のピザを温めた。",
-"de": "Ich habe eine Tiefkühlpizza aufgewärmt."
+"de": "Ich habe eine tiefgekühlte Pizza aufgewärmt."
 },
 "w1430850": {
 "m": [
@@ -23,7 +23,7 @@
 ],
 "e": "✨",
 "ja": "直感で決めた。",
-"de": "Ich habe aus dem Bauch heraus entschieden."
+"de": "Ich habe mit Intuition entschieden."
 },
 "w1364940": {
 "m": [
@@ -90,7 +90,7 @@
 ],
 "e": "🫖",
 "ja": "紅茶にミルクを入れる。",
-"de": "Ich gebe Milch in den Schwarztee."
+"de": "Ich gebe Milch in den schwarzen Tee."
 },
 "w1528920": {
 "m": [
@@ -133,7 +133,7 @@
 ],
 "e": "🧠",
 "ja": "大人としての自覚を持ちなさい。",
-"de": "Sei dir bewusst, dass du erwachsen bist."
+"de": "Hab das Bewusstsein eines Erwachsenen!"
 },
 "w1531790": {
 "m": [
@@ -150,7 +150,7 @@
 ],
 "e": "🧩",
 "ja": "パズルがバラバラになった。",
-"de": "Das Puzzle ist auseinandergefallen."
+"de": "Das Puzzle liegt verstreut herum."
 },
 "w1334110": {
 "m": [
@@ -188,11 +188,12 @@
 "w1180030": {
 "m": [
 "Bewerbung",
-"Teilnahme (Gewinnspiel)"
+"sich bewerben",
+"teilnehmen (Gewinnspiel)"
 ],
 "e": "📨",
 "ja": "キャンペーンに応募した。",
-"de": "Ich habe am Gewinnspiel teilgenommen."
+"de": "Ich habe an dem Gewinnspiel teilgenommen."
 },
 "w1199120": {
 "m": [
@@ -224,7 +225,7 @@
 ],
 "e": "🐑",
 "ja": "彼は自分を追い込んで練習した。",
-"de": "Er hat sich beim Training an die Grenzen getrieben."
+"de": "Er hat sich selbst in die Enge getrieben (= ans Limit) und trainiert."
 },
 "w1519480": {
 "m": [
@@ -288,11 +289,12 @@
 ],
 "e": "💼",
 "ja": "職務を果たした。",
-"de": "Er hat seine Pflicht erfüllt."
+"de": "Er hat seine Dienstpflichten erfüllt."
 },
 "w1499650": {
 "m": [
 "Sperrung",
+"sperren",
 "Blockade"
 ],
 "e": "🚧",
@@ -306,7 +308,7 @@
 ],
 "e": "⬆️",
 "ja": "会社が給料を引き上げた。",
-"de": "Die Firma hat die Gehälter erhöht."
+"de": "Die Firma hat die Gehälter angehoben."
 },
 "w1387640": {
 "m": [
@@ -315,7 +317,7 @@
 ],
 "e": "🎟️",
 "ja": "チケットの先行販売がある。",
-"de": "Es gibt einen Vorverkauf für Tickets."
+"de": "Es gibt einen Vorab-Verkauf der Tickets."
 },
 "w1455870": {
 "m": [
@@ -341,7 +343,7 @@
 ],
 "e": "🏠",
 "ja": "天井が高い部屋だ。",
-"de": "Das Zimmer hat eine hohe Decke."
+"de": "Das Zimmer hat eine hohe Zimmerdecke."
 },
 "w1433600": {
 "m": [
@@ -358,7 +360,7 @@
 ],
 "e": "📢",
 "ja": "大声で笑った。",
-"de": "Er lachte laut."
+"de": "Er lachte mit lauter Stimme."
 },
 "w1477470": {
 "m": [
@@ -466,7 +468,8 @@
 },
 "w1212050": {
 "m": [
-"Einmischung"
+"Einmischung",
+"sich einmischen"
 ],
 "e": "🖐️",
 "ja": "私の生活に干渉しないで。",
@@ -487,7 +490,7 @@
 ],
 "e": "🏊",
 "ja": "プールに飛び込んだ。",
-"de": "Ich bin in den Pool gesprungen."
+"de": "Ich bin in den Pool hineingesprungen."
 },
 "w1185190": {
 "skip": true
@@ -602,7 +605,7 @@
 ],
 "e": "💪",
 "ja": "無理やり食べさせられた。",
-"de": "Ich wurde gezwungen zu essen."
+"de": "Man hat mich mit Gewalt zum Essen gezwungen."
 },
 "w1204330": {
 "m": [
@@ -626,7 +629,7 @@
 ],
 "e": "🏙️",
 "ja": "屋上から花火を見た。",
-"de": "Vom Dach aus haben wir das Feuerwerk gesehen."
+"de": "Von der Dachterrasse aus haben wir das Feuerwerk gesehen."
 },
 "w1496520": {
 "m": [
@@ -667,7 +670,7 @@
 ],
 "e": "📆",
 "ja": "来週のスケジュールを確認した。",
-"de": "Ich habe den Plan für nächste Woche geprüft."
+"de": "Ich habe den Zeitplan für nächste Woche geprüft."
 },
 "w1042030": {
 "skip": true
@@ -693,7 +696,8 @@
 "w1337520": {
 "m": [
 "Segen",
-"Glückwunsch"
+"Glückwunsch",
+"gratulieren"
 ],
 "e": "🎊",
 "ja": "みんなに祝福された。",
@@ -706,7 +710,7 @@
 ],
 "e": "🫸",
 "ja": "仕事を押し付けないで。",
-"de": "Schieb mir nicht die Arbeit zu."
+"de": "Bürde mir nicht deine Arbeit auf."
 },
 "w1101530": {
 "m": [
@@ -740,7 +744,7 @@
 ],
 "e": "🌊",
 "ja": "川で子供が溺れそうになった。",
-"de": "Ein Kind wäre im Fluss beinahe ertrunken."
+"de": "Ein Kind wäre im Fluss fast ertrunken."
 },
 "w1415520": {
 "m": [
@@ -817,7 +821,7 @@
 ],
 "e": "📅",
 "ja": "試験の前日は早く寝た。",
-"de": "Am Tag vor der Prüfung ging ich früh schlafen."
+"de": "Am Vortag der Prüfung ging ich früh schlafen."
 },
 "w1211920": {
 "m": [
@@ -825,7 +829,7 @@
 ],
 "e": "🛋️",
 "ja": "どうぞ、くつろいでください。",
-"de": "Bitte, machen Sie es sich bequem."
+"de": "Bitte machen Sie es sich gemütlich."
 },
 "w1604130": {
 "m": [
@@ -985,11 +989,12 @@
 },
 "w1524550": {
 "m": [
-"Bestattung"
+"Bestattung",
+"bestatten"
 ],
 "e": "⚰️",
 "ja": "祖父はふるさとに埋葬された。",
-"de": "Großvater wurde in seiner Heimat beerdigt."
+"de": "Mein Großvater wurde in seiner Heimat bestattet."
 },
 "w1045130": {
 "m": [
@@ -1046,11 +1051,12 @@
 "w1234370": {
 "m": [
 "Mitgefühl",
-"Zustimmung (Empathie)"
+"mitfühlen",
+"sich identifizieren können"
 ],
 "e": "💞",
 "ja": "その歌詞に共感した。",
-"de": "Mit dem Liedtext konnte ich mich identifizieren."
+"de": "Bei dem Liedtext konnte ich voll mitfühlen."
 },
 "w1257930": {
 "m": [
@@ -1077,7 +1083,7 @@
 ],
 "e": "🌈",
 "ja": "彼女は個性的な服を着る。",
-"de": "Sie trägt ausgefallene Kleidung."
+"de": "Ihre Kleidung zeigt viel Individualität."
 },
 "w1573150": {
 "m": [
@@ -1093,21 +1099,23 @@
 },
 "w1398420": {
 "m": [
-"Schaffen (kreativ)",
+"kreatives Schaffen",
+"verfassen",
 "Fiktion"
 ],
 "e": "✍️",
 "ja": "小説の創作をしている。",
-"de": "Ich schreibe an einem Roman."
+"de": "Ich verfasse gerade einen Roman."
 },
 "w1158280": {
 "m": [
 "Umsiedlung",
-"Auswandern"
+"umsiedeln",
+"auswandern"
 ],
 "e": "🏡",
 "ja": "田舎に移住したい。",
-"de": "Ich möchte aufs Land ziehen."
+"de": "Ich möchte aufs Land umsiedeln."
 },
 "w1042080": {
 "m": [
@@ -1165,7 +1173,7 @@
 ],
 "e": "⛩️",
 "ja": "鳥居をくぐって神社に入った。",
-"de": "Wir gingen durch das Torii in den Schrein."
+"de": "Wir sind unter dem Torii hindurchgegangen und in den Schrein eingetreten."
 },
 "w1381550": {
 "m": [
@@ -1200,7 +1208,7 @@
 ],
 "e": "💗",
 "ja": "彼女に好意を持っている。",
-"de": "Ich mag sie."
+"de": "Ich empfinde Zuneigung für sie."
 },
 "w1354600": {
 "m": [
@@ -1209,15 +1217,16 @@
 ],
 "e": "📏",
 "ja": "スカートの丈を短くした。",
-"de": "Ich habe den Rock kürzen lassen."
+"de": "Ich habe die Länge des Rocks gekürzt."
 },
 "w1449790": {
 "m": [
-"Herrschaft"
+"Herrschaft",
+"regieren"
 ],
 "e": "👑",
 "ja": "王が国を統治していた。",
-"de": "Der König regierte das Land."
+"de": "Ein König regierte das Land."
 },
 "w1428230": {
 "m": [
@@ -1226,7 +1235,7 @@
 ],
 "e": "🧗",
 "ja": "難しい山に挑んだ。",
-"de": "Er wagte sich an einen schwierigen Berg."
+"de": "Er stellte sich einem schwierigen Berg."
 },
 "w1046170": {
 "m": [
@@ -1235,7 +1244,7 @@
 ],
 "e": "🛍️",
 "ja": "アニメのグッズを買った。",
-"de": "Ich habe Anime-Merch gekauft."
+"de": "Ich habe Anime-Fanartikel gekauft."
 },
 "w1294400": {
 "m": [
@@ -1262,7 +1271,7 @@
 ],
 "e": "😊",
 "ja": "気軽に話しかけてね。",
-"de": "Sprich mich ruhig einfach an."
+"de": "Sprich mich ganz unkompliziert an."
 },
 "w1243440": {
 "m": [
@@ -1279,7 +1288,7 @@
 ],
 "e": "🧠",
 "ja": "カラスは知能が高い。",
-"de": "Krähen sind sehr intelligent."
+"de": "Krähen haben eine hohe Intelligenz."
 },
 "w1424900": {
 "m": [
@@ -1312,7 +1321,7 @@
 ],
 "e": "🎭",
 "ja": "事故に見せかけた偽装だった。",
-"de": "Es war als Unfall getarnt."
+"de": "Es war eine Tarnung, die wie ein Unfall aussehen sollte."
 },
 "w1420410": {
 "m": [
@@ -1334,6 +1343,7 @@
 "w1485350": {
 "m": [
 "herausspringen",
+"(auf die Straße) springen",
 "plötzlich auftauchen"
 ],
 "e": "🐈",
@@ -1346,7 +1356,7 @@
 ],
 "e": "🏙️",
 "ja": "新しい町に馴染んできた。",
-"de": "Ich habe mich in der neuen Stadt eingelebt."
+"de": "Ich habe mich in der neuen Stadt eingewöhnt."
 },
 "w1109300": {
 "skip": true
@@ -1407,7 +1417,7 @@
 ],
 "e": "🚪",
 "ja": "ここは出入り禁止です。",
-"de": "Hier ist kein Zutritt."
+"de": "Ein- und Ausgehen ist hier verboten."
 },
 "w1435100": {
 "m": [
@@ -1430,11 +1440,11 @@
 "w1474820": {
 "m": [
 "Applaus",
-"Klatschen"
+"klatschen"
 ],
 "e": "👏",
 "ja": "みんなが拍手した。",
-"de": "Alle haben applaudiert."
+"de": "Alle haben geklatscht."
 },
 "w1364830": {
 "m": [
@@ -1451,6 +1461,6 @@
 ],
 "e": "⬜",
 "ja": "箱の外側に名前を書いた。",
-"de": "Ich habe den Namen außen auf die Kiste geschrieben."
+"de": "Ich habe den Namen auf die Außenseite der Kiste geschrieben."
 }
 }

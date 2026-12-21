@@ -39,7 +39,7 @@
 ],
 "e": "💊",
 "ja": "早く風邪を治してね。",
-"de": "Werd schnell wieder gesund."
+"de": "Kurier schnell deine Erkältung aus. (= Werd bald gesund.)"
 },
 "w1372370": {
 "m": [
@@ -63,7 +63,7 @@
 ],
 "e": "📏",
 "ja": "身長はどのくらいですか。",
-"de": "Wie groß bist du?"
+"de": "Wie ist deine Körpergröße?"
 },
 "w1500840": {
 "m": [
@@ -105,7 +105,7 @@
 ],
 "e": "🚨",
 "ja": "台風に警戒してください。",
-"de": "Seien Sie wegen des Taifuns auf der Hut."
+"de": "Vorsicht vor dem Taifun!"
 },
 "w1403120": {
 "m": [
@@ -168,7 +168,7 @@
 ],
 "e": "📐",
 "ja": "これはこういう仕様です。",
-"de": "Das ist so vorgesehen (so gebaut)."
+"de": "Das ist die Spezifikation. (= Das ist so vorgesehen.)"
 },
 "w1199640": {
 "m": [
@@ -177,7 +177,7 @@
 ],
 "e": "🔄",
 "ja": "回転寿司に行こう。",
-"de": "Lass uns ins Sushi-Laufband-Restaurant gehen.",
+"de": "Lass uns zum Sushi auf dem Laufband gehen. (回転寿司 = „Dreh-Sushi“, Rotation)",
 "f": {
 "寿司": "ずし"
 }
@@ -197,7 +197,7 @@
 ],
 "e": "🧊",
 "ja": "彼の強さは次元が違う。",
-"de": "Seine Stärke ist eine ganz andere Liga."
+"de": "Seine Stärke ist eine andere Dimension."
 },
 "w1113100": {
 "skip": true
@@ -211,7 +211,7 @@
 ],
 "e": "🎮",
 "ja": "プロのゲームプレイヤーになりたい。",
-"de": "Ich möchte Profi-Gamer werden."
+"de": "Ich möchte professioneller Game-Spieler werden."
 },
 "w1034600": {
 "m": [
@@ -224,12 +224,12 @@
 },
 "w1176700": {
 "m": [
-"entlanglaufen",
+"entlang(gehen/laufen)",
 "folgen (Plan)"
 ],
 "e": "🛤️",
 "ja": "川に沿って歩いた。",
-"de": "Wir sind am Fluss entlanggegangen."
+"de": "Wir sind am Fluss entlanggelaufen."
 },
 "w1608720": {
 "m": [
@@ -238,7 +238,7 @@
 ],
 "e": "🏃",
 "ja": "夢を追いかけている。",
-"de": "Ich jage meinem Traum hinterher."
+"de": "Ich laufe meinem Traum hinterher."
 },
 "w2078870": {
 "skip": true
@@ -296,6 +296,7 @@
 "w1318680": {
 "m": [
 "Prahlerei",
+"angeben (prahlen)",
 "Stolz"
 ],
 "e": "😏",
@@ -308,7 +309,7 @@
 ],
 "e": "🔰",
 "ja": "新人の田中です。よろしくお願いします。",
-"de": "Ich bin Tanaka, der Neue. Freut mich."
+"de": "Ich bin Tanaka, der Neuling. Freut mich."
 },
 "w1579490": {
 "m": [
@@ -328,7 +329,7 @@
 ],
 "e": "🧳",
 "ja": "日本に一か月滞在する予定です。",
-"de": "Ich plane, einen Monat in Japan zu bleiben.",
+"de": "Mein Aufenthalt in Japan soll einen Monat dauern.",
 "f": {
 "一": "いっ"
 }
@@ -340,7 +341,7 @@
 ],
 "e": "🙅",
 "ja": "それはアウトだよ。",
-"de": "Das geht gar nicht."
+"de": "Das ist nicht okay."
 },
 "w1137950": {
 "m": [
@@ -367,7 +368,7 @@
 ],
 "e": "⚖️",
 "ja": "それは正当な理由だ。",
-"de": "Das ist ein berechtigter Grund."
+"de": "Das ist ein legitimer Grund."
 },
 "w1476050": {
 "m": [
@@ -376,7 +377,7 @@
 ],
 "e": "🪢",
 "ja": "ルールに縛られたくない。",
-"de": "Ich will mich nicht von Regeln einschränken lassen."
+"de": "Ich will nicht durch Regeln gefesselt sein."
 },
 "w1101440": {
 "m": [
@@ -586,11 +587,12 @@
 },
 "w1439080": {
 "m": [
-"Himmel (Paradies)"
+"Himmel",
+"Paradies"
 ],
 "e": "😇",
 "ja": "ここは天国みたいだ。",
-"de": "Hier ist es wie im Paradies."
+"de": "Hier ist es wie im Himmel."
 },
 "w1547450": {
 "m": [
@@ -599,7 +601,7 @@
 ],
 "e": "🚿",
 "ja": "シャワーを浴びてくる。",
-"de": "Ich gehe kurz duschen."
+"de": "Ich gehe kurz unter die Dusche. (wörtlich: Ich übergieße mich mit der Dusche.)"
 },
 "w1266850": {
 "m": [
@@ -632,7 +634,7 @@
 ],
 "e": "🤗",
 "ja": "みんな仲良くしてね。",
-"de": "Vertragt euch alle gut."
+"de": "Geht alle gut miteinander um."
 },
 "w1258130": {
 "m": [
@@ -650,7 +652,7 @@
 ],
 "e": "👌",
 "ja": "彼はリーダーにふさわしい。",
-"de": "Er ist der Richtige als Anführer."
+"de": "Er ist der passende Anführer."
 },
 "w1088560": {
 "m": [
@@ -721,7 +723,7 @@
 ],
 "e": "🦹",
 "ja": "銀行に強盗が入った。",
-"de": "Die Bank wurde überfallen."
+"de": "In der Bank war ein Räuber."
 },
 "w1310810": {
 "m": [
@@ -755,7 +757,7 @@
 ],
 "e": "🏝️",
 "ja": "無人の駅で降りた。",
-"de": "Ich bin an einem unbesetzten Bahnhof ausgestiegen."
+"de": "Ich bin an einem unbemannten Bahnhof ausgestiegen."
 },
 "w1201600": {
 "m": [
@@ -771,7 +773,7 @@
 ],
 "e": "⏮️",
 "ja": "出発の直前に雨が降った。",
-"de": "Kurz vor der Abfahrt fing es an zu regnen."
+"de": "Kurz vorher, vor der Abfahrt, fing es an zu regnen."
 },
 "w1492350": {
 "m": [
@@ -885,11 +887,12 @@
 },
 "w1203800": {
 "m": [
-"Ausgehen"
+"Ausgehen",
+"aus dem Haus gehen"
 ],
 "e": "🚪",
 "ja": "今日は外出しない。",
-"de": "Heute gehe ich nicht raus."
+"de": "Heute gehe ich nicht aus dem Haus."
 },
 "w1377290": {
 "m": [
@@ -933,16 +936,17 @@
 ],
 "e": "🪙",
 "ja": "コインロッカーに荷物を入れた。",
-"de": "Ich habe mein Gepäck in ein Schließfach gesteckt."
+"de": "Ich habe mein Gepäck in ein Münzschließfach gestellt."
 },
 "w1433070": {
 "m": [
 "Durchfahrt",
+"durchfahren",
 "Passieren"
 ],
 "e": "🚄",
 "ja": "この電車は次の駅を通過します。",
-"de": "Dieser Zug hält am nächsten Bahnhof nicht."
+"de": "Dieser Zug fährt am nächsten Bahnhof durch."
 },
 "w1516220": {
 "m": [
@@ -979,7 +983,7 @@
 ],
 "e": "🪢",
 "ja": "シートベルトを締めてください。",
-"de": "Bitte schnallen Sie sich an."
+"de": "Bitte legen Sie den Sicherheitsgurt (Sitz-Gürtel) an."
 },
 "w1584060": {
 "m": [
@@ -999,7 +1003,7 @@
 ],
 "e": "⏭️",
 "ja": "地震の直後に停電した。",
-"de": "Direkt nach dem Erdbeben fiel der Strom aus."
+"de": "Direkt danach, nach dem Erdbeben, fiel der Strom aus."
 },
 "w1265040": {
 "skip": true
@@ -1067,7 +1071,7 @@
 ],
 "e": "🏷️",
 "ja": "写真にタグをつけた。",
-"de": "Ich habe das Foto getaggt."
+"de": "Ich habe das Foto mit einem Tag versehen."
 },
 "w1286320": {
 "m": [
@@ -1075,7 +1079,7 @@
 ],
 "e": "🛂",
 "ja": "国境を越えた。",
-"de": "Wir haben die Grenze überquert."
+"de": "Wir haben die Landesgrenze überquert."
 },
 "w1206570": {
 "m": [
@@ -1146,7 +1150,7 @@
 ],
 "e": "🫘",
 "ja": "あんパンが好きです。",
-"de": "Ich mag Brötchen mit Bohnenpaste."
+"de": "Ich mag Brötchen mit süßer Bohnenpaste."
 },
 "w1487320": {
 "m": [
@@ -1228,11 +1232,12 @@
 },
 "w1042520": {
 "m": [
-"Christus"
+"Christus",
+"キリスト教 = Christentum"
 ],
 "e": "✝️",
 "ja": "キリスト教の教会に行った。",
-"de": "Ich war in einer christlichen Kirche."
+"de": "Ich war in einer christlichen Kirche. (キリスト教 = Lehre von Christus)"
 },
 "w1257800": {
 "m": [
@@ -1264,11 +1269,11 @@
 "w1274550": {
 "m": [
 "Veröffentlichung",
-"Bekanntgabe"
+"bekannt geben"
 ],
 "e": "📢",
 "ja": "結果は来週公表される。",
-"de": "Das Ergebnis wird nächste Woche bekanntgegeben."
+"de": "Das Ergebnis wird nächste Woche bekannt gegeben."
 },
 "w1600280": {
 "m": [
@@ -1277,7 +1282,7 @@
 ],
 "e": "🍯",
 "ja": "喉が渇いた。",
-"de": "Ich habe Durst."
+"de": "Meine Kehle ist trocken. (= Ich habe Durst.)"
 },
 "w1334390": {
 "m": [
@@ -1301,7 +1306,7 @@
 ],
 "e": "🤝",
 "ja": "お互いに頑張ろう。",
-"de": "Lass uns beide unser Bestes geben."
+"de": "Lass uns gegenseitig unser Bestes geben."
 },
 "w1600430": {
 "m": [
@@ -1309,7 +1314,7 @@
 ],
 "e": "🥤",
 "ja": "飲み物は何にしますか。",
-"de": "Was möchten Sie trinken?"
+"de": "Welches Getränk nehmen Sie?"
 },
 "w1345930": {
 "m": [
@@ -1327,7 +1332,7 @@
 ],
 "e": "🙈",
 "ja": "恥をかいた。",
-"de": "Ich habe mich blamiert."
+"de": "Das war eine Schande für mich. (= Ich habe mich blamiert.)"
 },
 "w1359150": {
 "m": [
@@ -1335,7 +1340,7 @@
 ],
 "e": "🙏",
 "ja": "信仰の自由がある。",
-"de": "Es herrscht Religionsfreiheit."
+"de": "Es gibt Freiheit des Glaubens."
 },
 "w1139550": {
 "skip": true
@@ -1441,7 +1446,7 @@
 ],
 "e": "📡",
 "ja": "今夜、ライブ配信をします。",
-"de": "Heute Abend streame ich live."
+"de": "Heute Abend mache ich ein Live-Streaming."
 },
 "w1220560": {
 "m": [

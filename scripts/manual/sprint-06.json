@@ -5,7 +5,7 @@
 ],
 "e": "💑",
 "ja": "公園にカップルが多い。",
-"de": "Im Park sind viele Pärchen."
+"de": "Im Park sind viele Paare."
 },
 "w1320280": {
 "m": [
@@ -50,7 +50,7 @@
 ],
 "e": "👃",
 "ja": "カレーのいい匂いがする。",
-"de": "Es riecht lecker nach Curry."
+"de": "Da ist ein guter Geruch von Curry."
 },
 "w1329810": {
 "m": [
@@ -69,7 +69,7 @@
 ],
 "e": "➗",
 "ja": "数学のテストは難しかった。",
-"de": "Die Mathearbeit war schwer."
+"de": "Der Test in Mathematik war schwer."
 },
 "w1137080": {
 "skip": true
@@ -108,7 +108,7 @@
 ],
 "e": "🟰",
 "ja": "私も同じく賛成です。",
-"de": "Ich bin ebenfalls dafür."
+"de": "Ich bin ebenso dafür."
 },
 "w1432350": {
 "m": [
@@ -117,7 +117,7 @@
 ],
 "e": "🚪",
 "ja": "猫を部屋から追い出した。",
-"de": "Ich habe die Katze aus dem Zimmer gescheucht."
+"de": "Ich habe die Katze aus dem Zimmer hinausgeworfen."
 },
 "w1265760": {
 "m": [
@@ -126,7 +126,7 @@
 ],
 "e": "🏺",
 "ja": "古代エジプトに興味がある。",
-"de": "Ich interessiere mich für das alte Ägypten."
+"de": "Ich interessiere mich für das antike Ägypten."
 },
 "w1377390": {
 "m": [
@@ -178,7 +178,8 @@
 },
 "w1385370": {
 "m": [
-"Annäherung"
+"Annäherung",
+"sich nähern"
 ],
 "e": "🌀",
 "ja": "台風が接近している。",
@@ -190,11 +191,12 @@
 "w1310000": {
 "m": [
 "Nominierung",
-"Ernennung"
+"Ernennung",
+"(namentlich) aufrufen"
 ],
 "e": "☝️",
 "ja": "授業で先生に指名された。",
-"de": "Im Unterricht wurde ich vom Lehrer aufgerufen."
+"de": "Im Unterricht hat mich der Lehrer aufgerufen."
 },
 "w1414580": {
 "m": [
@@ -221,7 +223,7 @@
 ],
 "e": "📖",
 "ja": "このゲームはストーリーがいい。",
-"de": "Dieses Spiel hat eine gute Story."
+"de": "Die Geschichte dieses Spiels ist gut."
 },
 "w1038050": {
 "m": [
@@ -251,6 +253,7 @@
 "w1472370": {
 "m": [
 "Ausschluss",
+"ausschließen",
 "Beseitigung"
 ],
 "e": "🚮",
@@ -272,7 +275,7 @@
 ],
 "e": "🕸️",
 "ja": "自転車を放置しないでください。",
-"de": "Bitte lassen Sie Ihr Fahrrad nicht einfach stehen."
+"de": "Bitte lassen Sie Ihr Fahrrad hier nicht liegen (= nicht einfach stehen)."
 },
 "w1347830": {
 "m": [
@@ -292,11 +295,12 @@
 },
 "w1465720": {
 "m": [
-"Krankenhausaufenthalt"
+"Krankenhausaufenthalt",
+"ins Krankenhaus kommen"
 ],
 "e": "🏥",
 "ja": "祖母が入院した。",
-"de": "Meine Oma wurde ins Krankenhaus eingeliefert."
+"de": "Meine Oma ist ins Krankenhaus gekommen."
 },
 "w1360380": {
 "m": [
@@ -310,11 +314,12 @@
 "w1267180": {
 "m": [
 "Defekt",
+"kaputtgehen",
 "Panne"
 ],
 "e": "🛠️",
 "ja": "エアコンが故障した。",
-"de": "Die Klimaanlage ist kaputt."
+"de": "Die Klimaanlage ist kaputtgegangen."
 },
 "w1537760": {
 "m": [
@@ -368,11 +373,12 @@
 },
 "w1561590": {
 "m": [
-"Tonaufnahme"
+"Tonaufnahme",
+"aufnehmen (Ton)"
 ],
 "e": "🎙️",
 "ja": "授業を録音してもいいですか。",
-"de": "Darf ich die Stunde aufnehmen?"
+"de": "Darf ich den Unterricht aufnehmen?"
 },
 "w1168880": {
 "m": [
@@ -398,7 +404,7 @@
 ],
 "e": "🏟️",
 "ja": "東京ドームで野球を見た。",
-"de": "Ich habe im Tokyo Dome Baseball gesehen."
+"de": "Ich habe im Stadion Tokyo Dome Baseball gesehen."
 },
 "w1464880": {
 "m": [
@@ -429,7 +435,8 @@
 },
 "w1511180": {
 "m": [
-"Verwandlung"
+"Verwandlung",
+"sich verwandeln"
 ],
 "e": "🦋",
 "ja": "ヒーローが変身した！",
@@ -442,7 +449,7 @@
 ],
 "e": "🔁",
 "ja": "お店の味を家で再現した。",
-"de": "Ich habe den Geschmack vom Restaurant zu Hause nachgekocht."
+"de": "Zu Hause gelang mir eine Reproduktion des Geschmacks aus dem Restaurant."
 },
 "w1065170": {
 "m": [
@@ -459,7 +466,7 @@
 ],
 "e": "📋",
 "ja": "それは想定外だった。",
-"de": "Damit hatte niemand gerechnet."
+"de": "Das lag außerhalb jeder Annahme. (想定外 = unerwartet)"
 },
 "w1446420": {
 "m": [
@@ -484,7 +491,7 @@
 ],
 "e": "👒",
 "ja": "レディーファーストでどうぞ。",
-"de": "Ladies first, bitte."
+"de": "Bitte, Damen zuerst."
 },
 "w1597200": {
 "m": [
@@ -539,16 +546,17 @@
 ],
 "e": "⚙️",
 "ja": "部品が一つ足りない。",
-"de": "Es fehlt ein Teil."
+"de": "Es fehlt ein Bauteil."
 },
 "w1292400": {
 "m": [
 "Wiederaufnahme",
+"wieder beginnen",
 "Wiedereröffnung"
 ],
 "e": "▶️",
 "ja": "電車の運転が再開した。",
-"de": "Der Zugverkehr läuft wieder."
+"de": "Der Zugverkehr hat wieder begonnen."
 },
 "w1602370": {
 "m": [
@@ -614,7 +622,7 @@
 ],
 "e": "🙇",
 "ja": "遠慮しないで食べてね。",
-"de": "Iss ruhig, sei nicht schüchtern."
+"de": "Iss ruhig, ohne Zurückhaltung."
 },
 "w1333340": {
 "m": [
@@ -628,7 +636,7 @@
 "w1202950": {
 "m": [
 "Öffnung",
-"Freigabe"
+"(für alle) öffnen"
 ],
 "e": "🚪",
 "ja": "夏は学校のプールが開放される。",
@@ -645,7 +653,8 @@
 },
 "w1437740": {
 "m": [
-"Rückzug"
+"Rückzug",
+"sich zurückziehen"
 ],
 "e": "🏳️",
 "ja": "会社は日本から撤退した。",
@@ -653,7 +662,8 @@
 },
 "w1450470": {
 "m": [
-"Flucht"
+"Flucht",
+"fliehen"
 ],
 "e": "🏃",
 "ja": "犯人は海外に逃亡した。",
@@ -674,7 +684,7 @@
 ],
 "e": "💢",
 "ja": "髪のダメージが気になる。",
-"de": "Ich mache mir Sorgen um meine strapazierten Haare."
+"de": "Der Schaden an meinen Haaren beschäftigt mich."
 },
 "w1204070": {
 "m": [
@@ -702,7 +712,7 @@
 ],
 "e": "🤵",
 "ja": "主人は今出かけています。",
-"de": "Mein Mann ist gerade nicht da."
+"de": "Mein Ehemann ist gerade nicht da."
 },
 "w1451310": {
 "m": [
@@ -711,7 +721,7 @@
 ],
 "e": "❓",
 "ja": "日本語を勉強する動機は何ですか。",
-"de": "Was ist deine Motivation, Japanisch zu lernen?"
+"de": "Was ist dein Motiv, Japanisch zu lernen?"
 },
 "w1543910": {
 "m": [
@@ -719,7 +729,7 @@
 ],
 "e": "🍰",
 "ja": "ケーキが一つ余った。",
-"de": "Ein Stück Kuchen ist übrig."
+"de": "Ein Stück Kuchen ist übrig geblieben."
 },
 "w1164650": {
 "m": [
@@ -746,7 +756,7 @@
 ],
 "e": "🧯",
 "ja": "地震に備えて水を買った。",
-"de": "Für den Fall eines Erdbebens habe ich Wasser gekauft."
+"de": "Um mich auf ein Erdbeben vorzubereiten, habe ich Wasser gekauft."
 },
 "w1199000": {
 "m": [
@@ -773,7 +783,7 @@
 ],
 "e": "📣",
 "ja": "先生に呼び出された。",
-"de": "Ich wurde zum Lehrer bestellt."
+"de": "Der Lehrer hat mich zu sich gerufen (herbeigerufen)."
 },
 "w1179040": {
 "m": [
@@ -798,7 +808,7 @@
 ],
 "e": "🌅",
 "ja": "太陽が海に沈んだ。",
-"de": "Die Sonne versank im Meer."
+"de": "Die Sonne ist im Meer untergegangen."
 },
 "w1333600": {
 "m": [
@@ -866,7 +876,7 @@
 ],
 "e": "👁️",
 "ja": "彼は私をじっと見つめた。",
-"de": "Er sah mich unverwandt an."
+"de": "Er starrte mich unverwandt an."
 },
 "w1589030": {
 "m": [
@@ -882,7 +892,7 @@
 ],
 "e": "🍝",
 "ja": "一緒にランチに行かない？",
-"de": "Gehen wir zusammen Mittag essen?"
+"de": "Gehen wir zusammen zum Mittagessen?"
 },
 "w1042820": {
 "m": [
@@ -966,7 +976,7 @@
 ],
 "e": "👯",
 "ja": "お父さんにそっくりだね。",
-"de": "Du siehst deinem Vater total ähnlich."
+"de": "Du bist genau gleich wie dein Vater! (= Du siehst ihm total ähnlich.)"
 },
 "w1415510": {
 "skip": true
@@ -1028,7 +1038,7 @@
 ],
 "e": "👰",
 "ja": "息子の嫁は料理が上手だ。",
-"de": "Die Frau meines Sohnes kocht gut."
+"de": "Meine Schwiegertochter (die Frau meines Sohnes) kocht gut."
 },
 "w2836285": {
 "m": [
@@ -1076,7 +1086,7 @@
 ],
 "e": "😇",
 "ja": "素直に謝った。",
-"de": "Ich habe mich aufrichtig entschuldigt."
+"de": "Ich habe mich offen und ehrlich entschuldigt."
 },
 "w1104370": {
 "m": [
@@ -1118,7 +1128,7 @@
 ],
 "e": "♻️",
 "ja": "ゴミの分離が大変だ。",
-"de": "Das Mülltrennen ist mühsam."
+"de": "Die Trennung des Mülls ist mühsam."
 },
 "w1443720": {
 "m": [
@@ -1188,7 +1198,7 @@
 ],
 "e": "⏳",
 "ja": "長年の夢がかなった。",
-"de": "Mein langjähriger Traum ist wahr geworden."
+"de": "Mein Traum seit vielen Jahren ist wahr geworden."
 },
 "w1599340": {
 "m": [
@@ -1208,7 +1218,7 @@
 ],
 "e": "✍️",
 "ja": "ここに署名してください。",
-"de": "Bitte unterschreiben Sie hier."
+"de": "Bitte hier Ihre Unterschrift."
 },
 "w1582900": {
 "m": [
@@ -1235,7 +1245,7 @@
 ],
 "e": "📈",
 "ja": "今年の流行は何ですか。",
-"de": "Was ist dieses Jahr angesagt?"
+"de": "Was ist dieses Jahr Mode?"
 },
 "w1023330": {
 "skip": true
@@ -1250,7 +1260,7 @@
 ],
 "e": "💭",
 "ja": "いいアイデアが浮かんだ。",
-"de": "Mir ist eine gute Idee gekommen."
+"de": "Mir ist eine gute Idee in den Sinn gekommen."
 },
 "w1126030": {
 "skip": true
@@ -1307,7 +1317,7 @@
 ],
 "e": "🍚",
 "ja": "ご飯をたくさん盛った。",
-"de": "Ich habe mir viel Reis aufgetan."
+"de": "Ich habe viel Reis aufgetischt."
 },
 "w1483920": {
 "m": [
@@ -1367,7 +1377,7 @@
 ],
 "e": "👻",
 "ja": "この家には幽霊が出る。",
-"de": "In diesem Haus spukt es."
+"de": "In diesem Haus gibt es einen Geist."
 },
 "w1471970": {
 "m": [
@@ -1391,7 +1401,7 @@
 ],
 "e": "🌠",
 "ja": "夢が叶った！",
-"de": "Mein Traum ist wahr geworden!"
+"de": "Mein Traum ist in Erfüllung gegangen!"
 },
 "w1529930": {
 "m": [
@@ -1447,7 +1457,7 @@
 ],
 "e": "🚀",
 "ja": "一次試験を突破した。",
-"de": "Ich habe die erste Prüfungsrunde bestanden."
+"de": "Ich habe den Durchbruch durch die erste Prüfungsrunde geschafft."
 },
 "w1524690": {
 "m": [

@@ -57,7 +57,7 @@
 ],
 "e": "🤒",
 "ja": "具合が悪いので、今日は休みます。",
-"de": "Mir geht es nicht gut, deshalb bleibe ich heute zu Hause."
+"de": "Mein Befinden ist schlecht, deshalb bleibe ich heute zu Hause."
 },
 "w1046950": {
 "skip": true
@@ -92,7 +92,7 @@
 ],
 "e": "🙏",
 "ja": "手伝ってくれるとありがたい。",
-"de": "Es wäre toll, wenn du mir hilfst."
+"de": "Ich wäre dankbar, wenn du mir hilfst."
 },
 "w1483140": {
 "m": [
@@ -100,7 +100,7 @@
 ],
 "e": "💑",
 "ja": "彼氏はいる？",
-"de": "Hast du einen Freund?"
+"de": "Hast du einen festen Freund?"
 },
 "w1100850": {
 "m": [
@@ -337,7 +337,8 @@
 },
 "w1550880": {
 "m": [
-"Scheidung"
+"Scheidung",
+"sich scheiden lassen"
 ],
 "e": "💔",
 "ja": "両親は去年離婚した。",
@@ -371,7 +372,7 @@
 ],
 "e": "🚗",
 "ja": "週末に海までドライブした。",
-"de": "Am Wochenende sind wir ans Meer gefahren."
+"de": "Am Wochenende haben wir eine Autofahrt ans Meer gemacht."
 },
 "w1432710": {
 "m": [
@@ -471,7 +472,7 @@
 ],
 "e": "🤑",
 "ja": "金持ちになりたい。",
-"de": "Ich möchte reich werden."
+"de": "Ich möchte ein reicher Mensch werden."
 },
 "w1244350": {
 "m": [
@@ -515,7 +516,7 @@
 ],
 "e": "⏰",
 "ja": "走れば間に合うよ。",
-"de": "Wenn wir rennen, schaffen wir es noch."
+"de": "Wenn wir rennen, sind wir noch rechtzeitig da."
 },
 "w1008950": {
 "m": [
@@ -629,7 +630,7 @@
 ],
 "e": "💃",
 "ja": "彼女は美人だね。",
-"de": "Sie ist eine Schönheit."
+"de": "Sie ist eine schöne Frau."
 },
 "w1505260": {
 "m": [
@@ -638,7 +639,7 @@
 ],
 "e": "😒",
 "ja": "文句ばかり言わないで。",
-"de": "Meckere nicht ständig."
+"de": "Immer nur Beschwerden – hör auf damit!"
 },
 "w1606590": {
 "m": [
@@ -656,7 +657,7 @@
 ],
 "e": "🛡️",
 "ja": "風邪を防ぐために手を洗う。",
-"de": "Um Erkältungen vorzubeugen, wasche ich mir die Hände."
+"de": "Um Erkältungen zu verhindern, wasche ich mir die Hände."
 },
 "w1209240": {
 "m": [
@@ -665,7 +666,7 @@
 ],
 "e": "🦷",
 "ja": "犬に噛まれた。",
-"de": "Ich wurde von einem Hund gebissen."
+"de": "Ein Hund hat mich gebissen."
 },
 "w1331530": {
 "m": [
@@ -683,7 +684,7 @@
 ],
 "e": "📕",
 "ja": "本にカバーをかけた。",
-"de": "Ich habe dem Buch einen Umschlag gegeben."
+"de": "Ich habe eine Hülle um das Buch gemacht."
 },
 "w1062660": {
 "m": [
@@ -771,7 +772,7 @@
 ],
 "e": "🧑",
 "ja": "男子トイレはどこですか。",
-"de": "Wo ist die Herrentoilette?"
+"de": "Wo ist die Toilette für Jungen? (= Herrentoilette)"
 },
 "w1246270": {
 "m": [
@@ -788,7 +789,7 @@
 ],
 "e": "🫁",
 "ja": "深呼吸をして落ち着こう。",
-"de": "Atme tief durch und beruhige dich."
+"de": "Beruhigen wir uns mit einer tiefen Atmung."
 },
 "w1376630": {
 "m": [
@@ -841,7 +842,7 @@
 ],
 "e": "🤵",
 "ja": "うちの旦那は料理が上手です。",
-"de": "Mein Mann kocht gut."
+"de": "Mein Ehemann kocht gut."
 },
 "w1473150": {
 "m": [
@@ -850,7 +851,7 @@
 ],
 "e": "🪑",
 "ja": "家具の配置を変えた。",
-"de": "Ich habe die Möbel umgestellt."
+"de": "Ich habe die Anordnung der Möbel geändert."
 },
 "w1181480": {
 "m": [
@@ -893,7 +894,7 @@
 ],
 "e": "🏢",
 "ja": "駅の近くのアパートに住んでいる。",
-"de": "Ich wohne in einer Wohnung in Bahnhofsnähe."
+"de": "Ich wohne in einer Mietwohnung in Bahnhofsnähe."
 },
 "w1551790": {
 "m": [
@@ -907,11 +908,11 @@
 "w1577280": {
 "m": [
 "freie Zeit",
-"Langeweile"
+"nichts zu tun haben"
 ],
 "e": "😪",
 "ja": "今日は暇だ。",
-"de": "Heute habe ich nichts zu tun."
+"de": "Heute habe ich freie Zeit."
 },
 "w1589580": {
 "m": [
@@ -928,7 +929,7 @@
 ],
 "e": "🗣️",
 "ja": "彼の証言は嘘だった。",
-"de": "Seine Aussage war gelogen."
+"de": "Seine Zeugenaussage war gelogen."
 },
 "w1408220": {
 "m": [
@@ -953,7 +954,7 @@
 ],
 "e": "🇲🇽",
 "ja": "メキシコ料理が食べたい。",
-"de": "Ich möchte mexikanisch essen."
+"de": "Ich möchte Essen aus Mexiko essen."
 },
 "w1123920": {
 "skip": true
@@ -996,11 +997,12 @@
 "w1167610": {
 "m": [
 "überlaufen",
-"überquellen"
+"überquellen",
+"überströmen"
 ],
 "e": "🌊",
 "ja": "涙があふれた。",
-"de": "Mir kamen die Tränen."
+"de": "Tränen liefen mir über. (= Mir kamen die Tränen.)"
 },
 "w1077720": {
 "m": [
@@ -1009,7 +1011,7 @@
 ],
 "e": "🎫",
 "ja": "ライブのチケットが取れた！",
-"de": "Ich habe Konzertkarten bekommen!"
+"de": "Ich habe Tickets für das Konzert bekommen!"
 },
 "w1377530": {
 "m": [
@@ -1061,7 +1063,7 @@
 ],
 "e": "👨‍👩‍👧‍👦",
 "ja": "全員揃ったね。",
-"de": "Jetzt sind alle da."
+"de": "Jetzt sind wir vollständig."
 },
 "w1136110": {
 "m": [
@@ -1146,11 +1148,12 @@
 },
 "w1494970": {
 "m": [
-"Unzufriedenheit"
+"Unzufriedenheit",
+"unzufrieden"
 ],
 "e": "😒",
 "ja": "今の仕事に不満はない。",
-"de": "Mit meinem jetzigen Job bin ich zufrieden."
+"de": "Ich bin mit meinem jetzigen Job nicht unzufrieden."
 },
 "w1077330": {
 "m": [
@@ -1165,8 +1168,7 @@
 },
 "w1097810": {
 "m": [
-"Motorrad",
-"Fahrrad"
+"Motorrad"
 ],
 "e": "🏍️",
 "ja": "バイクで学校に行く。",
@@ -1268,7 +1270,7 @@
 ],
 "e": "🤗",
 "ja": "二人は仲がいい。",
-"de": "Die beiden verstehen sich gut.",
+"de": "Die beiden haben ein gutes Verhältnis.",
 "f": {
 "二": "ふた",
 "人": "り"
@@ -1299,7 +1301,7 @@
 ],
 "e": "♻️",
 "ja": "ゴミの回収は月曜日です。",
-"de": "Die Müllabfuhr kommt montags."
+"de": "Das Einsammeln des Mülls ist montags. (= Müllabfuhr)"
 },
 "w1030660": {
 "skip": true

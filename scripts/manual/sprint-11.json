@@ -41,7 +41,7 @@
 ],
 "e": "🚫",
 "ja": "ここに車を止めるのは不法だ。",
-"de": "Hier zu parken ist verboten."
+"de": "Hier das Auto abzustellen, ist illegal."
 },
 "w1117820": {
 "m": [
@@ -75,7 +75,7 @@
 ],
 "e": "🎭",
 "ja": "彼は平気を装った。",
-"de": "Er tat so, als wäre alles in Ordnung."
+"de": "Er täuschte Gelassenheit vor."
 },
 "w1365170": {
 "m": [
@@ -109,7 +109,7 @@
 ],
 "e": "🔢",
 "ja": "桁が違う！",
-"de": "Das ist eine ganz andere Größenordnung!"
+"de": "Das ist eine Stelle (Ziffer) mehr! (= Das ist eine ganz andere Größenordnung.)"
 },
 "w1299670": {
 "m": [
@@ -150,7 +150,7 @@
 ],
 "e": "😏",
 "ja": "皮肉を言わないで。",
-"de": "Sei nicht so sarkastisch."
+"de": "Lass die Ironie!"
 },
 "w1358550": {
 "m": [
@@ -159,7 +159,7 @@
 ],
 "e": "🍛",
 "ja": "大学の食堂で昼ご飯を食べた。",
-"de": "Ich habe in der Mensa zu Mittag gegessen."
+"de": "Ich habe in der Kantine der Uni zu Mittag gegessen."
 },
 "w1694410": {
 "m": [
@@ -176,7 +176,7 @@
 ],
 "e": "🔁",
 "ja": "次々に問題が起きた。",
-"de": "Ein Problem nach dem anderen trat auf."
+"de": "Nacheinander traten Probleme auf."
 },
 "w1577800": {
 "m": [
@@ -184,7 +184,7 @@
 ],
 "e": "🎭",
 "ja": "このお金は偽物だ。",
-"de": "Dieses Geld ist gefälscht."
+"de": "Dieses Geld ist eine Fälschung."
 },
 "w1412770": {
 "m": [
@@ -224,11 +224,12 @@
 },
 "w1542640": {
 "m": [
-"gestern Abend"
+"gestern Abend",
+"letzte Nacht"
 ],
 "e": "🌙",
 "ja": "昨夜はよく眠れた。",
-"de": "Letzte Nacht habe ich gut geschlafen.",
+"de": "Letzte Nacht konnte ich gut schlafen.",
 "f": {
 "昨夜": "ゆうべ"
 }
@@ -261,7 +262,7 @@
 ],
 "e": "📈",
 "ja": "二人の関係に進展があった。",
-"de": "Die Beziehung der beiden hat sich weiterentwickelt.",
+"de": "In der Beziehung der beiden gab es einen Fortschritt.",
 "f": {
 "二": "ふた",
 "人": "り"
@@ -290,7 +291,7 @@
 ],
 "e": "🧠",
 "ja": "祖母は認知症です。",
-"de": "Meine Großmutter hat Demenz."
+"de": "Meine Oma hat Demenz. (認知症 = Krankheit der Wahrnehmung)"
 },
 "w1483290": {
 "m": [
@@ -319,7 +320,7 @@
 ],
 "e": "🇹🇷",
 "ja": "トルコ料理を食べたことがある？",
-"de": "Hast du schon mal türkisch gegessen?"
+"de": "Hast du schon mal Essen aus der Türkei probiert?"
 },
 "w1060830": {
 "m": [
@@ -435,7 +436,7 @@
 ],
 "e": "😟",
 "ja": "そのニュースに動揺した。",
-"de": "Die Nachricht hat mich erschüttert."
+"de": "Die Nachricht war für mich eine Erschütterung."
 },
 "w1174790": {
 "m": [
@@ -525,11 +526,12 @@
 },
 "w1199290": {
 "m": [
-"Aufklärung (Fall)"
+"Aufklärung (Fall)",
+"aufklären"
 ],
 "e": "🔎",
 "ja": "事故の原因の解明を急ぐ。",
-"de": "Man arbeitet daran, die Unfallursache aufzuklären."
+"de": "Man will die Aufklärung der Unfallursache beschleunigen."
 },
 "w1321530": {
 "m": [
@@ -555,7 +557,7 @@
 ],
 "e": "🧑‍💼",
 "ja": "店のマネージャーを呼んでください。",
-"de": "Bitte rufen Sie den Filialleiter."
+"de": "Rufen Sie bitte den Manager des Ladens."
 },
 "w1261450": {
 "m": [
@@ -583,7 +585,7 @@
 ],
 "e": "🪰",
 "ja": "ゴミにハエがたかっている。",
-"de": "Fliegen sammeln sich am Müll."
+"de": "Fliegen scharen sich um den Müll."
 },
 "w1323350": {
 "m": [
@@ -616,7 +618,7 @@
 ],
 "e": "📱",
 "ja": "スマホを家に忘れた。",
-"de": "Ich habe mein Handy zu Hause vergessen."
+"de": "Ich habe mein Smartphone zu Hause vergessen."
 },
 "w1148960": {
 "m": [
@@ -624,7 +626,7 @@
 ],
 "e": "💉",
 "ja": "ワクチンを打った。",
-"de": "Ich habe mich impfen lassen."
+"de": "Ich habe mir den Impfstoff spritzen lassen."
 },
 "w1214810": {
 "m": [
@@ -650,7 +652,7 @@
 ],
 "e": "🧺",
 "ja": "この店はメニューが豊富だ。",
-"de": "Dieser Laden hat eine reiche Auswahl."
+"de": "Die Speisekarte in diesem Laden ist vielfältig."
 },
 "w1472650": {
 "m": [
@@ -658,7 +660,7 @@
 ],
 "e": "📏",
 "ja": "弟は背が高い。",
-"de": "Mein kleiner Bruder ist groß.",
+"de": "Mein kleiner Bruder ist groß. (wörtlich: Seine Körpergröße ist hoch.)",
 "r": "せ"
 },
 "w1321630": {
@@ -668,7 +670,7 @@
 ],
 "e": "🎭",
 "ja": "あれは全部芝居だった。",
-"de": "Das war alles nur gespielt."
+"de": "Das war alles nur Schauspiel."
 },
 "w1203300": {
 "m": [
@@ -731,7 +733,7 @@
 ],
 "e": "🎩",
 "ja": "貴族の生活にあこがれる。",
-"de": "Ich träume vom Leben eines Adligen."
+"de": "Ich träume vom Leben im Adel."
 },
 "w1062300": {
 "m": [
@@ -822,12 +824,13 @@
 },
 "w1598240": {
 "m": [
-"Zulage",
-"Behandlung (Erste Hilfe)"
+"Behandlung (Erste Hilfe)",
+"behandeln",
+"Zulage"
 ],
 "e": "🩹",
 "ja": "けがの手当をした。",
-"de": "Ich habe die Verletzung versorgt."
+"de": "Ich habe die Verletzung behandelt."
 },
 "w1365230": {
 "m": [
@@ -843,7 +846,7 @@
 ],
 "e": "💆",
 "ja": "肩のマッサージをしてくれる？",
-"de": "Massierst du mir die Schultern?"
+"de": "Gibst du mir eine Massage an den Schultern?"
 },
 "w1199510": {
 "m": [
@@ -851,7 +854,7 @@
 ],
 "e": "🔢",
 "ja": "練習の回数を増やした。",
-"de": "Ich habe öfter geübt."
+"de": "Ich habe die Anzahl der Übungen erhöht."
 },
 "w1075060": {
 "m": [
@@ -887,7 +890,7 @@
 ],
 "e": "🏥",
 "ja": "診療時間は九時からです。",
-"de": "Die Sprechstunde beginnt um neun.",
+"de": "Die ärztliche Behandlung beginnt ab neun Uhr. (診療時間 = Sprechzeiten)",
 "f": {
 "九": "く"
 }
@@ -916,7 +919,7 @@
 ],
 "e": "🔄",
 "ja": "最後に逆転して勝った。",
-"de": "Am Ende haben wir das Spiel gedreht und gewonnen."
+"de": "Am Ende kam die Wende, und wir haben gewonnen."
 },
 "w1193290": {
 "m": [
@@ -966,7 +969,7 @@
 ],
 "e": "🤝",
 "ja": "家族の絆は強い。",
-"de": "Der Zusammenhalt der Familie ist stark."
+"de": "Das Band der Familie ist stark."
 },
 "w1120510": {
 "m": [
@@ -983,7 +986,7 @@
 ],
 "e": "🧱",
 "ja": "会社は全面的に協力した。",
-"de": "Die Firma hat voll und ganz kooperiert."
+"de": "Die Firma hat umfassend kooperiert."
 },
 "w1581710": {
 "m": [
@@ -1041,7 +1044,7 @@
 ],
 "e": "🧊",
 "ja": "池が凍った。",
-"de": "Der Teich ist zugefroren."
+"de": "Der Teich ist gefroren."
 },
 "w1590040": {
 "m": [
@@ -1073,7 +1076,7 @@
 ],
 "e": "🚢",
 "ja": "貨物列車が通った。",
-"de": "Ein Güterzug fuhr vorbei."
+"de": "Ein Zug mit Fracht (= Güterzug) fuhr vorbei."
 },
 "w1110230": {
 "skip": true
@@ -1130,11 +1133,12 @@
 },
 "w1213610": {
 "m": [
-"Gefangenhaltung"
+"Gefangenhaltung",
+"einsperren"
 ],
 "e": "🔒",
 "ja": "男は部屋に監禁された。",
-"de": "Der Mann wurde im Zimmer festgehalten."
+"de": "Man hat den Mann in einem Zimmer eingesperrt."
 },
 "w1432490": {
 "m": [
@@ -1181,11 +1185,11 @@
 "w1514510": {
 "m": [
 "Nachschub",
-"Auffüllen"
+"auffüllen"
 ],
 "e": "💧",
 "ja": "こまめに水分を補給してね。",
-"de": "Trink regelmäßig genug."
+"de": "Füll regelmäßig Flüssigkeit auf. (= Trink genug.)"
 },
 "w1456420": {
 "m": [
@@ -1259,7 +1263,7 @@
 ],
 "e": "👨‍🍳",
 "ja": "調理師の資格を取った。",
-"de": "Ich habe den Kochabschluss gemacht."
+"de": "Ich habe den Abschluss als Koch gemacht. (調理師 = Fachkraft für Zubereitung)"
 },
 "w1021310": {
 "m": [
@@ -1283,7 +1287,7 @@
 ],
 "e": "🔨",
 "ja": "寿司の職人になりたい。",
-"de": "Ich möchte Sushi-Meister werden."
+"de": "Ich möchte Sushi-Handwerker (Sushi-Meister) werden."
 },
 "w1601280": {
 "m": [
@@ -1295,11 +1299,12 @@
 },
 "w1321130": {
 "m": [
-"reale Existenz"
+"reale Existenz",
+"wirklich existieren"
 ],
 "e": "🧍",
 "ja": "この話の主人公は実在の人物だ。",
-"de": "Die Hauptfigur dieser Geschichte hat es wirklich gegeben."
+"de": "Die Hauptfigur dieser Geschichte hat wirklich existiert."
 },
 "w1375860": {
 "m": [
@@ -1323,7 +1328,7 @@
 ],
 "e": "📣",
 "ja": "会社の広報の仕事をしている。",
-"de": "Ich arbeite in der PR-Abteilung der Firma."
+"de": "Ich mache die Öffentlichkeitsarbeit der Firma."
 },
 "w1235730": {
 "m": [
@@ -1380,7 +1385,8 @@
 },
 "w1297890": {
 "m": [
-"Betrieb (Funktion)"
+"Betrieb",
+"funktionieren (Gerät)"
 ],
 "e": "⚙️",
 "ja": "エアコンが作動しない。",
@@ -1401,7 +1407,7 @@
 ],
 "e": "🕊️",
 "ja": "鳥を空に放した。",
-"de": "Ich ließ den Vogel frei."
+"de": "Ich habe den Vogel in den Himmel freigelassen."
 },
 "w1231590": {
 "m": [
@@ -1418,16 +1424,17 @@
 ],
 "e": "⏳",
 "ja": "話が尽きない。",
-"de": "Uns geht der Gesprächsstoff nicht aus."
+"de": "Unser Gespräch geht nicht zu Ende."
 },
 "w1310370": {
 "m": [
 "ausführen",
+"anbringen (Verzierung)",
 "geben (Hilfe)"
 ],
 "e": "🎨",
 "ja": "箱に飾りを施した。",
-"de": "Ich habe die Kiste verziert."
+"de": "Ich habe an der Kiste Verzierungen angebracht."
 },
 "w1430670": {
 "m": [
@@ -1452,7 +1459,7 @@
 ],
 "e": "👔",
 "ja": "面接の服装に迷っている。",
-"de": "Ich weiß nicht, was ich zum Vorstellungsgespräch anziehen soll."
+"de": "Ich weiß nicht, welche Kleidung ich zum Vorstellungsgespräch anziehen soll."
 },
 "w1584920": {
 "m": [
@@ -1468,7 +1475,7 @@
 ],
 "e": "💺",
 "ja": "座席を倒してもいいですか。",
-"de": "Darf ich die Rückenlehne zurückstellen?"
+"de": "Darf ich meinen Sitzplatz zurücklehnen?"
 },
 "w1414500": {
 "m": [

@@ -15,7 +15,7 @@
 ],
 "e": "🚨",
 "ja": "犯行の時間は夜十時だった。",
-"de": "Die Tatzeit war zehn Uhr abends."
+"de": "Die Zeit der Tat war zehn Uhr abends."
 },
 "w1489880": {
 "m": [
@@ -23,7 +23,7 @@
 ],
 "e": "🌊",
 "ja": "表面はきれいだが中は古い。",
-"de": "Außen ist es schön, aber innen alt."
+"de": "Die Oberfläche ist schön, aber innen ist es alt."
 },
 "w1178960": {
 "m": [
@@ -31,7 +31,7 @@
 ],
 "e": "🧽",
 "ja": "シャツを汚してしまった。",
-"de": "Ich habe mein Hemd schmutzig gemacht."
+"de": "Ich habe mein Hemd beschmutzt."
 },
 "w1450890": {
 "m": [
@@ -44,7 +44,7 @@
 "w1600740": {
 "m": [
 "einklemmen",
-"dazwischenlegen"
+"zwischen etwas legen"
 ],
 "e": "🥪",
 "ja": "パンにハムを挟んだ。",
@@ -57,7 +57,7 @@
 ],
 "e": "👌",
 "ja": "服のセンスがいいね。",
-"de": "Du hast einen guten Kleidungsstil."
+"de": "Du hast einen guten Geschmack bei Kleidung."
 },
 "w1015170": {
 "m": [
@@ -74,7 +74,7 @@
 ],
 "e": "🧵",
 "ja": "記憶をたどってみた。",
-"de": "Ich versuchte, mich zu erinnern."
+"de": "Ich versuchte, meinen Erinnerungen nachzugehen."
 },
 "w1531650": {
 "m": [
@@ -207,7 +207,7 @@
 ],
 "e": "🔧",
 "ja": "車を改造した。",
-"de": "Ich habe mein Auto getunt."
+"de": "Ich habe einen Umbau an meinem Auto gemacht."
 },
 "w1449180": {
 "m": [
@@ -230,11 +230,12 @@
 "w1510950": {
 "m": [
 "Umwandlung",
-"Konvertierung"
+"umwandeln",
+"konvertieren"
 ],
 "e": "🔄",
 "ja": "ひらがなを漢字に変換する。",
-"de": "Man wandelt Hiragana in Kanji um."
+"de": "Hiragana in Kanji umwandeln."
 },
 "w1367960": {
 "m": [
@@ -312,7 +313,7 @@
 ],
 "e": "✉️",
 "ja": "脅迫のメールが来た。",
-"de": "Ich habe eine Drohmail bekommen."
+"de": "Ich habe eine Mail mit einer Drohung bekommen."
 },
 "w1398750": {
 "m": [
@@ -346,11 +347,12 @@
 "w1196170": {
 "m": [
 "Übermaß",
+"übermäßig",
 "zu viel"
 ],
 "e": "📛",
 "ja": "それは過剰な反応だ。",
-"de": "Das ist eine übertriebene Reaktion."
+"de": "Das ist eine übermäßige Reaktion."
 },
 "w1361850": {
 "m": [
@@ -358,15 +360,16 @@
 ],
 "e": "🆕",
 "ja": "好きな作家の新作が出た。",
-"de": "Das neue Buch meines Lieblingsautors ist erschienen."
+"de": "Von meinem Lieblingsautor ist ein neues Werk erschienen."
 },
 "w1422050": {
 "m": [
-"Zuspätkommen"
+"Zuspätkommen",
+"zu spät kommen"
 ],
 "e": "⏰",
 "ja": "また遅刻した。",
-"de": "Ich bin schon wieder zu spät gekommen."
+"de": "Schon wieder zu spät gekommen!"
 },
 "w1027090": {
 "skip": true
@@ -377,7 +380,7 @@
 ],
 "e": "🗂️",
 "ja": "仕事がたまっている。",
-"de": "Die Arbeit stapelt sich."
+"de": "Die Arbeit sammelt sich an."
 },
 "w1604420": {
 "m": [
@@ -395,7 +398,7 @@
 ],
 "e": "👀",
 "ja": "両親が私を見守ってくれた。",
-"de": "Meine Eltern haben über mich gewacht."
+"de": "Meine Eltern haben mich behütet."
 },
 "w1581610": {
 "m": [
@@ -491,7 +494,7 @@
 ],
 "e": "⚔️",
 "ja": "二つのグループが対立している。",
-"de": "Zwei Gruppen stehen sich gegenüber."
+"de": "Die zwei Gruppen stehen im Konflikt."
 },
 "w1103220": {
 "m": [
@@ -521,7 +524,7 @@
 ],
 "e": "🕴️",
 "ja": "エージェントに仕事を紹介してもらった。",
-"de": "Ein Vermittler hat mir einen Job vorgestellt."
+"de": "Ein Agent hat mir eine Arbeit vermittelt."
 },
 "w1226950": {
 "skip": true
@@ -532,7 +535,7 @@
 ],
 "e": "🤩",
 "ja": "明日の旅行にわくわくしている。",
-"de": "Ich freue mich riesig auf die Reise morgen."
+"de": "Ich bin ganz aufgeregt wegen der Reise morgen."
 },
 "w1337190": {
 "m": [
@@ -609,7 +612,7 @@
 ],
 "e": "👥",
 "ja": "チームの一員になれてうれしい。",
-"de": "Ich freue mich, Teil des Teams zu sein."
+"de": "Ich freue mich, Mitglied des Teams zu sein."
 },
 "w1390270": {
 "m": [
@@ -711,7 +714,7 @@
 ],
 "e": "🍼",
 "ja": "牛の乳をしぼった。",
-"de": "Ich habe die Kuh gemolken."
+"de": "Ich habe die Milch der Kuh gemolken."
 },
 "w1409610": {
 "m": [
@@ -719,7 +722,7 @@
 ],
 "e": "🩺",
 "ja": "最近体調がいい。",
-"de": "In letzter Zeit geht es mir gesundheitlich gut."
+"de": "Meine körperliche Verfassung ist in letzter Zeit gut."
 },
 "w1327810": {
 "m": [
@@ -775,7 +778,8 @@
 },
 "w1423280": {
 "m": [
-"Landung"
+"Landung",
+"landen"
 ],
 "e": "🛬",
 "ja": "飛行機が無事に着陸した。",
@@ -860,7 +864,7 @@
 ],
 "e": "📱",
 "ja": "授業中にスマホをいじらないで。",
-"de": "Spiel im Unterricht nicht am Handy herum."
+"de": "Fummel im Unterricht nicht am Handy herum."
 },
 "w1403550": {
 "m": [
@@ -906,7 +910,7 @@
 ],
 "e": "🔄",
 "ja": "白線の内側に下がってください。",
-"de": "Bitte treten Sie hinter die weiße Linie zurück."
+"de": "Bitte treten Sie auf die Innenseite der weißen Linie zurück."
 },
 "w1443620": {
 "m": [
@@ -935,11 +939,12 @@
 },
 "w1139140": {
 "m": [
-"glücklich (Glück gehabt)"
+"Glück gehabt",
+"glücklich"
 ],
 "e": "🍀",
 "ja": "席が空いていてラッキーだった。",
-"de": "Glück gehabt, dass ein Platz frei war."
+"de": "Ich hatte Glück, dass ein Platz frei war."
 },
 "w1432900": {
 "m": [
@@ -965,16 +970,16 @@
 ],
 "e": "🧳",
 "ja": "乗客は全員無事だった。",
-"de": "Alle Passagiere waren unverletzt."
+"de": "Alle Fahrgäste waren unverletzt."
 },
 "w1465850": {
 "m": [
 "Einschulung",
-"Aufnahme (Schule)"
+"Aufnahme (Schule/Uni)"
 ],
 "e": "🎒",
 "ja": "四月に大学に入学した。",
-"de": "Im April habe ich mit der Uni begonnen."
+"de": "Im April war meine Aufnahme an der Uni."
 },
 "w1084460": {
 "m": [
@@ -1005,11 +1010,12 @@
 "w1473780": {
 "m": [
 "Übernahme",
+"übernehmen (Firma)",
 "Bestechung"
 ],
 "e": "🏢",
 "ja": "大きな会社に買収された。",
-"de": "Die Firma wurde von einem großen Konzern übernommen."
+"de": "Die Firma wurde von einem großen Unternehmen übernommen."
 },
 "w1322210": {
 "m": [
@@ -1025,7 +1031,7 @@
 ],
 "e": "🔮",
 "ja": "いい予感がする。",
-"de": "Ich habe ein gutes Gefühl."
+"de": "Ich habe eine gute Vorahnung."
 },
 "w1105290": {
 "skip": true
@@ -1059,12 +1065,13 @@
 "w1219560": {
 "m": [
 "heranrücken",
+"näher kommen",
 "zuschicken",
 "sammeln"
 ],
 "e": "🌊",
 "ja": "波が岸に寄せてくる。",
-"de": "Die Wellen schlagen ans Ufer."
+"de": "Die Wellen kommen ans Ufer näher."
 },
 "w1520330": {
 "m": [
@@ -1081,7 +1088,7 @@
 ],
 "e": "🔏",
 "ja": "これは会社の機密情報だ。",
-"de": "Das sind vertrauliche Firmeninformationen."
+"de": "Das ist ein Geheimnis der Firma."
 },
 "w1140480": {
 "m": [
@@ -1124,7 +1131,7 @@
 ],
 "e": "📢",
 "ja": "彼女に別れを告げた。",
-"de": "Ich habe ihr Lebewohl gesagt."
+"de": "Ich habe ihr den Abschied mitgeteilt."
 },
 "w1244560": {
 "m": [
@@ -1159,7 +1166,7 @@
 ],
 "e": "🤐",
 "ja": "言葉を慎んでください。",
-"de": "Bitte achten Sie auf Ihre Worte."
+"de": "Bitte halten Sie sich mit Ihren Worten zurück."
 },
 "w1544380": {
 "m": [
@@ -1168,7 +1175,7 @@
 ],
 "e": "↔️",
 "ja": "議論の余地はない。",
-"de": "Darüber gibt es nichts zu diskutieren."
+"de": "Es gibt keinen Spielraum für Diskussionen."
 },
 "w1366210": {
 "m": [
@@ -1187,7 +1194,7 @@
 ],
 "e": "🙇",
 "ja": "お礼を言いたい。",
-"de": "Ich möchte mich bedanken."
+"de": "Ich möchte meinen Dank aussprechen."
 },
 "w1440670": {
 "m": [
@@ -1195,7 +1202,7 @@
 ],
 "e": "🛍️",
 "ja": "店員さんに聞いてみる。",
-"de": "Ich frage mal das Personal."
+"de": "Ich frage mal den Verkäufer."
 },
 "w1084000": {
 "m": [
@@ -1212,7 +1219,7 @@
 ],
 "e": "🔑",
 "ja": "この傘の持ち主は誰ですか。",
-"de": "Wem gehört dieser Schirm?"
+"de": "Wer ist der Besitzer dieses Schirms?"
 },
 "w1039710": {
 "m": [
@@ -1242,7 +1249,7 @@
 ],
 "e": "🃏",
 "ja": "カードを伏せて置いてください。",
-"de": "Legen Sie die Karten verdeckt hin."
+"de": "Legen Sie die Karten bitte umgedreht hin."
 },
 "w1523240": {
 "m": [
@@ -1275,6 +1282,7 @@
 "w1228330": {
 "m": [
 "Aufnahme",
+"aufnehmen",
 "Absorption"
 ],
 "e": "🧽",
@@ -1309,11 +1317,12 @@
 },
 "w1288640": {
 "m": [
-"Knochenbruch"
+"Knochenbruch",
+"sich etwas brechen"
 ],
 "e": "🦴",
 "ja": "スキーで骨折した。",
-"de": "Ich habe mir beim Skifahren etwas gebrochen."
+"de": "Beim Skifahren habe ich mir einen Knochen gebrochen."
 },
 "w1198980": {
 "m": [
@@ -1363,7 +1372,7 @@
 ],
 "e": "😍",
 "ja": "あの俳優はイケメンだね。",
-"de": "Der Schauspieler sieht echt gut aus."
+"de": "Der Schauspieler ist ein hübscher Typ."
 },
 "w1420530": {
 "m": [
@@ -1372,7 +1381,7 @@
 ],
 "e": "🦉",
 "ja": "みんなで知恵を出し合おう。",
-"de": "Lass uns gemeinsam überlegen."
+"de": "Lasst uns gemeinsam unsere Klugheit einbringen."
 },
 "w1372670": {
 "m": [
@@ -1380,7 +1389,7 @@
 ],
 "e": "🥴",
 "ja": "昨日は酔っ払って覚えていない。",
-"de": "Gestern war ich betrunken und erinnere mich nicht."
+"de": "Gestern habe ich mich betrunken und erinnere mich nicht."
 },
 "w1228040": {
 "m": [

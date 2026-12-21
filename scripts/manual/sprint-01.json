@@ -160,7 +160,7 @@
 ],
 "e": "👉",
 "ja": "こいつ、また寝てる。",
-"de": "Der Kerl schläft schon wieder."
+"de": "Dieser Kerl schläft schon wieder."
 },
 "w1429740": {
 "skip": true
@@ -237,7 +237,7 @@
 ],
 "e": "🙇",
 "ja": "お先に失礼します。",
-"de": "Ich verabschiede mich schon mal (gehe vor)."
+"de": "Entschuldigung, ich gehe schon mal vor."
 },
 "w1350110": {
 "m": [
@@ -247,7 +247,7 @@
 ],
 "e": "💡",
 "ja": "電気を消してください。",
-"de": "Mach bitte das Licht aus."
+"de": "Bitte schalte das Licht aus."
 },
 "w1583470": {
 "skip": true
@@ -296,7 +296,7 @@
 ],
 "e": "🫵",
 "ja": "あいつはいいやつだよ。",
-"de": "Der ist ein guter Kerl."
+"de": "Dieser Typ ist ein guter Kerl."
 },
 "w1102140": {
 "m": [
@@ -349,7 +349,7 @@
 ],
 "e": "🕵️",
 "ja": "刑事が家に来た。",
-"de": "Ein Kriminalbeamter kam zu uns nach Hause."
+"de": "Ein Kriminalpolizist kam zu uns nach Hause."
 },
 "w1580555": {
 "skip": true
@@ -414,7 +414,7 @@
 ],
 "e": "⚠️",
 "ja": "同じミスを犯した。",
-"de": "Ich habe denselben Fehler gemacht."
+"de": "Ich habe denselben Fehler begangen."
 },
 "w1289520": {
 "m": [
@@ -578,7 +578,7 @@
 ],
 "e": "😱",
 "ja": "まさか、本当に？",
-"de": "Nein, wirklich?"
+"de": "Unmöglich! Wirklich?"
 },
 "w1011710": {
 "m": [
@@ -700,7 +700,7 @@
 ],
 "e": "🚧",
 "ja": "邪魔しないで。",
-"de": "Stör mich nicht."
+"de": "Stör mich nicht. (wörtlich: Mach keine Störung.)"
 },
 "w1350600": {
 "m": [
@@ -797,7 +797,7 @@
 ],
 "e": "💡",
 "ja": "なるほど、そういうことか。",
-"de": "Ach so, so ist das also."
+"de": "Aha, so ist das also."
 },
 "w1256750": {
 "m": [
@@ -835,7 +835,7 @@
 ],
 "e": "⬇️",
 "ja": "地下に駐車場があります。",
-"de": "Im Untergeschoss gibt es einen Parkplatz."
+"de": "Im Untergrund (= Untergeschoss) gibt es einen Parkplatz."
 },
 "w1041030": {
 "m": [
@@ -956,7 +956,7 @@
 ],
 "e": "✔️",
 "ja": "準備が完了しました。",
-"de": "Die Vorbereitung ist abgeschlossen."
+"de": "Die Vorbereitung ist fertig."
 },
 "w1196970": {
 "m": [
@@ -965,7 +965,7 @@
 ],
 "e": "😣",
 "ja": "もう我慢できない。",
-"de": "Ich halte es nicht mehr aus."
+"de": "Meine Geduld ist am Ende. (= Ich halte es nicht mehr aus.)"
 },
 "w1000320": {
 "m": [
@@ -982,7 +982,7 @@
 ],
 "e": "🌀",
 "ja": "時計が狂っている。",
-"de": "Die Uhr geht falsch."
+"de": "Die Uhr ist durcheinander geraten. (= Sie geht falsch.)"
 },
 "w1591100": {
 "m": [
@@ -1046,7 +1046,7 @@
 ],
 "e": "🫃",
 "ja": "腹が減った。",
-"de": "Ich hab Kohldampf.",
+"de": "Mein Bauch ist leer. (= Ich habe Hunger.)",
 "g": "腹が減った klingt rau/männlich; neutral sagt man お腹（おなか）がすいた."
 },
 "w1436730": {
@@ -1064,7 +1064,7 @@
 ],
 "e": "🤨",
 "ja": "自分の目を疑った。",
-"de": "Ich traute meinen Augen nicht."
+"de": "Ich zweifelte an meinen Augen. (= Ich traute meinen Augen nicht.)"
 },
 "w1489340": {
 "m": [
@@ -1134,11 +1134,12 @@
 },
 "w1558920": {
 "m": [
-"Freund/Freundin (Partner)"
+"Partner(in)",
+"fester Freund / feste Freundin"
 ],
 "e": "💕",
 "ja": "恋人はいますか。",
-"de": "Hast du einen Partner?"
+"de": "Hast du einen festen Freund oder eine feste Freundin?"
 },
 "w2826190": {
 "skip": true
@@ -1195,7 +1196,7 @@
 ],
 "e": "👉",
 "ja": "そいつは誰だ？",
-"de": "Wer ist der Typ?"
+"de": "Wer ist der da?"
 },
 "w1588410": {
 "m": [
@@ -1204,7 +1205,7 @@
 ],
 "e": "🐣",
 "ja": "猫が子猫を生んだ。",
-"de": "Die Katze hat Kätzchen bekommen."
+"de": "Die Katze hat Kätzchen geboren."
 },
 "w1311125": {
 "m": [

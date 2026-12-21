@@ -73,7 +73,7 @@
 ],
 "e": "📞",
 "ja": "通話中なので後でかけます。",
-"de": "Ich telefoniere gerade, ich rufe später an."
+"de": "Ich bin mitten in einem Telefonat, ich rufe später zurück."
 },
 "w1556410": {
 "m": [
@@ -140,7 +140,7 @@
 ],
 "e": "📉",
 "ja": "買わないと損だよ。",
-"de": "Wenn du es nicht kaufst, verpasst du was."
+"de": "Es ist ein Verlust, wenn du es nicht kaufst."
 },
 "w1594930": {
 "m": [
@@ -171,11 +171,11 @@
 "w1517310": {
 "m": [
 "juristische Person",
-"Firma"
+"Firma (rechtlich)"
 ],
 "e": "🏢",
 "ja": "法人向けのサービスです。",
-"de": "Das ist ein Service für Firmenkunden."
+"de": "Das ist ein Service für Firmen. (法人 = juristische Person)"
 },
 "w1333070": {
 "m": [
@@ -183,7 +183,7 @@
 ],
 "e": "🎹",
 "ja": "子供の頃ピアノを習っていた。",
-"de": "Als Kind hatte ich Klavierunterricht."
+"de": "Als Kind habe ich Klavier gelernt (mit Unterricht)."
 },
 "w1482420": {
 "skip": true
@@ -212,7 +212,7 @@
 ],
 "e": "⌛",
 "ja": "今更遅いよ。",
-"de": "Jetzt ist es zu spät."
+"de": "Jetzt noch? Zu spät!"
 },
 "w1091180": {
 "skip": true
@@ -284,7 +284,7 @@
 ],
 "e": "🚨",
 "ja": "暴行の疑いで逮捕された。",
-"de": "Er wurde wegen Körperverletzung festgenommen."
+"de": "Er wurde wegen des Verdachts einer Gewalttat festgenommen."
 },
 "w1128320": {
 "m": [
@@ -345,7 +345,7 @@
 ],
 "e": "📲",
 "ja": "端末を再起動してください。",
-"de": "Bitte starten Sie das Gerät neu."
+"de": "Bitte starten Sie das Endgerät neu."
 },
 "w1464340": {
 "m": [
@@ -369,7 +369,7 @@
 ],
 "e": "😔",
 "ja": "それはお気の毒に。",
-"de": "Das tut mir leid für Sie."
+"de": "Das ist wirklich bedauernswert. (= Das tut mir leid für Sie.)"
 },
 "w1012940": {
 "m": [
@@ -395,7 +395,7 @@
 ],
 "e": "🛡️",
 "ja": "国は侵略を受けた。",
-"de": "Das Land wurde überfallen."
+"de": "Das Land erlitt eine Invasion."
 },
 "w1612620": {
 "m": [
@@ -466,7 +466,7 @@
 ],
 "e": "🏃",
 "ja": "会議をこっそり抜け出した。",
-"de": "Ich habe mich heimlich aus der Besprechung geschlichen."
+"de": "Ich habe mich heimlich aus der Besprechung davongeschlichen."
 },
 "w1320900": {
 "m": [
@@ -474,7 +474,7 @@
 ],
 "e": "🏡",
 "ja": "正月は実家に帰る。",
-"de": "Zu Neujahr fahre ich zu meinen Eltern."
+"de": "Zu Neujahr fahre ich in mein Elternhaus."
 },
 "w1223840": {
 "m": [
@@ -491,7 +491,7 @@
 ],
 "e": "💧",
 "ja": "涙がほおを伝った。",
-"de": "Tränen liefen ihr über die Wange."
+"de": "Eine Träne lief ihr die Wange herunter."
 },
 "w1127700": {
 "m": [
@@ -523,7 +523,7 @@
 ],
 "e": "🪄",
 "ja": "魔術の本を見つけた。",
-"de": "Ich habe ein Zauberbuch gefunden."
+"de": "Ich habe ein Buch über Magie gefunden."
 },
 "w1096350": {
 "m": [
@@ -557,7 +557,7 @@
 ],
 "e": "🎯",
 "ja": "天気予報が外れた。",
-"de": "Die Wettervorhersage lag daneben."
+"de": "Die Wettervorhersage ist danebengegangen."
 },
 "w1396860": {
 "m": [
@@ -582,7 +582,7 @@
 ],
 "e": "🎮",
 "ja": "友達とゲームで対戦した。",
-"de": "Ich habe gegen einen Freund im Spiel angetreten."
+"de": "Ich hatte ein Match gegen einen Freund im Spiel."
 },
 "w1226480": {
 "m": [
@@ -592,7 +592,7 @@
 ],
 "e": "🤧",
 "ja": "鼻が詰まっている。",
-"de": "Meine Nase ist zu."
+"de": "Meine Nase ist verstopft."
 },
 "w1514260": {
 "m": [
@@ -614,7 +614,7 @@
 "w1199040": {
 "m": [
 "Auflösung",
-"Abbau (Stress)"
+"abbauen (Stress)"
 ],
 "e": "😌",
 "ja": "運動でストレスを解消する。",
@@ -626,7 +626,7 @@
 ],
 "e": "😼",
 "ja": "これは猫の仕業だ。",
-"de": "Das war die Katze."
+"de": "Das ist das Werk der Katze."
 },
 "w1204700": {
 "m": [
@@ -648,7 +648,8 @@
 },
 "w1340700": {
 "m": [
-"Ausgabe (Output)"
+"Ausgabe (Output)",
+"ausgeben"
 ],
 "e": "🖨️",
 "ja": "データを出力してください。",
@@ -681,7 +682,7 @@
 ],
 "e": "🧒",
 "ja": "幼い頃、田舎に住んでいた。",
-"de": "Als ich klein war, lebte ich auf dem Land."
+"de": "Als ich sehr jung war, lebte ich auf dem Land."
 },
 "w1349860": {
 "m": [
@@ -707,7 +708,7 @@
 ],
 "e": "🗄️",
 "ja": "彼の才能を引き出したい。",
-"de": "Ich möchte sein Talent zur Entfaltung bringen."
+"de": "Ich möchte das Talent aus ihm herausziehen (= hervorbringen)."
 },
 "w1177180": {
 "m": [
@@ -799,7 +800,7 @@
 ],
 "e": "🙊",
 "ja": "笑ってごまかした。",
-"de": "Ich habe es mit einem Lachen überspielt."
+"de": "Ich habe es mit einem Lachen vertuscht."
 },
 "w1439580": {
 "m": [
@@ -837,7 +838,8 @@
 },
 "w1329790": {
 "m": [
-"Preisgewinn"
+"Preisgewinn",
+"einen Preis gewinnen"
 ],
 "e": "🏆",
 "ja": "彼の映画が賞を受賞した。",
@@ -858,7 +860,7 @@
 ],
 "e": "💣",
 "ja": "町は爆撃で壊れた。",
-"de": "Die Stadt wurde durch Bomben zerstört."
+"de": "Die Stadt wurde durch die Bombardierung zerstört."
 },
 "w1474050": {
 "m": [
@@ -875,7 +877,7 @@
 ],
 "e": "🏦",
 "ja": "銀行から融資を受けた。",
-"de": "Wir haben einen Kredit von der Bank bekommen."
+"de": "Wir haben ein Darlehen von der Bank bekommen."
 },
 "w1413030": {
 "skip": true
@@ -895,7 +897,7 @@
 ],
 "e": "⚙️",
 "ja": "工場は二十四時間稼働している。",
-"de": "Die Fabrik läuft rund um die Uhr.",
+"de": "Die Fabrik ist 24 Stunden in Betrieb.",
 "f": {
 "四": "よ"
 }
@@ -971,7 +973,7 @@
 ],
 "e": "📣",
 "ja": "諸君、よく聞け。",
-"de": "Hört gut zu, Leute."
+"de": "Hört gut zu, ihr alle!"
 },
 "w1098620": {
 "m": [
@@ -993,7 +995,7 @@
 "w1260330": {
 "m": [
 "Dachvorsprung",
-"Zähler für Häuser"
+"Zähler für Häuser (dann けん gelesen)"
 ],
 "e": "🏠",
 "ja": "軒下で雨宿りした。",
@@ -1015,7 +1017,7 @@
 ],
 "e": "🏃",
 "ja": "犬が家から逃げ出した。",
-"de": "Der Hund ist von zu Hause weggelaufen."
+"de": "Der Hund ist von zu Hause davongelaufen."
 },
 "w1207340": {
 "m": [
@@ -1023,7 +1025,7 @@
 ],
 "e": "🎻",
 "ja": "何か楽器を弾けますか。",
-"de": "Kannst du ein Instrument spielen?"
+"de": "Kannst du ein Musikinstrument spielen?"
 },
 "w1375430": {
 "skip": true
@@ -1044,7 +1046,7 @@
 ],
 "e": "🌅",
 "ja": "昔の記憶が蘇った。",
-"de": "Alte Erinnerungen wurden wach."
+"de": "Alte Erinnerungen lebten wieder auf."
 },
 "w1339010": {
 "m": [
@@ -1052,7 +1054,7 @@
 ],
 "e": "👶",
 "ja": "姉が無事に出産した。",
-"de": "Meine Schwester hat gesund entbunden."
+"de": "Die Geburt bei meiner Schwester verlief gut."
 },
 "w1221950": {
 "m": [
@@ -1060,7 +1062,7 @@
 ],
 "e": "🌡️",
 "ja": "今日の気温は三十度だ。",
-"de": "Heute hat es 30 Grad."
+"de": "Die Lufttemperatur beträgt heute 30 Grad."
 },
 "w1351580": {
 "m": [
@@ -1077,7 +1079,7 @@
 ],
 "e": "🎁",
 "ja": "レアなアイテムを手に入れた。",
-"de": "Ich habe ein seltenes Item bekommen."
+"de": "Ich habe einen seltenen Gegenstand bekommen."
 },
 "w1491570": {
 "m": [
@@ -1085,7 +1087,7 @@
 ],
 "e": "😣",
 "ja": "不快な思いをさせてすみません。",
-"de": "Entschuldigen Sie die Unannehmlichkeiten."
+"de": "Entschuldigen Sie, dass ich Ihnen Unbehagen bereitet habe."
 },
 "w1351660": {
 "m": [
@@ -1101,7 +1103,7 @@
 ],
 "e": "🔩",
 "ja": "パーツを組み立てた。",
-"de": "Ich habe die Teile zusammengebaut."
+"de": "Ich habe die Einzelteile zusammengebaut."
 },
 "w2020520": {
 "skip": true
@@ -1138,7 +1140,7 @@
 ],
 "e": "⚖️",
 "ja": "法廷で証言した。",
-"de": "Ich habe vor Gericht ausgesagt."
+"de": "Ich habe im Gerichtssaal ausgesagt."
 },
 "w1613650": {
 "skip": true
@@ -1174,7 +1176,7 @@
 ],
 "e": "🏠",
 "ja": "やっぱり我が家が一番だ。",
-"de": "Zuhause ist es doch am schönsten."
+"de": "Unser Zuhause ist eben doch am schönsten."
 },
 "w1518070": {
 "m": [
@@ -1199,7 +1201,7 @@
 ],
 "e": "😠",
 "ja": "彼を恨んではいない。",
-"de": "Ich bin ihm nicht böse."
+"de": "Ich trage ihm nichts nach."
 },
 "w1079240": {
 "skip": true
@@ -1234,7 +1236,7 @@
 ],
 "e": "💇",
 "ja": "美容院に行ってきた。",
-"de": "Ich war beim Friseur."
+"de": "Ich war beim Friseur. (美容院 = Salon für Schönheitspflege)"
 },
 "w1012550": {
 "m": [
@@ -1293,7 +1295,7 @@
 ],
 "e": "😰",
 "ja": "時間がなくて焦った。",
-"de": "Ich hatte keine Zeit und geriet in Panik."
+"de": "Die Zeit war knapp, und ich wurde nervös."
 },
 "w1179005": {
 "m": [
@@ -1310,7 +1312,7 @@
 ],
 "e": "🧪",
 "ja": "この写真は合成だ。",
-"de": "Dieses Foto ist eine Montage."
+"de": "Dieses Foto ist eine Fotomontage."
 },
 "w1319030": {
 "m": [
@@ -1327,11 +1329,12 @@
 "w1432670": {
 "m": [
 "Verbannung",
+"verbannen",
 "Ausschluss"
 ],
 "e": "🚷",
 "ja": "彼は国から追放された。",
-"de": "Er wurde des Landes verwiesen."
+"de": "Er wurde aus dem Land verbannt."
 },
 "w1321240": {
 "m": [
@@ -1340,7 +1343,7 @@
 ],
 "e": "📈",
 "ja": "彼には十分な実績がある。",
-"de": "Er kann genug Erfolge vorweisen."
+"de": "Er kann eine gute Erfolgsbilanz vorweisen."
 },
 "w1449210": {
 "m": [
@@ -1349,7 +1352,7 @@
 ],
 "e": "📅",
 "ja": "チケットは当日でも買える。",
-"de": "Tickets kann man auch am Veranstaltungstag kaufen."
+"de": "Tickets kann man auch noch am selben Tag kaufen."
 },
 "w1445780": {
 "skip": true
@@ -1360,7 +1363,7 @@
 ],
 "e": "💃",
 "ja": "美女と野獣を見た。",
-"de": "Ich habe „Die Schöne und das Biest“ gesehen."
+"de": "Ich habe „Die Schöne und das Biest“ gesehen. (美女 = schöne Frau)"
 },
 "w1452340": {
 "m": [
@@ -1378,7 +1381,7 @@
 ],
 "e": "🍾",
 "ja": "豪華な料理が並んでいる。",
-"de": "Üppige Speisen stehen bereit."
+"de": "Prächtige Gerichte stehen auf dem Tisch."
 },
 "w1402140": {
 "m": [
@@ -1405,7 +1408,7 @@
 ],
 "e": "📈",
 "ja": "子供の発達は早い。",
-"de": "Kinder entwickeln sich schnell."
+"de": "Die Entwicklung von Kindern geht schnell."
 },
 "w1514460": {
 "m": [
@@ -1432,7 +1435,7 @@
 ],
 "e": "🔙",
 "ja": "背後に誰かいる気がする。",
-"de": "Ich habe das Gefühl, hinter mir ist jemand."
+"de": "Ich habe das Gefühl, hinter meinem Rücken ist jemand."
 },
 "w1198900": {
 "m": [
@@ -1441,6 +1444,6 @@
 ],
 "e": "🪢",
 "ja": "靴のひもをほどいた。",
-"de": "Ich habe die Schnürsenkel aufgebunden."
+"de": "Ich habe die Schnürsenkel aufgeknotet."
 }
 }

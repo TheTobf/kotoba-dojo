@@ -35,6 +35,8 @@ interface ManualWord {
   meaningsDe?: string[]
   emoji?: string
   pos?: Wortart
+  /** Kanji-Form erzwingen, wenn die aus JMdict nicht zur gelernten Bedeutung passt (そば „neben“ = 側, nicht 蕎麦). */
+  kanjiForm?: string
   sentence?: { tatoebaId?: number; ja?: string; de?: string; grammar?: string }
 }
 // Ergänzungen sind auf mehrere Dateien verteilt (words.json, words-0201.json, …; kanji*.json).
@@ -363,7 +365,7 @@ for (const [idx, p] of picked.entries()) {
     meaningsDe,
     meaningSource: m.meaningsDe ? 'claude' : 'jmdict',
     kanji: [...new Set([...surface].filter(hasKanji))],
-    ...withKanjiForm(e, surface, reading, sentence?.ja),
+    ...(m.kanjiForm ? { kanjiForm: m.kanjiForm } : withKanjiForm(e, surface, reading, sentence?.ja)),
     sentenceIds: sentence ? [sentence.id] : [],
     ...(m.emoji && { emoji: m.emoji }),
   })

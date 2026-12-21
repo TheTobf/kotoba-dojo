@@ -26,7 +26,7 @@
 ],
 "e": "🚬",
 "ja": "ここでタバコを吸わないでください。",
-"de": "Bitte rauchen Sie hier nicht."
+"de": "Bitte rauchen Sie hier keine Zigaretten."
 },
 "w1034660": {
 "m": [
@@ -96,7 +96,7 @@
 ],
 "e": "🎤",
 "ja": "昨日ライブに行った。",
-"de": "Gestern war ich auf einem Konzert."
+"de": "Gestern war ich auf einem Live-Konzert."
 },
 "w1208000": {
 "m": [
@@ -162,7 +162,7 @@
 ],
 "e": "💂",
 "ja": "空港の警備が厳しい。",
-"de": "Die Sicherheitskontrollen am Flughafen sind streng."
+"de": "Die Bewachung des Flughafens ist streng."
 },
 "w1358760": {
 "m": [
@@ -339,7 +339,7 @@
 ],
 "e": "♾️",
 "ja": "永遠に君を忘れない。",
-"de": "Ich werde dich nie vergessen."
+"de": "Ich werde dich ewig nicht vergessen."
 },
 "w1299050": {
 "m": [
@@ -356,6 +356,7 @@
 "w1199250": {
 "m": [
 "Befreiung",
+"befreit werden",
 "Freilassung"
 ],
 "e": "🕊️",
@@ -427,7 +428,7 @@
 ],
 "e": "😎",
 "ja": "寒いのは平気です。",
-"de": "Kälte macht mir nichts aus."
+"de": "Kälte ist für mich kein Problem."
 },
 "w1595970": {
 "m": [
@@ -474,7 +475,7 @@
 ],
 "e": "🧭",
 "ja": "どっちにするか迷っている。",
-"de": "Ich kann mich nicht entscheiden, welches ich nehme."
+"de": "Ich bin unschlüssig, welches ich nehmen soll."
 },
 "w1369900": {
 "m": [
@@ -562,7 +563,7 @@
 ],
 "e": "✍️",
 "ja": "ここにサインをお願いします。",
-"de": "Bitte hier unterschreiben."
+"de": "Ihre Unterschrift hier, bitte."
 },
 "w1291690": {
 "m": [
@@ -618,7 +619,7 @@
 ],
 "e": "⚖️",
 "ja": "健康を保つのは大切だ。",
-"de": "Es ist wichtig, gesund zu bleiben."
+"de": "Es ist wichtig, die Gesundheit zu bewahren."
 },
 "w1471200": {
 "m": [
@@ -666,7 +667,7 @@
 ],
 "e": "🔗",
 "ja": "手をつないで歩いた。",
-"de": "Wir gingen Hand in Hand."
+"de": "Wir gingen und hielten uns an der Hand."
 },
 "w1445650": {
 "m": [
@@ -734,7 +735,7 @@
 ],
 "e": "🏃",
 "ja": "地震の時はすぐに避難してください。",
-"de": "Bei einem Erdbeben bitte sofort in Sicherheit bringen."
+"de": "Bei einem Erdbeben suchen Sie bitte sofort Zuflucht."
 },
 "w1064880": {
 "m": [
@@ -750,7 +751,7 @@
 ],
 "e": "🌱",
 "ja": "一生忘れない。",
-"de": "Das vergesse ich mein Leben lang nicht."
+"de": "Das vergesse ich das ganze Leben nicht."
 },
 "w1549140": {
 "m": [
@@ -801,7 +802,7 @@
 ],
 "e": "🦴",
 "ja": "足の骨を折った。",
-"de": "Ich habe mir das Bein gebrochen."
+"de": "Ich habe mir einen Knochen im Bein gebrochen."
 },
 "w1451850": {
 "m": [
@@ -891,7 +892,7 @@
 ],
 "e": "🛑",
 "ja": "新しいルールに抵抗がある。",
-"de": "Ich habe Vorbehalte gegen die neue Regel."
+"de": "Gegen die neue Regel gibt es Widerstand."
 },
 "w1222770": {
 "m": [
@@ -900,7 +901,7 @@
 ],
 "e": "🙏",
 "ja": "合格を祈っています。",
-"de": "Ich drücke dir die Daumen für die Prüfung."
+"de": "Ich bete, dass du die Prüfung bestehst. (= Ich drücke dir die Daumen.)"
 },
 "w1059300": {
 "m": [
@@ -927,7 +928,7 @@
 ],
 "e": "🍙",
 "ja": "お腹がすいた。",
-"de": "Ich habe Hunger."
+"de": "Mein Bauch ist leer. (= Ich habe Hunger.)"
 },
 "w1316140": {
 "m": [
@@ -991,7 +992,7 @@
 ],
 "e": "😳",
 "ja": "恥ずかしくて顔が赤くなった。",
-"de": "Vor Scham wurde ich rot im Gesicht."
+"de": "Es war so peinlich, dass ich rot im Gesicht wurde."
 },
 "w1334080": {
 "m": [
@@ -1021,7 +1022,8 @@
 },
 "w1467350": {
 "m": [
-"Schwangerschaft"
+"Schwangerschaft",
+"schwanger werden"
 ],
 "e": "🤰",
 "ja": "姉が妊娠した。",
@@ -1064,7 +1066,7 @@
 ],
 "e": "🧢",
 "ja": "帽子をかぶって出かけた。",
-"de": "Ich ging mit Mütze aus dem Haus."
+"de": "Ich habe mir einen Hut aufgesetzt und bin rausgegangen."
 },
 "w1506420": {
 "m": [
@@ -1091,7 +1093,7 @@
 ],
 "e": "🚆",
 "ja": "夜行列車で北海道へ行った。",
-"de": "Ich bin mit dem Nachtzug nach Hokkaido gefahren."
+"de": "Ich bin mit dem Nachtzug nach Hokkaidō gefahren."
 },
 "w1176240": {
 "skip": true
@@ -1169,7 +1171,7 @@
 ],
 "e": "❤️‍🔥",
 "ja": "最善を尽くします。",
-"de": "Ich gebe mein Bestes."
+"de": "Ich werde alles geben. (= mein Bestes)"
 },
 "w1114310": {
 "m": [
@@ -1217,11 +1219,11 @@
 "w1586600": {
 "m": [
 "Idiot",
-"Depp (Kansai)"
+"dumm (Kansai)"
 ],
 "e": "🤪",
 "ja": "アホなことを言うな。",
-"de": "Red keinen Unsinn."
+"de": "Sag nicht so dumme Sachen."
 },
 "w1426680": {
 "m": [
@@ -1259,7 +1261,7 @@
 ],
 "e": "🏃",
 "ja": "部屋からの脱出ゲームをした。",
-"de": "Wir haben ein Escape-Room-Spiel gemacht."
+"de": "Wir haben ein Escape-Spiel gemacht (Flucht aus einem Raum)."
 },
 "w1539740": {
 "m": [
@@ -1285,7 +1287,7 @@
 ],
 "e": "✨",
 "ja": "星が輝いている。",
-"de": "Die Sterne funkeln."
+"de": "Die Sterne strahlen."
 },
 "w1237410": {
 "m": [
@@ -1319,7 +1321,7 @@
 ],
 "e": "💭",
 "ja": "それはただの妄想だよ。",
-"de": "Das bildest du dir nur ein."
+"de": "Das ist nur eine Wahnvorstellung von dir. (= Das bildest du dir ein.)"
 },
 "w1324320": {
 "m": [
@@ -1370,7 +1372,7 @@
 ],
 "e": "🔙",
 "ja": "自信を取り戻した。",
-"de": "Ich habe mein Selbstvertrauen zurückgewonnen."
+"de": "Ich habe mein Selbstvertrauen wiedererlangt."
 },
 "w1323010": {
 "m": [

@@ -42,6 +42,7 @@ knapp formuliert (`scripts/manual/words.json`, `scripts/manual/kanji.json`, Kenn
 |---|---|
 | **Tatoeba** | [tatoeba.org](https://tatoeba.org), Sätze und Übersetzungen unter [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Jeder Satz behält seine `tatoebaId` (Link: `https://tatoeba.org/de/sentences/show/<id>`). Furigana stammen aus den von Tatoeba-Mitgliedern gepflegten Umschriften (`furiganaSource: "tatoeba"`). |
 | **Eigene Sätze** | Wo Tatoeba keinen passenden oder nur einen unpassenden Satz hatte, wurde der Satz von Claude (KI) geschrieben (`source: "claude"`). Ebenso fehlende oder fehlerhafte deutsche Übersetzungen und alle Grammatik-Notizen. Die rund 1900 Sprint-Wörter (Dez. 2026) haben durchweg von Claude geschriebene Sätze, Übersetzungen und Bedeutungen (`scripts/manual/sprint-*.json`); geprüft wurde automatisch, dass das Zielwort im Satz steht und die Lesung zu JMdict und VOICEVOX passt. |
+| **Durchsicht Dez. 2026** | Alle Bedeutungen wurden mit JMdict abgeglichen und alle Sätze daraufhin geprüft, ob die gelernte Bedeutung in der deutschen Übersetzung vorkommt. Dafür wurden 1129 deutsche Übersetzungen (auch solche von Tatoeba) von Claude (KI) wörtlicher formuliert, 171 Bedeutungslisten präzisiert und drei Beispielsätze ersetzt. Eine Prüfung durch Muttersprachler gab es nicht. |
 | Tokenisierung | [kuromoji.js](https://github.com/takuyaa/kuromoji.js) (Apache 2.0) mit IPADIC; nur im Build-Skript, nicht in der App. |
 | Romaji | [WanaKana](https://github.com/WaniKani/WanaKana) (MIT) |
 
