@@ -43,7 +43,7 @@
 ],
 "e": "⬇️",
 "ja": "風邪でダウンした。",
-"de": "Mich hat eine Erkältung umgehauen."
+"de": "Ich lag krank flach. (= Eine Erkältung hat mich umgehauen.)"
 },
 "w1590480": {
 "m": [
@@ -61,7 +61,7 @@
 ],
 "e": "📚",
 "ja": "彼はとても真面目な人だ。",
-"de": "Er ist ein sehr gewissenhafter Mensch."
+"de": "Er ist ein sehr ernsthafter Mensch."
 },
 "w1203090": {
 "m": [
@@ -90,7 +90,9 @@
 },
 "w1508670": {
 "m": [
-"Schließung"
+"Schließung",
+"Sperrung",
+"gesperrt"
 ],
 "e": "🚧",
 "ja": "この道は閉鎖されている。",
@@ -103,7 +105,7 @@
 ],
 "e": "🐕",
 "ja": "チームが二点リードしている。",
-"de": "Das Team führt mit zwei Punkten."
+"de": "Das Team hat eine Führung von zwei Punkten."
 },
 "w1474850": {
 "m": [
@@ -183,7 +185,7 @@
 ],
 "e": "🎯",
 "ja": "泊まる当てがない。",
-"de": "Ich weiß nicht, wo ich übernachten kann."
+"de": "Ich habe keine Aussicht auf einen Platz zum Übernachten."
 },
 "w1535390": {
 "m": [
@@ -273,7 +275,7 @@
 ],
 "e": "💪",
 "ja": "風邪が治った。",
-"de": "Meine Erkältung ist auskuriert."
+"de": "Meine Erkältung ist geheilt."
 },
 "w1525250": {
 "m": [
@@ -308,7 +310,7 @@
 ],
 "e": "🤺",
 "ja": "勝負しよう！",
-"de": "Lass uns das ausfechten!"
+"de": "Lass uns ein Duell machen!"
 },
 "w1498740": {
 "m": [
@@ -352,7 +354,7 @@
 ],
 "e": "🍵",
 "ja": "茶道を習っている。",
-"de": "Ich lerne die Teezeremonie.",
+"de": "Ich lerne den „Weg des Tees“ (= Teezeremonie).",
 "f": {
 "茶": "ちゃ"
 }
@@ -373,16 +375,17 @@
 ],
 "e": "⚠️",
 "ja": "明日は雪の恐れがある。",
-"de": "Morgen könnte es schneien."
+"de": "Morgen besteht die Gefahr, dass es schneit."
 },
 "w1152720": {
 "m": [
 "greifen",
-"festhalten"
+"festhalten",
+"(Hand) nehmen"
 ],
 "e": "✊",
 "ja": "彼女の手を握った。",
-"de": "Ich nahm ihre Hand."
+"de": "Ich griff nach ihrer Hand und hielt sie."
 },
 "w1303620": {
 "m": [
@@ -390,7 +393,7 @@
 ],
 "e": "🚶",
 "ja": "毎朝犬と散歩する。",
-"de": "Jeden Morgen gehe ich mit dem Hund spazieren."
+"de": "Jeden Morgen mache ich mit dem Hund einen Spaziergang."
 },
 "w1601890": {
 "m": [
@@ -399,7 +402,7 @@
 ],
 "e": "😰",
 "ja": "必死に勉強した。",
-"de": "Ich habe verbissen gelernt."
+"de": "Ich habe mit aller Kraft gelernt."
 },
 "w1271300": {
 "m": [
@@ -417,7 +420,7 @@
 ],
 "e": "🏛️",
 "ja": "ローマ帝国の歴史を学んだ。",
-"de": "Ich habe die Geschichte des Römischen Reichs gelernt."
+"de": "Ich habe etwas über die Geschichte des Römischen Imperiums gelernt."
 },
 "w1456940": {
 "m": [
@@ -427,7 +430,7 @@
 ],
 "e": "🫵",
 "ja": "手をポケットに突っ込んだ。",
-"de": "Ich steckte die Hände in die Taschen."
+"de": "Ich steckte die Hände in die Taschen hinein."
 },
 "w1227720": {
 "m": [
@@ -490,7 +493,7 @@
 ],
 "e": "🏹",
 "ja": "彼は矢を放った。",
-"de": "Er schoss einen Pfeil ab."
+"de": "Er feuerte einen Pfeil ab."
 },
 "w1589330": {
 "m": [
@@ -537,7 +540,7 @@
 ],
 "e": "😢",
 "ja": "ドラマが終わってロスになった。",
-"de": "Seit die Serie vorbei ist, fehlt mir was."
+"de": "Die Serie ist vorbei und hinterlässt eine Leere."
 },
 "w1065860": {
 "m": [
@@ -591,7 +594,7 @@
 ],
 "e": "🏀",
 "ja": "会話が弾んだ。",
-"de": "Das Gespräch kam richtig in Schwung."
+"de": "Das Gespräch wurde richtig lebhaft."
 },
 "w1475480": {
 "m": [
@@ -610,7 +613,7 @@
 ],
 "e": "🌍",
 "ja": "地上に出ると雨が降っていた。",
-"de": "Als ich nach oben kam, regnete es."
+"de": "Als ich oben auf der Erde ankam, regnete es."
 },
 "w1140990": {
 "m": [
@@ -728,7 +731,7 @@
 ],
 "e": "⚖️",
 "ja": "弁護士に相談した。",
-"de": "Ich habe einen Anwalt um Rat gefragt."
+"de": "Ich habe einen Anwalt um Rat gefragt. (弁護士 = Verteidiger vor Gericht)"
 },
 "w1314680": {
 "m": [
@@ -783,7 +786,7 @@
 ],
 "e": "🏕️",
 "ja": "夏に山でキャンプをした。",
-"de": "Im Sommer haben wir in den Bergen gezeltet."
+"de": "Im Sommer haben wir in den Bergen Camping gemacht."
 },
 "w1557940": {
 "skip": true
@@ -877,7 +880,7 @@
 ],
 "e": "🙋",
 "ja": "その計画に賛成です。",
-"de": "Ich bin für diesen Plan."
+"de": "Ich bin dafür, für diesen Plan."
 },
 "w1238090": {
 "m": [
@@ -889,11 +892,12 @@
 },
 "w1477750": {
 "m": [
-"Stromerzeugung"
+"Stromerzeugung",
+"Strom erzeugen"
 ],
 "e": "⚡",
 "ja": "風で発電する。",
-"de": "Man erzeugt Strom mit Wind."
+"de": "Mit Wind Strom erzeugen."
 },
 "w1229080": {
 "m": [
@@ -902,7 +906,7 @@
 ],
 "e": "🚑",
 "ja": "救急車を呼んでください！",
-"de": "Bitte rufen Sie einen Krankenwagen!"
+"de": "Das ist ein Notfall, rufen Sie bitte einen Krankenwagen! (救急車 = Notfall-Auto)"
 },
 "w1230360": {
 "m": [
@@ -911,7 +915,7 @@
 ],
 "e": "💴",
 "ja": "今日は給料日だ。",
-"de": "Heute ist Zahltag."
+"de": "Heute ist der Tag, an dem es Gehalt gibt. (= Zahltag)"
 },
 "w1058760": {
 "m": [
@@ -929,7 +933,7 @@
 ],
 "e": "🔌",
 "ja": "電源を切ってください。",
-"de": "Bitte schalten Sie das Gerät aus."
+"de": "Bitte schalten Sie den Strom aus. (wörtlich: die Stromquelle abschalten)"
 },
 "w1524440": {
 "m": [
@@ -965,15 +969,16 @@
 ],
 "e": "😫",
 "ja": "息が苦しい。",
-"de": "Ich bekomme schlecht Luft."
+"de": "Das Atmen fällt mir schwer."
 },
 "w1433530": {
 "m": [
-"Meldung (an Polizei)"
+"Meldung (an die Polizei)",
+"melden"
 ],
 "e": "📞",
 "ja": "すぐに警察に通報した。",
-"de": "Ich habe sofort die Polizei verständigt."
+"de": "Ich habe es sofort der Polizei gemeldet."
 },
 "w1091340": {
 "skip": true
@@ -1001,7 +1006,7 @@
 ],
 "e": "🌿",
 "ja": "庭の草を取った。",
-"de": "Ich habe im Garten Unkraut gejätet."
+"de": "Ich habe im Garten das Gras (Unkraut) gejätet."
 },
 "w1228650": {
 "m": [
@@ -1048,6 +1053,7 @@
 "w1483410": {
 "m": [
 "Kritik",
+"kritisieren",
 "Vorwurf"
 ],
 "e": "👎",
@@ -1061,7 +1067,7 @@
 ],
 "e": "🚫",
 "ja": "試験で不正をしてはいけない。",
-"de": "Bei der Prüfung darf man nicht schummeln."
+"de": "Betrug ist bei Prüfungen verboten. (= Man darf nicht schummeln.)"
 },
 "w1376740": {
 "m": [
@@ -1069,7 +1075,7 @@
 ],
 "e": "⭕",
 "ja": "正解です！",
-"de": "Richtig!"
+"de": "Das ist die richtige Antwort!"
 },
 "w1557050": {
 "m": [
@@ -1078,7 +1084,7 @@
 ],
 "e": "🧊",
 "ja": "冷静になって。",
-"de": "Beruhige dich."
+"de": "Bewahre die Ruhe."
 },
 "w1602900": {
 "m": [
@@ -1086,7 +1092,7 @@
 ],
 "e": "🚫",
 "ja": "予約は不要です。",
-"de": "Eine Reservierung ist nicht nötig."
+"de": "Eine Reservierung ist unnötig."
 },
 "w1286060": {
 "m": [
@@ -1190,7 +1196,7 @@
 ],
 "e": "💎",
 "ja": "高級なレストランに行った。",
-"de": "Wir waren in einem noblen Restaurant."
+"de": "Wir waren in einem luxuriösen Restaurant."
 },
 "w1434040": {
 "m": [
@@ -1322,7 +1328,7 @@
 ],
 "e": "⬇️",
 "ja": "心の底から感謝している。",
-"de": "Ich bin aus tiefstem Herzen dankbar."
+"de": "Vom Grund meines Herzens danke ich dir."
 },
 "w1587300": {
 "m": [
@@ -1419,7 +1425,7 @@
 ],
 "e": "👥",
 "ja": "人数を教えてください。",
-"de": "Sagen Sie mir bitte, wie viele Personen Sie sind."
+"de": "Nennen Sie mir bitte die Personenzahl."
 },
 "w1401350": {
 "m": [
@@ -1433,6 +1439,7 @@
 "w1279000": {
 "m": [
 "Festnahme",
+"festnehmen",
 "Einschränkung"
 ],
 "e": "⛓️",
@@ -1445,7 +1452,7 @@
 ],
 "e": "🐕",
 "ja": "犬を飼っています。",
-"de": "Ich habe einen Hund."
+"de": "Ich halte einen Hund. (= Ich habe einen Hund.)"
 },
 "w1409540": {
 "m": [
@@ -1453,7 +1460,7 @@
 ],
 "e": "⚖️",
 "ja": "体重が三キロ減った。",
-"de": "Ich habe drei Kilo abgenommen."
+"de": "Mein Körpergewicht ist um drei Kilo gesunken."
 },
 "w1298000": {
 "m": [

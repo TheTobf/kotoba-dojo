@@ -8,17 +8,18 @@
 ],
 "e": "👜",
 "ja": "カバンから財布を取り出した。",
-"de": "Ich nahm das Portemonnaie aus der Tasche."
+"de": "Ich habe das Portemonnaie aus der Tasche herausgenommen."
 },
 "w1158160": {
 "m": [
 "verlegen",
+"umstellen",
 "übertragen",
 "anstecken"
 ],
 "e": "📦",
 "ja": "机を窓のそばに移した。",
-"de": "Ich habe den Schreibtisch ans Fenster gestellt."
+"de": "Ich habe den Schreibtisch neben das Fenster verlegt."
 },
 "w1289710": {
 "m": [
@@ -49,11 +50,12 @@
 },
 "w1343310": {
 "m": [
-"Zugehörigkeit"
+"Zugehörigkeit",
+"angehören"
 ],
 "e": "🏷️",
 "ja": "どのクラブに所属していますか。",
-"de": "In welchem Klub bist du Mitglied?"
+"de": "Welchem Klub gehörst du an?"
 },
 "w1123230": {
 "skip": true
@@ -90,7 +92,7 @@
 ],
 "e": "🏅",
 "ja": "好きな競技は何ですか。",
-"de": "Welche Sportart magst du?"
+"de": "Welche Disziplin magst du? (= Welche Sportart?)"
 },
 "w1328260": {
 "m": [
@@ -99,7 +101,7 @@
 ],
 "e": "📋",
 "ja": "タクシーの手配をお願いします。",
-"de": "Bitte bestellen Sie mir ein Taxi."
+"de": "Bitte übernehmen Sie die Organisation eines Taxis. (= Bitte bestellen Sie eins.)"
 },
 "w1051040": {
 "m": [
@@ -116,7 +118,7 @@
 ],
 "e": "💘",
 "ja": "彼は私の好みのタイプだ。",
-"de": "Er ist genau mein Typ."
+"de": "Er ist genau nach meinem Geschmack."
 },
 "w1400080": {
 "m": [
@@ -252,7 +254,7 @@
 ],
 "e": "🎙️",
 "ja": "結婚式の司会を務めた。",
-"de": "Ich habe die Hochzeit moderiert."
+"de": "Bei der Hochzeit habe ich als Moderator fungiert."
 },
 "w1115900": {
 "m": [
@@ -322,7 +324,7 @@
 ],
 "e": "🧐",
 "ja": "彼はコーヒーにこだわっている。",
-"de": "Beim Kaffee ist er sehr anspruchsvoll."
+"de": "Er legt Wert auf guten Kaffee."
 },
 "w1054340": {
 "skip": true
@@ -374,7 +376,7 @@
 ],
 "e": "🗼",
 "ja": "東京タワーに登った。",
-"de": "Ich bin auf den Tokyo Tower gestiegen."
+"de": "Ich bin auf den Tokyo Tower (Tokio-Turm) gestiegen."
 },
 "w1278380": {
 "m": [
@@ -415,6 +417,7 @@
 "w1516580": {
 "m": [
 "Aufgabe",
+"aufgeben",
 "Verzicht"
 ],
 "e": "🏳️",
@@ -460,7 +463,7 @@
 ],
 "e": "📍",
 "ja": "東京を拠点に活動している。",
-"de": "Ich arbeite von Tokio aus."
+"de": "Meine Basis ist Tokyo, von dort aus bin ich aktiv."
 },
 "w1200490": {
 "m": [
@@ -469,7 +472,7 @@
 ],
 "e": "🥹",
 "ja": "この歌、懐かしい！",
-"de": "Dieses Lied weckt Erinnerungen!"
+"de": "Bei diesem Lied werde ich ganz nostalgisch!"
 },
 "w1143240": {
 "m": [
@@ -492,8 +495,9 @@
 },
 "w1410020": {
 "m": [
-"Rivalität",
-"Gegen-"
+"gegen(einander)",
+"Gegen-",
+"Rivalität"
 ],
 "e": "🆚",
 "ja": "クラス対抗のリレーがある。",
@@ -523,7 +527,7 @@
 ],
 "e": "🔁",
 "ja": "念のため、もう一度確認します。",
-"de": "Sicherheitshalber prüfe ich es noch einmal."
+"de": "Mit Sorgfalt prüfe ich es noch einmal. (念のため = sicherheitshalber)"
 },
 "w1445790": {
 "m": [
@@ -600,7 +604,7 @@
 ],
 "e": "🛋️",
 "ja": "新しい部屋は快適だ。",
-"de": "Das neue Zimmer ist gemütlich."
+"de": "Das neue Zimmer ist angenehm."
 },
 "w1421510": {
 "m": [
@@ -608,7 +612,7 @@
 ],
 "e": "🟫",
 "ja": "地面が濡れている。",
-"de": "Der Boden ist nass."
+"de": "Der Erdboden ist nass."
 },
 "w1457080": {
 "m": [
@@ -617,7 +621,7 @@
 ],
 "e": "🚪",
 "ja": "夏休みに突入した！",
-"de": "Die Sommerferien haben begonnen!"
+"de": "Jetzt kommt der Eintritt in die Sommerferien! (= Sie haben begonnen.)"
 },
 "w1604280": {
 "m": [
@@ -709,7 +713,7 @@
 ],
 "e": "📊",
 "ja": "お金の運用を勉強している。",
-"de": "Ich lerne, wie man Geld anlegt."
+"de": "Ich lerne etwas über die Anlage von Geld."
 },
 "w1026070": {
 "m": [
@@ -771,7 +775,7 @@
 ],
 "e": "🙏",
 "ja": "もう勘弁してください。",
-"de": "Jetzt reicht's aber, bitte."
+"de": "Hab bitte Nachsicht mit mir! (= Jetzt reicht’s, bitte!)"
 },
 "w1592990": {
 "m": [
@@ -807,11 +811,12 @@
 ],
 "e": "🏅",
 "ja": "毎日勉強して偉いね。",
-"de": "Toll, dass du jeden Tag lernst."
+"de": "Du lernst jeden Tag – toll gemacht!"
 },
 "w1229200": {
 "m": [
-"Rettung"
+"Rettung",
+"retten"
 ],
 "e": "🚁",
 "ja": "ヘリで救助された。",
@@ -828,7 +833,7 @@
 ],
 "e": "🫸",
 "ja": "ドアを押さえてくれる？",
-"de": "Hältst du mir die Tür auf?"
+"de": "Kannst du die Tür festhalten?"
 },
 "w1297210": {
 "m": [
@@ -845,7 +850,7 @@
 ],
 "e": "🦺",
 "ja": "係員の誘導に従ってください。",
-"de": "Bitte folgen Sie den Anweisungen des Personals."
+"de": "Bitte folgen Sie der Führung durch das Personal."
 },
 "w1304260": {
 "skip": true
@@ -857,7 +862,7 @@
 ],
 "e": "🎒",
 "ja": "パスポートを所持していますか。",
-"de": "Haben Sie Ihren Pass dabei?"
+"de": "Ist ein Reisepass in Ihrem Besitz? (= Haben Sie Ihren Pass dabei?)"
 },
 "w1226930": {
 "m": [
@@ -890,7 +895,7 @@
 ],
 "e": "🌡️",
 "ja": "部屋の温度を上げてください。",
-"de": "Machen Sie bitte die Heizung wärmer."
+"de": "Bitte erhöhen Sie die Temperatur im Zimmer."
 },
 "w1041150": {
 "m": [
@@ -961,7 +966,7 @@
 ],
 "e": "🪪",
 "ja": "身分証明書を見せてください。",
-"de": "Zeigen Sie bitte Ihren Ausweis."
+"de": "Bitte zeigen Sie einen Nachweis Ihrer Identität. (身分証明書 = Ausweis)"
 },
 "w1482010": {
 "m": [
@@ -974,7 +979,8 @@
 },
 "w1229180": {
 "m": [
-"Rettung (Bergung)"
+"Rettung (Bergung)",
+"befreien"
 ],
 "e": "🛟",
 "ja": "人質が救出された。",
@@ -1039,7 +1045,7 @@
 ],
 "e": "🌅",
 "ja": "生涯忘れられない思い出だ。",
-"de": "Eine Erinnerung, die ich mein Leben lang nicht vergesse."
+"de": "Eine Erinnerung, die man lebenslang nicht vergisst."
 },
 "w1159460": {
 "m": [
@@ -1055,7 +1061,7 @@
 ],
 "e": "🤫",
 "ja": "こっそり部屋を出た。",
-"de": "Ich schlich mich aus dem Zimmer."
+"de": "Ich habe heimlich das Zimmer verlassen."
 },
 "w1588810": {
 "m": [
@@ -1071,7 +1077,7 @@
 ],
 "e": "📱",
 "ja": "このスマホはいいカメラを搭載している。",
-"de": "Dieses Handy hat eine gute Kamera eingebaut."
+"de": "Dieses Handy ist mit einer guten Kamera ausgestattet."
 },
 "w1255880": {
 "m": [
@@ -1091,11 +1097,12 @@
 },
 "w1475900": {
 "m": [
-"Sprengung"
+"Sprengung",
+"sprengen"
 ],
 "e": "💥",
 "ja": "古いビルを爆破した。",
-"de": "Das alte Gebäude wurde gesprengt."
+"de": "Man hat das alte Gebäude gesprengt."
 },
 "w1008370": {
 "m": [
@@ -1146,7 +1153,7 @@
 ],
 "e": "⚖️",
 "ja": "彼は無罪になった。",
-"de": "Er wurde freigesprochen."
+"de": "Er wurde für nicht schuldig erklärt."
 },
 "w1304760": {
 "m": [
@@ -1225,7 +1232,7 @@
 ],
 "e": "✅",
 "ja": "この服は旅行に最適だ。",
-"de": "Diese Kleidung ist ideal für Reisen."
+"de": "Diese Kleidung ist optimal für Reisen."
 },
 "w1571320": {
 "m": [
@@ -1243,7 +1250,7 @@
 ],
 "e": "⭕",
 "ja": "家族でテーブルを囲んだ。",
-"de": "Die Familie saß um den Tisch."
+"de": "Die Familie saß zusammen und umringte den Tisch."
 },
 "w1064180": {
 "m": [
@@ -1251,7 +1258,7 @@
 ],
 "e": "✈️",
 "ja": "ジェットコースターに乗った。",
-"de": "Ich bin Achterbahn gefahren."
+"de": "Ich bin Achterbahn gefahren. (ジェットコースター = „Jet-Coaster“)"
 },
 "w1576520": {
 "m": [
@@ -1265,12 +1272,13 @@
 "w1307620": {
 "m": [
 "Erledigung",
+"sich kümmern um",
 "Ende",
-"Zustand"
+"Ausgang"
 ],
 "e": "🧯",
 "ja": "火の始末をしてから寝る。",
-"de": "Ich mache das Feuer aus, bevor ich schlafe."
+"de": "Bevor ich schlafe, kümmere ich mich um das Feuer. (= Ich mache es aus.)"
 },
 "w1065950": {
 "m": [
@@ -1305,7 +1313,7 @@
 ],
 "e": "🏬",
 "ja": "新しい店舗がオープンした。",
-"de": "Eine neue Filiale hat eröffnet."
+"de": "Ein neues Geschäft hat eröffnet."
 },
 "w1286070": {
 "m": [
@@ -1322,7 +1330,7 @@
 ],
 "e": "🎬",
 "ja": "次は君の出番だ。",
-"de": "Jetzt bist du dran."
+"de": "Als Nächstes bist du an der Reihe."
 },
 "w1067770": {
 "m": [
@@ -1391,7 +1399,7 @@
 ],
 "e": "🤒",
 "ja": "風邪気味です。",
-"de": "Ich bin etwas erkältet.",
+"de": "Ich habe das Gefühl, eine Erkältung zu bekommen.",
 "f": {
 "気味": "ぎみ"
 }
@@ -1444,7 +1452,8 @@
 },
 "w1411420": {
 "m": [
-"Ausscheiden (aus dem Job)"
+"Ausscheiden aus dem Job",
+"in Rente gehen"
 ],
 "e": "🏁",
 "ja": "父は来年退職する。",
