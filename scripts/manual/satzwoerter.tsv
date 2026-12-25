@@ -30,7 +30,7 @@ s3093923	これ|自分|で|描いた|の	das|selbst|(durch)|hast gezeichnet|(Fra
 s100139	彼|は|変わって|しまった	er|(Thema)|hat sich verändert|(leider / ganz)
 s1516930c	こっち|の|方|が|いい|よ	das hier|(gehört zu)|Seite|(Subjekt)|gut|(betont)
 s2825431	時|は|金|なり	Zeit|(Thema)|Geld|ist
-s4848	何|が|問題な|の	was|(Subjekt)|problematisch|(Frage)
+s4848	何|が|問題|なの	was|(Subjekt)|Problem|(Frage)
 s2430004	何|考えてる|の	was|denkst du|(Frage)
 s195390	また|明日	wieder|morgen
 s3550819	今|の|音|何	jetzt|(gehört zu)|Geräusch|was
@@ -146,8 +146,8 @@ s1459400c	内容|が|よく|わからなかった	Inhalt|(Subjekt)|gut|habe nich
 s2948328	一つ|知りたい|こと|が|あります	eins|will wissen|Sache|(Subjekt)|gibt es
 s9756354	とても|心|が|広い|んです|ね	sehr|Herz|(Subjekt)|weit|(erklärend)|nicht wahr?
 s1882978	説明させて|ください	lass mich erklären|bitte
-s2280845	写真|を|撮っていた|だけ|ません|か	Foto|(Objekt)|machen|dürfte ich bitten|(nicht?)|(Frage)
-s2464037	ただな|の	kostenlos|(Frage)
+s2280845	写真|を|撮って|いただけません|か	Foto|(Objekt)|machen|könnten Sie bitte|(Frage)
+s2464037	ただ|なの	kostenlos|(Frage)
 s1055810c	この|サイト|は|便利|です	diese|Website|(Thema)|praktisch|ist
 s237051	教育|は|家庭|に|始まる	Erziehung|(Thema)|Zuhause|bei|beginnt
 s764119	私|は|女性|です	ich|(Thema)|Frau|bin
@@ -224,7 +224,7 @@ s12440022	固定|電話|を|使う|こと|は|ほとんど|ありません	Festn
 s176234	警察|は|その|事件|を|調査し始めた	Polizei|(Thema)|jenen|Vorfall|(Objekt)|begann zu ermitteln
 s187662	何|も|変わらない	etwas|(→ nichts)|ändert sich nicht
 s185361	会議|は|五時|まで|続いた	Versammlung|(Thema)|fünf Uhr|bis|dauerte an
-s2759784	私|基本的に|一人|で|いる|方|が|好きな|んです	ich|im Grunde|allein|(wie)|bin|lieber|(Subjekt)|gemocht|(erklärend)
+s2759784	私|基本的に|一人|で|いる|方|が|好き|なんです	ich|im Grunde|allein|(wie)|bin|lieber|(Subjekt)|mag|(erklärend)
 s193396	もちろん	natürlich
 s10655763	英語|と|ドイツ語|は|関連性|の|ある|言語|です	Englisch|und|Deutsch|(Thema)|Verwandtschaft|(gehört zu)|habende|Sprachen|sind
 s1736635	この|言葉|は|一般的|に|は|使われていない	dieses|Wort|(Thema)|allgemein|(Art und Weise)|(Thema, aber)|wird nicht benutzt
@@ -250,7 +250,7 @@ s81647	本|は|ほとんど|ない	Bücher|(Thema)|fast|gibt es nicht
 s155143	私|は|男|だ	ich|(Thema)|Mann|bin
 s81483	本当|の|筈|が|ない	Wahrheit|(gehört zu)|Erwartung|(Subjekt)|gibt es nicht
 s195560	まず|彼|は|駅|へ|行った	zuerst|er|(Thema)|Bahnhof|zu|ging
-s8730580	いつも|こう|な|の	immer|so|(wie)|(Frage)
+s8730580	いつも|こう|なの	immer|so|(Frage)
 s1325260c	私|は|菜食|主義者|です	ich|(Thema)|vegetarisch|Anhänger|bin
 s8929343	下|で|待ってて|すぐ|行く|から	unten|(wo)|warte|gleich|komme|weil
 s3496847	理由|を|聞いても|いい	Grund|(Objekt)|wenn ich frage|auch okay?
@@ -274,7 +274,7 @@ s8817030	別|の|が|欲しい	anderes|(→ ein)|(Subjekt)|gewünscht
 s221908	この|頃|あなた|らしくない	in letzter|Zeit|du|ist nicht typisch für
 s1464700c	日本人|です|か	Japaner|sind|(Frage)
 s1289140c	今後|と|も|よろしく|お願いします	künftig|und|auch|wohlwollend|bitte ich
-s8553905	つまり|彼|は|あなた|が|好きな|の|ね	das heißt|er|(Thema)|du|(Subjekt)|gemocht|(erklärend)|nicht wahr?
+s8553905	つまり|彼|は|あなた|が|好き|なの|ね	das heißt|er|(Thema)|du|(Subjekt)|mag|(erklärend)|nicht wahr?
 s176088	警察|を|呼んで|下さい	Polizei|(Objekt)|rufen Sie|bitte
 s11469234	私|この|まま|死ぬ|の|かしら	ich|dieser|Zustand|sterbe|(erklärend)|ob wohl?
 s2575170	フランス|文化|が|好き|です	Frankreich|Kultur|(Subjekt)|gemocht|ist
@@ -573,7 +573,7 @@ s9764247	その|木|は|とても|高く|成長した	jener|Baum|(Thema)|sehr|ho
 s4562301	これ|は|父|の|働いてる|施設|だ	das|(Thema)|Vater|(Subjekt)|arbeitende|Einrichtung|ist
 s2416436	この|本|の|登場|人物|で|は|誰|が|好き	dieses|Buch|(gehört zu)|auftretende|Personen|unter|(Thema)|wer|(Subjekt)|gemocht
 s127044	知識|は|力|なり	Wissen|(Thema)|Kraft|ist
-s2682207	携帯|の|番号|を|教えていた|だけ|ません|か	Handy|(gehört zu)|Nummer|(Objekt)|mitteilen|dürfte ich bitten|(nicht?)|(Frage)
+s2682207	携帯|の|番号|を|教えて|いただけません|か	Handy|(gehört zu)|Nummer|(Objekt)|mitteilen|könnten Sie bitte|(Frage)
 s80968	夢|が|実現した	Traum|(Subjekt)|wurde wahr
 s191155	以来|ずっと|友人|です	seitdem|die ganze Zeit|Freunde|sind
 s1200846	海外|に|行きたい	Ausland|(Ziel)|will gehen
@@ -641,7 +641,7 @@ s1426530c	車|に|注意して|ね	Autos|auf|gib acht|(ja?)
 s2441437	ホテル|に|戻ろう	Hotel|zu|lass uns zurückgehen
 s108220	彼|は|自分|の|お金|を|株|に|投資した	er|(Thema)|eigenes|(gehört zu)|Geld|(Objekt)|Aktien|in|hat investiert
 s219538	この|本|は|面白い|ように|思えた	dieses|Buch|(Thema)|interessant|so, als ob|schien
-s4483905	値段|は|全部|同じな|んです|か	Preis|(Thema)|alle|gleich|(erklärend)|(Frage)
+s4483905	値段|は|全部|同じ|なんです|か	Preis|(Thema)|alle|gleich|(erklärend)|(Frage)
 s216163	しっかり|勉強しなさい	ordentlich|lerne
 s8933383	試験|は|何時|開始|です|か	Prüfung|(Thema)|wie viel Uhr|Beginn|ist|(Frage)
 s83808	物価|が|上がった	Preise|(Subjekt)|sind gestiegen
@@ -656,7 +656,7 @@ s123791	動かないで|ください	nicht bewegen|bitte
 s83780	物価|は|毎日|アップしている	Preise|(Thema)|jeden Tag|steigen
 s10736058	将来|が|心配|だ|わ	Zukunft|(Subjekt)|Sorge|ist|(betont)
 s896618	予算|が|足りず|五千円|ほど|足|が|出た	Budget|(Subjekt)|nicht reichen und|5.000 Yen|ungefähr|Fuß (→ Defizit)|(Subjekt)|trat heraus
-s1614224	これ|が|愛な|の|か	das hier|(Subjekt)|Liebe|(erklärend)|(Frage)
+s1614224	これ|が|愛|なの|か	das hier|(Subjekt)|Liebe|(erklärend)|(Frage)
 s10008430	本当|の|目標|は|何	wirklich|(gehört zu)|Ziel|(Thema)|was
 s124693	電話|は|ひとつ|の|通信|手段|である	Telefon|(Thema)|eins|von|Kommunikation|Mittel|ist
 s1233771	自分|の|車|と|彼|の|車|を|比べた	ich (→ mein)|(gehört zu)|Auto|und|er (→ sein)|(gehört zu)|Auto|(Objekt)|habe verglichen
@@ -879,7 +879,7 @@ s2836242c	値|が|上がった	Preis|(Subjekt)|ist gestiegen
 s182638	休憩|は|短い|から|十分に|活用しなさい	Pause|(Thema)|ist kurz|weil|ausgiebig|nutz sie!
 s164039	私|の|英語|は|決して|上手|ではない	ich (→ mein)|(gehört zu)|Englisch|(Thema)|keineswegs|gut|ist nicht
 s12324530	電話|番号|交換しよう|よ	Telefon|Nummern|lass uns tauschen|(betont)
-s8658138	あなた|の|身体|が|心配な|の	du (→ dein)|(gehört zu)|Körper|(Subjekt)|mache mir Sorgen|(erklärend)
+s8658138	あなた|の|身体|が|心配|なの	du (→ dein)|(gehört zu)|Körper|(Subjekt)|mache mir Sorgen|(erklärend)
 s3456485	私|は|整備士|です	ich|(Thema)|Mechaniker|bin
 s1470891	リスク|が|大きすぎる	Risiko|(Subjekt)|ist zu groß
 s146891	小麦|の|輸入|禁止|が|法律|で|規定された	Weizen|(gehört zu)|Import|Verbot|(Subjekt)|Gesetz|durch|wurde festgelegt
@@ -987,7 +987,7 @@ s11940207	父|が|来ます	Vater|(Subjekt)|kommt
 s83843	払わせて|ください	lass mich zahlen|bitte
 s181517	競争|は|本来|悪い|もの|ではない	Konkurrenz|(Thema)|von Natur aus|schlechte|Sache|ist nicht
 s3523159	お父さん|は|お元気|です|か	Ihr Vater|(Thema)|gesund|ist|(Frage)
-s1894069	これ|は|一体|何な|んだ	das hier|(Thema)|um Himmels willen|was|(erklärend)
+s1894069	これ|は|一体|何|なんだ	das hier|(Thema)|um Himmels willen|was|(erklärend)
 s3400819	宇宙人|って|いる|と|思う	Außerirdische|(Thema)|gibt es|dass|glaubst
 s77613	鈴木|と|申します	Suzuki|(Zitat)|heiße (höflich)
 s1370320c	図|を|見て|ください	Abbildung|(Objekt)|ansehen|bitte
@@ -1178,7 +1178,7 @@ s9089152	君|小学校|に|行ってる|の	du|Grundschule|zu|gehst|(Frage)
 s3589622	電気|消しても|いい	Licht|auch wenn ich ausmache|ist es okay
 s83295	勉強|は|効率的|に|しなくてはいけない	Lernen|(Thema)|effizient|(Art)|muss man machen
 s90640	彼女|は|間違っている	sie|(Thema)|irrt sich
-s8691397	これ|は|芸術な|の	das hier|(Thema)|Kunst|(Frage)
+s8691397	これ|は|芸術|なの	das hier|(Thema)|Kunst|(Frage)
 s191068	意見|が|ある|人|は|手|を|挙げて|ください	Meinung|(Subjekt)|hat|Person|(Thema)|Hand|(Objekt)|heben|bitte
 s127035	知的な|会話|が|好き|です	intellektuelle|Gespräche|(Subjekt)|gern mögen|ist
 s432842	どの|ドラマ|が|一番|好き|です|か	welche|Serie|(Subjekt)|am meisten|gern mögen|ist|(Frage)
@@ -1203,7 +1203,7 @@ s1603500c	国|は|国民|の|生活|を|保障する	Staat|(Thema)|Bürger|(geh�
 s168796	子供たち|が|集団|で|遊んでいた	Kinder|(Subjekt)|Gruppe|in|spielten gerade
 s1675590	ルール|が|ない|と|駄目|だ	Regeln|(Subjekt)|nicht da sind|wenn|geht nicht|ist
 s8619746	今年|卒業します	dieses Jahr|mache Abschluss
-s179934	緊急|事態な|のです	Notfall|Lage ist es|(erklärend)
+s179934	緊急|事態|なのです	Notfall|Lage|ist (erklärend)
 s1551530c	計画|を|立てよう	Plan|(Objekt)|lass uns machen
 s3710861	あ|雪|だ	oh|Schnee|ist
 s8943106	画面|もう|ちょっと|明るく|できます|か	Bildschirm|noch|etwas|hell|können Sie machen|(Frage)
@@ -1429,7 +1429,7 @@ s90556	彼女|は|義務|を|果たした	sie|(Thema)|Pflicht|(Objekt)|hat erfü
 s165596	私たち|は|新聞|の|再生|利用|を|始めました	wir|(Thema)|Zeitung|von|Wiederverwertung|Nutzung|(Objekt)|haben begonnen
 s792571	地震|で|破壊された|家|が|多いです	Erdbeben|durch|zerstörte|Häuser|(Subjekt)|sind viele
 s3573104	疲れてる|なら|もう|寝|な|よ	du müde bist|wenn|schon|schlaf|doch!|(betont)
-s10067600	この|機械|の|仕組み|を|説明してもらえます|か	diese|Maschine|von|Funktionsweise|(Objekt)|können Sie mir erklären?|(Frage)
+s10067600	この|機械|の|仕組み|を|説明して|もらえます|か	diese|Maschine|von|Funktionsweise|(Objekt)|erklären|können Sie (für mich)|(Frage)
 s149365	実験|が|研究所|で|行われる	Experiment|(Subjekt)|Forschungsinstitut|in|wird durchgeführt
 s125409	部長|が|提案|を|受け入れました	Abteilungsleiter|(Subjekt)|Vorschlag|(Objekt)|hat angenommen
 s2416577	一箱|いくら|です|か	eine Schachtel|wie viel|ist|(Frage)
@@ -1621,7 +1621,7 @@ s79050	夕方|が|近づいて|きた	Abend|(Subjekt)|rückt näher|(her)
 s230853	あの|少女|は|誰|です|か	das da|Mädchen|(Thema)|wer|ist|(Frage)
 s147163	勝利|は|我々|の|もの|だ	Sieg|(Thema)|wir|(gehört zu)|Sache|ist
 s8796944	スピード|出してた|の	Geschwindigkeit|bist du schnell gefahren|(Frage)
-s8831852	ここ|が|トム|の|職場な|の	hier|(Subjekt)|Tom|von|Arbeitsplatz ist|(Frage)
+s8831852	ここ|が|トム|の|職場|なの	hier|(Subjekt)|Tom|von|Arbeitsplatz|(Frage)
 s230886	あの|女の子|は|映画|スター|に|なりたかった|んだ	das|Mädchen|(Thema)|Film-|Star|(Ziel)|wollte werden|(erklärend)
 s10808962	材料|は|何|です|か	Zutat|(Thema)|was|ist|(Frage)
 s2976531	現行法|は|人種|の|多様性|を|考慮|に|入れていない	geltendes Gesetz|(Thema)|Rasse|von|Vielfalt|(Objekt)|Berücksichtigung|(Ziel)|bezieht nicht ein
@@ -1861,7 +1861,7 @@ s9699160	サイド|メニュー|が|好き|です	Beilagen-|Speisekarte|(Subjekt
 s98845	彼|は|話|を|和らげる|ため|に|若干|の|冗談|を|必要|と|する	er|(Thema)|Gespräch|(Objekt)|auflockern|um zu|(Ziel)|einige|von|Witze|(Objekt)|nötig|(als)|hat
 s224017	この|あたり|は|駐車|できる|スペース|が|ほとんど|ない	diese|Gegend|(Thema)|parken|kann|Platz|(Subjekt)|kaum|gibt es nicht
 s1008030c	つい|食べすぎちゃった	aus Versehen|habe zu viel gegessen
-s9675842	パーティー|の|主催者|は|誰な|の	Party|von|Veranstalter|(Thema)|wer ist|(Frage)
+s9675842	パーティー|の|主催者|は|誰|なの	Party|von|Veranstalter|(Thema)|wer|(Frage)
 s155942	私|は|書類|に|署名した	ich|(Thema)|Dokument|(wo)|habe unterschrieben
 s207773	その|調子|だ	genau dieser|Zustand|ist
 s3376540	単語帳|作る|の|って|意味|ある|と|思う	Vokabelheft|anlegen|das|(Thema)|Sinn|gibt es|(Zitat)|denkst du
@@ -1889,7 +1889,7 @@ s3263331	気分|転換|に|散歩|で|も|して|きたら	Stimmung|Wechsel|(Zie
 s202820	ちょっと|タイム	kurz|Auszeit
 s143202	政治|の|形態|に|は|いくつか|ある	Politik|von|Form|bei|(Thema)|einige|gibt es
 s1430781	彼女|は|彼|を|振った	sie|(Thema)|er|(Objekt)|hat abserviert
-s3703418	私|の|こと|嫌いな|の	ich|(gehört zu)|(die Person)|verhasst ist|(Frage)
+s3703418	私|の|こと|嫌い|なの	ich|(gehört zu)|(die Person)|magst nicht|(Frage)
 s8695057	トム|は|感染してる|の	Tom|(Thema)|ist infiziert|(Frage)
 s123886	逃げる|な	lauf weg|nicht! (Verbot)
 s217882	これら|の|主張|に|は|科学的な|根拠|が|ない	diese|(gehört zu)|Behauptungen|bei|(Thema)|wissenschaftliche|Grundlage|(Subjekt)|gibt es nicht
@@ -2129,7 +2129,7 @@ s1152510k	彼|は|悪魔|みたい|だ	er|(Thema)|Teufel|wie|ist
 s2002400k	ううん|大丈夫	nein|alles gut
 s1553310k	了解|です	verstanden|(höflich)
 s1599780k	この|部屋|何か|匂う|ね	dieses|Zimmer|irgendwie|riecht|nicht wahr?
-s1081430k	明日|は|デートな|んだ	morgen|(Thema)|Date|(erklärend)
+s1081430k	明日|は|デート|なんだ	morgen|(Thema)|Date|(erklärend)
 s1211630k	準備|が|完了しました	Vorbereitung|(Subjekt)|ist abgeschlossen
 s1196970k	もう|我慢|できない	nicht mehr|Aushalten|kann nicht
 s1000320k	あそこ|に|座ろう	dort drüben|auf|lass uns hinsetzen
@@ -3280,7 +3280,7 @@ s1074990k	この|ドア|は|センサー|で|開く	diese|Tür|(Thema)|Sensor|(w
 s1043760k	クッキー|を|焼いた	Kekse|(Objekt)|habe gebacken
 s1605720k	この|条件|は|私たち|に|有利|だ	diese|Bedingung|(Thema)|wir|für|vorteilhaft|ist
 s1547510k	翌日|熱|が|下がった	am nächsten Tag|Fieber|(Subjekt)|ist gesunken
-s1433610k	通話中な|ので|後で|かけます	bin am Telefonieren|weil|später|rufe an
+s1433610k	通話中|なので|後で|かけます	am Telefonieren|weil|später|rufe an
 s1556410k	例外|は|ありません	Ausnahme|(Thema)|gibt es nicht
 s1444510k	駅|から|徒歩|五分|です	Bahnhof|von|zu Fuß|fünf Minuten|ist
 s1369820k	ナイフ|の|刃|に|気|を|つけて	Messer|von|Klinge|(Ziel)|Achtsamkeit|(Objekt)|gib (pass auf)

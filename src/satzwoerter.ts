@@ -206,6 +206,8 @@ const NACH_TE: Record<string, string> = {
   くれる: 'Nach der て-Form: jemand tut etwas für mich.',
   もらう: 'Nach der て-Form: jemanden etwas für mich tun lassen.',
   いただく: 'Nach der て-Form: höflich „jemanden etwas für mich tun lassen“.',
+  いただける: 'Nach der て-Form: sehr höfliche Bitte, „könnten Sie …?“.',
+  もらえる: 'Nach der て-Form: Bitte, „kannst du …?“.',
   あげる: 'Nach der て-Form: etwas für jemanden tun.',
   くる: 'Nach der て-Form: etwas kommt her oder hat bis jetzt angefangen.',
   いく: 'Nach der て-Form: etwas geht weiter oder von hier weg.',
@@ -219,7 +221,8 @@ export function erklaerung(w: Satzwort): string | undefined {
   if (nur && w.tokens[0].role === 'partikel') return ERKLAERUNGEN[w.s]
   if (/^(?:じゃ|では?|じゃあ)(?:な|あり)/.test(w.s)) return 'Verneintes です / だ: „ist nicht“.'
   if (/^かもしれ/.test(w.s)) return ERKLAERUNGEN['かもしれない']
-  if (/^(?:ん|の)(?:です|だ)/.test(w.s)) return ERKLAERUNGEN['んです']
+  if (/^(?:ん|の)(?:です|だ)|^な(?:ん|の)(?:です|だ|$)/.test(w.s)) return ERKLAERUNGEN['んです']
+  if (w.s === 'なので' || w.s === 'なのに') return ERKLAERUNGEN[w.s.slice(1)]
   if (/^(?:だろう|でしょう)/.test(w.s)) return ERKLAERUNGEN[w.s]
   if (/^(?:です|でした|だ|だった|だったら)$/.test(w.s)) return ERKLAERUNGEN[w.s.startsWith('で') ? 'です' : 'だ']
   if (nur && (w.tokens[0].role === 'verb' || w.tokens[0].role === 'sonst') && ['らしい', 'みたい', 'べき'].includes(w.s)) return ERKLAERUNGEN[w.s === 'べき' ? 'べし' : w.s]

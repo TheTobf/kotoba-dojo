@@ -25,7 +25,7 @@ const beugbar = (t: KToken | undefined) => !!t && (t.pos === '動詞' || t.pos =
 const kopula = (t: KToken) => t.pos === '助動詞' && ['特殊・ダ', '特殊・デス'].includes(t.conjugated_type)
 const KLEBT = new Set(['て', 'で', 'ちゃ', 'じゃ', 'ば', 'ながら', 'つつ', 'たって', 'だって', 'ても', 'でも', 'ちゃあ'])
 /** Hilfsverben nach て, die ein eigenes Wort bleiben („probieren“, „für mich“, „bitte“ …). いる gehört dagegen zum Verb. */
-const NACH_TE_EIGEN = new Set(['しまう', 'くる', '来る', 'いく', '行く', 'みる', '見る', 'おく', '置く', 'くれる', '呉れる', 'もらう', '貰う', 'くださる', '下さる', 'あげる', 'やる', 'いただく', '頂く', 'ある', 'ほしい', '欲しい', 'ちょうだい', 'まいる', 'いらっしゃる', 'おる'])
+const NACH_TE_EIGEN = new Set(['しまう', 'くる', '来る', 'いく', '行く', 'みる', '見る', 'おく', '置く', 'くれる', '呉れる', 'もらう', '貰う', 'くださる', '下さる', 'あげる', 'やる', 'いただく', '頂く', 'いただける', 'もらえる', 'ある', 'ほしい', '欲しい', 'ちょうだい', 'まいる', 'いらっしゃる', 'おる'])
 
 function klebt(kt: KToken[], i: number, start: number): boolean {
   const t = kt[i], vor = kt[i - 1]
@@ -48,12 +48,15 @@ function klebt(kt: KToken[], i: number, start: number): boolean {
   // 行かなければならない, 行かなきゃいけない
   if (/(なければ|なくては|なくちゃ|なきゃ)$/.test(bisher) && ['なる', 'いける', '成る'].includes(t.basic_form)) return true
   if (/(なければ|なくては|なくちゃ|なきゃ)(なら|いけ)/.test(bisher) && t.pos === '助動詞') return true
+  // 芸術 | なの, デート | なんだ, 通話中 | なので
+  if (bisher === 'な' && ['の', 'ん', 'ので', 'のに'].includes(t.surface_form)) return true
+  if (['なん', 'なの'].includes(bisher) && kt[start].pos === '助動詞' && kopula(t)) return true // なん „was“ + です bleibt getrennt
   // のです, んです
   if (['ん', 'の'].includes(bisher) && vor.pos === '名詞' && kopula(t)) return true
   if (t.pos === '助動詞') {
     if (['らしい', 'べし', 'まい', 'ごとし'].includes(t.basic_form)) return false
     if (kopula(t)) {
-      if (t.surface_form === 'な') return vor.pos === '名詞' // 静かな
+      if (t.surface_form === 'な') return vor.pos === '名詞' && !['の', 'ん', 'ので', 'のに'].includes(kt[i + 1]?.surface_form ?? '') // 静かな
       return vor.pos === '形容詞' || (vor.pos === '助動詞' && !kopula(vor) && vor.conjugated_type.startsWith('形容詞')) || (vor.pos === '助動詞' && ['ない', 'たい'].includes(vor.basic_form)) || (kopula(vor) && t.surface_form !== 'な')
     }
     return beugbar(vor) || istTe(vor)
