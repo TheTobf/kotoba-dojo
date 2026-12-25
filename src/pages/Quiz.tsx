@@ -202,7 +202,7 @@ function Runde({ data, run, learned, settings, onUpdate, onFinish }: {
           </div>
         ) : (
           <div className="flex items-start gap-2">
-            <SentenceText sentence={sentence} furigana={settings.furigana} hideTarget={!result} className="flex-1 text-2xl" />
+            <SentenceText sentence={sentence} furigana={settings.furigana} hideTarget={!result} tippbar className="flex-1 text-2xl" />
             {result && <PlayButtons text={sentence.ja} file={sentence.audio} credit={sentence.audioCredit} size="sm" />}
           </div>
         )}

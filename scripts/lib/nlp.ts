@@ -8,9 +8,33 @@ import type { Furi, Role, Token } from '../../src/types'
 
 export type KToken = IpadicFeatures
 
+/** Sätze, die kuromoji falsch trennt (はだし = barfuß statt は + だし): richtige Trennung mit Wortart. */
+const RICHTIG_GETRENNT: Record<string, [s: string, pos: IpadicFeatures['pos'], detail: string, grund?: string][]> = {
+  'ひらがなを漢字に変換する。': [['ひらがな', '名詞', '一般'], ['を', '助詞', '格助詞'], ['漢字', '名詞', '一般'], ['に', '助詞', '格助詞'], ['変換', '名詞', 'サ変接続'], ['する', '動詞', '自立'], ['。', '記号', '句点']],
+  'このスープはだしがおいしい。': [['この', '連体詞', '*'], ['スープ', '名詞', '一般'], ['は', '助詞', '係助詞'], ['だし', '名詞', '一般'], ['が', '助詞', '格助詞'], ['おいしい', '形容詞', '自立'], ['。', '記号', '句点']],
+  '写真を撮っていただけませんか？': [['写真', '名詞', '一般'], ['を', '助詞', '格助詞'], ['撮っ', '動詞', '自立', '撮る'], ['て', '助詞', '接続助詞'], ['いただけ', '動詞', '非自立', 'いただける'], ['ませ', '助動詞', '*', 'ます'], ['ん', '助動詞', '*', 'ん'], ['か', '助詞', '副助詞／並立助詞／終助詞'], ['？', '記号', '一般']],
+  '携帯の番号を教えていただけませんか？': [['携帯', '名詞', 'サ変接続'], ['の', '助詞', '連体化'], ['番号', '名詞', '一般'], ['を', '助詞', '格助詞'], ['教え', '動詞', '自立', '教える'], ['て', '助詞', '接続助詞'], ['いただけ', '動詞', '非自立', 'いただける'], ['ませ', '助動詞', '*', 'ます'], ['ん', '助動詞', '*', 'ん'], ['か', '助詞', '副助詞／並立助詞／終助詞'], ['？', '記号', '一般']],
+}
+
 export function buildTokenizer(): Promise<Tokenizer<IpadicFeatures>> {
   const dicPath = join(import.meta.dirname, '../../node_modules/kuromoji/dict')
-  return new Promise((res, rej) => kuromoji.builder({ dicPath }).build((e, t) => (e ? rej(e) : res(t))))
+  return new Promise((res, rej) => kuromoji.builder({ dicPath }).build((e, t) => {
+    if (e) { rej(e); return }
+    const zerlege = t.tokenize.bind(t)
+    t.tokenize = (text) => {
+      const richtig = RICHTIG_GETRENNT[text]
+      if (!richtig) return zerlege(text)
+      let ort = 1
+      return richtig.map(([s, pos, detail, grund]) => {
+        const einzeln = zerlege(s)
+        const basis = einzeln.length === 1 ? einzeln[0] : { ...einzeln[0], surface_form: s, basic_form: s, reading: wk.toKatakana(s), pronunciation: wk.toKatakana(s) }
+        const tok = { ...basis, pos, pos_detail_1: detail, word_position: ort, ...(grund ? { basic_form: grund } : {}) } as IpadicFeatures
+        ort += s.length
+        return tok
+      })
+    }
+    res(t)
+  }))
 }
 
 const KANJI = /[㐀-鿿々]/ // inkl. 々

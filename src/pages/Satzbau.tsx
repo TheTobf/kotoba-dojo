@@ -164,7 +164,7 @@ function Aufloesung({ s, ok, settings }: { s: Sentence; ok: boolean; settings: S
     <div className={`pop-in space-y-1 rounded-xl p-3 ${ok ? 'bg-matcha/15' : 'bg-rose-500/10'}`}>
       <div className="font-bold">{ok ? '⭕ Richtig!' : '❌ So wäre es richtig:'}</div>
       <div className="flex items-start gap-2">
-        <SentenceText sentence={s} furigana={settings.furigana} roles className="flex-1 text-xl" />
+        <SentenceText sentence={s} furigana={settings.furigana} roles tippbar className="flex-1 text-xl" />
         <PlayButtons text={s.ja} file={s.audio} credit={s.audioCredit} size="sm" />
       </div>
       {s.grammar && <div className="text-sm opacity-80">💡 {s.grammar}</div>}
@@ -297,7 +297,7 @@ function Grammatik({ data, learned, settings }: { data: LearnData; learned: Set<
                 {beispiele(l.muster, sentences, words, learned).map((s) => (
                   <div key={s.id} className="rounded-xl bg-black/[0.03] p-3 dark:bg-white/[0.04]">
                     <div className="flex items-start gap-2">
-                      <SentenceText sentence={s} furigana={settings.furigana} roles className="flex-1 text-xl" />
+                      <SentenceText sentence={s} furigana={settings.furigana} roles tippbar className="flex-1 text-xl" />
                       <PlayButtons text={s.ja} file={s.audio} credit={s.audioCredit} size="sm" />
                     </div>
                     <div className="text-sm opacity-70">{s.de}</div>

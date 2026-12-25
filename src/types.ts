@@ -66,6 +66,11 @@ export interface Sentence {
   furiganaSource?: 'tatoeba' | 'kuromoji'
 }
 
+/** Antippbares Wort im Satz: [Anzahl Tokens, Bedeutung an dieser Stelle, Grundform, Formen]. Ohne Bedeutung = Satzzeichen. */
+export type WortEintrag = [n: number, de?: string, grund?: string, formen?: string]
+/** Satz-ID → Wörter der Reihe nach (public/data/satzwoerter.json) */
+export type SatzwoerterDaten = Record<string, WortEintrag[]>
+
 export interface Kanji {
   char: string
   rank: number
