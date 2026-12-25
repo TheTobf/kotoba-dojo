@@ -82,7 +82,7 @@ export default function WortListe({ data, cards, settings }: { data: LearnData; 
               {s && (
                 <div className="rounded-xl bg-black/[0.03] p-3 dark:bg-white/[0.04]">
                   <div className="flex items-start gap-2">
-                    <SentenceText sentence={s} furigana={furigana} className="flex-1 text-xl"
+                    <SentenceText sentence={s} furigana={furigana} tippbar className="flex-1 text-xl"
                       onKanji={(k) => { const sw = w.kanjiForm ?? w.surface; setUeben(sw.includes(k) ? { wort: sw, start: k } : { wort: k, start: k }) }} />
                     <PlayButtons text={s.ja} file={s.audio} credit={s.audioCredit} size="sm" />
                   </div>

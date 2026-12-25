@@ -511,7 +511,7 @@ function Lernen({ data, session, settings, onUpdate, onFinish, onCancel }: {
             {sentence && (
               <div className="rounded-xl bg-black/[0.03] p-3 dark:bg-white/[0.04]">
                 <div className="flex items-start gap-2">
-                  <SentenceText sentence={sentence} furigana={settings.furigana} className="flex-1 text-xl"
+                  <SentenceText sentence={sentence} furigana={settings.furigana} tippbar={flipped} className="flex-1 text-xl"
                     onKanji={(c) => setUeben(schreibweise.includes(c) ? { wort: schreibweise, start: c } : { wort: c, start: c })} />
                   <span onClick={(e) => e.stopPropagation()}>
                     <PlayButtons text={sentence.ja} file={sentence.audio} credit={sentence.audioCredit} size="sm" />

@@ -13,6 +13,7 @@ Japanisch-Lern-App als PWA: Sätze statt Einzelwörter, Spaced Repetition (FSRS)
 | 🧩 Satzbau | Sätze aus Kacheln bauen, Partikel-Lücken, 15 Grammatik-Lektionen mit Rollenfarben |
 | ✍️ Schrift | Hiragana → Katakana → Kanji (Freischaltung ab 80 %), Blitz-Erkennen, Hören, Memory, Nachzeichnen mit Strichprüfung |
 | 🗾 Ziele | 16 Japan-Situationen mit Fortschritt, freischaltbare Podcasts/Anime/Manga, Reise-Countdown |
+| 👆 Wörter antippen | In jedem Beispielsatz (Karte, Wortliste, Quiz, Satzbau, Shadowing) lässt sich jedes Wort antippen: Bedeutung an dieser Stelle, Lesung, Aussprache, Grundform, Form des Verbs, wozu ein Partikel da ist, Kanji nachzeichnen |
 | 📊 Statistik | Level/Rang, Trefferquote, Heatmap, Prognose fälliger Karten, Erfolge |
 | ⚙️ Einstellungen | Farbthemen, Tageslimits, Ton, Furigana, Sicherung speichern/laden |
 
@@ -100,6 +101,15 @@ Die Rangliste selbst entsteht einmalig mit `scripts/rank_spoken.py` (Python + `w
 (keine Satzteil-Aufnahmen für „Sätze bauen“, dann spricht dort die Gerätestimme).
 
 ```bash
+npm run data:woerter
+```
+
+Wörter zum Antippen: `scripts/lib/satzwoerter.ts` teilt jeden Satz in Wörter (Verb mit Endungen zusammen, Partikel einzeln),
+die Bedeutung an der jeweiligen Stelle steht in `scripts/manual/satzwoerter.tsv` (Satz-ID, Wörter, Bedeutungen). Daraus entsteht
+`public/data/satzwoerter.json`. Nach neuen Sätzen zeigt `npm run data:woerter -- fehlt`, welche Zeilen in der TSV noch fehlen.
+Erklärungen zu Partikeln und Verbformen stehen in `src/satzwoerter.ts`.
+
+```bash
 npm run kana:build -- --audio
 ```
 
@@ -117,5 +127,6 @@ Handarbeit (Bedeutungen, Grammatik-Notizen, eigene Sätze, Korrekturen) steht in
 - `src/motivation.ts` – XP, Level, Streak, Erfolge, Themen; `src/sfx.ts` – Sounds
 - `src/progress.ts`, `src/content/ziele.ts` – Japan-Situationen und Medien
 - `src/content/grammatik.ts` – Grammatik-Lektionen
+- `src/satzwoerter.ts`, `src/components/WortBlase.tsx` – Wörter im Satz antippen
 - `src/pages/` – die Bereiche; `scripts/` – Daten-Pipeline
 - Lerninhalte werden als statisches JSON ausgeliefert und vom Service Worker offline gecacht.

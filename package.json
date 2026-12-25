@@ -12,6 +12,7 @@
     "data:download": "tsx scripts/download.ts",
     "data:build": "tsx scripts/build-data.ts",
     "data:sprint": "tsx scripts/sprint.ts",
+    "data:woerter": "tsx scripts/satzwoerter.ts",
     "audio:gen": "tsx scripts/gen-audio.ts",
     "kana:build": "tsx scripts/build-kana.ts",
     "typecheck": "tsc -b && tsc -p tsconfig.scripts.json"
